@@ -1,0 +1,33 @@
+{
+  "version": "v2.1",
+  "updatedAt": "2026-12-25",
+  "note": "Calibrated on 30 frozen baseline + 30 sim30 holdout Huitun queries with zero outcome leakage.",
+  "ceilings": {
+    "D": 20,
+    "S": 20,
+    "U": 20,
+    "O": 15,
+    "F": 10,
+    "A": 10,
+    "C": 5
+  },
+  "params": {
+    "sweetSpotScore": 20,
+    "redOceanMidScore": 12,
+    "redOceanHighScore": 7,
+    "narrowScore": 3,
+    "mismatchSupplyScore": 4,
+    "mismatchPurityPenalty": 6,
+    "lowTop1SlrPenalty": 4,
+    "paidRateHighThreshold": 0.9,
+    "paidRateHighPenalty": 1.5,
+    "paidRateMidThreshold": 0.75,
+    "paidRateMidPenalty": 0.5,
+    "controlRefPenalty": 4,
+    "verifiedSkuBonus": 2,
+    "versionControversyBonus": 1,
+    "genericSkuPenalty": 2,
+    "realCommentBonus": 1,
+    "competitorAngleBonus": 1
+  }
+}

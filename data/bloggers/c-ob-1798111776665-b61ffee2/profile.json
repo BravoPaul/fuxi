@@ -1,0 +1,66 @@
+{
+  "blogger_id": "c-ob-1798111776665-b61ffee2",
+  "name": "陆恒",
+  "xhs_handle": "@陆恒",
+  "org_id": "org-1797766884220-98aa582b",
+  "org_name": "杭州亚优文化",
+  "vertical": "skincare",
+  "format": "image_text",
+  "archetype": "B3",
+  "positioning": "真人活人感｜MCN签约博主孵化·高频痛点快问快答号；你在「杭州亚优文化」矩阵里主打【高频痛点快问快答号】，深耕「MCN签约博主孵化」一线视角（专答评论区和私信高频困惑，主打高互动与高意向咨询转化），与同机构伙伴错位互补，把你的「目标驱动型签约博主」放大成高信任账号标签。",
+  "content_pillars": [
+    "本行外人不知道的避坑实话",
+    "日常高频实用清单",
+    "真实日常切片与互动问答"
+  ],
+  "preferred_templates": [
+    "T1",
+    "T4",
+    "T5",
+    "T9"
+  ],
+  "hard_boundaries": [
+    "可真人露脸（MVP图文优先不强依赖真人出镜）",
+    "仅居家/桌面场景，不拍门店或外部场地"
+  ],
+  "organic_only": true,
+  "metrics_baseline": {
+    "fans": null,
+    "author_median_likes": null,
+    "baseline_slr": null,
+    "baseline_pcqi": null,
+    "total_archived_notes": 0,
+    "notes_with_saves": 0,
+    "notes_with_comments": 0
+  },
+  "source_meta": {
+    "imported_at": "2026-12-25T08:12:57.121Z",
+    "import_mode": "remote_readonly_get",
+    "showme_creator_id": "c-ob-1798111776665-b61ffee2",
+    "recent_notes_source": "none",
+    "xiujian_exact_match": null,
+    "has_context_cache": false,
+    "context_cache_summary": "",
+    "role_title": "MCN 签约博主孵化 · 机构矩阵号",
+    "agent_slogan": "每天 3 分钟拍图说大实话，稳步打造高信任个人IP",
+    "account_type": "org_member",
+    "xhs_account_id": "https://xhslink.com/o/8yeEv07aHnX",
+    "xhs_user_id": "",
+    "monitor_keywords": [],
+    "benchmark_accounts": [],
+    "memories": [
+      {
+        "category": "商业偏好",
+        "content": "博主成长目标：粉丝 10 万粉｜月广告收入 1万–3万 / 月｜私域直播：先做好笔记和商单，后面再看｜出镜底线：可以露脸出镜"
+      }
+    ],
+    "past_topic_titles": [],
+    "format_breakdown": {
+      "primaryFormat": "image_text",
+      "videoRatio": 0,
+      "totalNotes": 0,
+      "videoNotes": 0,
+      "imageNotes": 0
+    }
+  }
+}

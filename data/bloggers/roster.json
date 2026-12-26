@@ -1,0 +1,90 @@
+{
+  "updatedAt": "2026-12-25T08:12:57.122Z",
+  "source": "remote_readonly_get",
+  "orgQuery": "亚优",
+  "matchedOrgs": [
+    {
+      "id": "org-1797766884220-98aa582b",
+      "orgName": "杭州亚优文化",
+      "orgType": "mcn"
+    }
+  ],
+  "totalActive": 5,
+  "bloggers": [
+    {
+      "blogger_id": "c-ob-1797862535617-00ebfd6a",
+      "name": "成分党馒馒子",
+      "xhs_handle": "@成分党馒馒子",
+      "org_name": "杭州亚优文化",
+      "archetype": "B1",
+      "vertical": "skincare",
+      "format": "image_text",
+      "organic_only": true,
+      "active": true,
+      "fans": 1902,
+      "author_median_likes": 24,
+      "archived_notes": 74,
+      "video_ratio": 0.01
+    },
+    {
+      "blogger_id": "c-ob-1797865108529-4967bebe",
+      "name": "可可爱护肤（成分党版）",
+      "xhs_handle": "@可可爱护肤（成分党版）",
+      "org_name": "杭州亚优文化",
+      "archetype": "B4",
+      "vertical": "skincare",
+      "format": "image_text",
+      "organic_only": true,
+      "active": true,
+      "fans": 1216,
+      "author_median_likes": 18.5,
+      "archived_notes": 62,
+      "video_ratio": 0.13
+    },
+    {
+      "blogger_id": "c-ob-1798010707533-733921f1",
+      "name": "梨的护肤日常",
+      "xhs_handle": "@梨的护肤日常",
+      "org_name": "杭州亚优文化",
+      "archetype": "B4",
+      "vertical": "skincare",
+      "format": "image_text",
+      "organic_only": true,
+      "active": true,
+      "fans": 3656,
+      "author_median_likes": 60,
+      "archived_notes": 68,
+      "video_ratio": 0
+    },
+    {
+      "blogger_id": "c-ob-1798027708489-98417ec6",
+      "name": "静静",
+      "xhs_handle": "@静静",
+      "org_name": "杭州亚优文化",
+      "archetype": "B3",
+      "vertical": "skincare",
+      "format": "image_text",
+      "organic_only": true,
+      "active": true,
+      "fans": null,
+      "author_median_likes": null,
+      "archived_notes": 0,
+      "video_ratio": 0
+    },
+    {
+      "blogger_id": "c-ob-1798111776665-b61ffee2",
+      "name": "陆恒",
+      "xhs_handle": "@陆恒",
+      "org_name": "杭州亚优文化",
+      "archetype": "B3",
+      "vertical": "skincare",
+      "format": "image_text",
+      "organic_only": true,
+      "active": true,
+      "fans": null,
+      "author_median_likes": null,
+      "archived_notes": 0,
+      "video_ratio": 0
+    }
+  ]
+}

@@ -1,0 +1,3284 @@
+{
+  "generatedAt": "2026-12-26T04:02:15.647Z",
+  "dispatchDate": "2026-12-26",
+  "architecture": "C-Plan (Volcano Cloud 0-Token Playwright Huitun Harvester)",
+  "cooldownPolicyDays": {
+    "dual_probes": 14,
+    "skus": 30,
+    "competitors": 7,
+    "comments": 14,
+    "bloggers": 1
+  },
+  "summary": {
+    "P0_morning": 70,
+    "P2_sku_ammo": 55,
+    "P3_dual_probes": 60,
+    "P4_competitor_radar": 9,
+    "P5_seasonal_backfill": 8,
+    "total": 202
+  },
+  "queues": {
+    "P0_morning": [
+      {
+        "task_id": "P0-VIRAL-UNDER1W-2026-12-26",
+        "endpoint_slot": "viral_lowfan_slice",
+        "target_table": "02",
+        "label": "近72h <1w粉自然爆文切片（>=500赞，非商单）",
+        "params": {
+          "maxFans": 10000,
+          "days": 3,
+          "minLikes": 500,
+          "sort": "likes",
+          "nonCommercial": true
+        },
+        "cooldown_bucket": null,
+        "cooldown_key": null,
+        "cooldown_days": 0
+      },
+      {
+        "task_id": "P0-VIRAL-1W5W-2026-12-26",
+        "endpoint_slot": "viral_lowfan_slice",
+        "target_table": "02",
+        "label": "近7天 1w–5w粉成长号爆款切片（>=1000赞，非商单）",
+        "params": {
+          "minFans": 10000,
+          "maxFans": 50000,
+          "days": 7,
+          "minLikes": 1000,
+          "sort": "likes",
+          "nonCommercial": true
+        },
+        "cooldown_bucket": null,
+        "cooldown_key": null,
+        "cooldown_days": 0
+      },
+      {
+        "task_id": "P0-VIRAL-COMMENTS-2026-12-26",
+        "endpoint_slot": "viral_lowfan_slice",
+        "target_table": "02",
+        "label": "近7天按评论数降序吵架/求助金矿切片",
+        "params": {
+          "maxFans": 50000,
+          "days": 7,
+          "sort": "comments",
+          "nonCommercial": true
+        },
+        "cooldown_bucket": null,
+        "cooldown_key": null,
+        "cooldown_days": 0
+      },
+      {
+        "task_id": "P0-VIRAL-CROSS-2026-12-26",
+        "endpoint_slot": "viral_lowfan_slice",
+        "target_table": "02",
+        "label": "近72h韩妆OliveYoung/个护/轻医美跨区爆梗前50篇",
+        "params": {
+          "days": 3,
+          "limit": 50,
+          "scope": "kbeauty_body_med"
+        },
+        "cooldown_bucket": null,
+        "cooldown_key": null,
+        "cooldown_days": 0
+      },
+      {
+        "task_id": "P0-HOTWORDS-SURGE-2026-12-26",
+        "endpoint_slot": "hotwords_board",
+        "target_table": "01",
+        "label": "灰豚护肤热词飙升榜与总量榜更新",
+        "params": {
+          "category": "护肤",
+          "board": "surge_and_total"
+        },
+        "cooldown_bucket": null,
+        "cooldown_key": null,
+        "cooldown_days": 0
+      },
+      {
+        "task_id": "P0-SELF-c-ob-1797862535617-00ebfd6a",
+        "endpoint_slot": "competitor_profile",
+        "target_table": "03",
+        "label": "自家博主更新：成分党馒馒子",
+        "params": {
+          "blogger_id": "c-ob-1797862535617-00ebfd6a",
+          "nickname": "成分党馒馒子",
+          "isSelf": true
+        },
+        "cooldown_bucket": "bloggers",
+        "cooldown_key": "c-ob-1797862535617-00ebfd6a",
+        "cooldown_days": 1
+      },
+      {
+        "task_id": "P0-SELF-c-ob-1797865108529-4967bebe",
+        "endpoint_slot": "competitor_profile",
+        "target_table": "03",
+        "label": "自家博主更新：可可爱护肤（成分党版）",
+        "params": {
+          "blogger_id": "c-ob-1797865108529-4967bebe",
+          "nickname": "可可爱护肤（成分党版）",
+          "isSelf": true
+        },
+        "cooldown_bucket": "bloggers",
+        "cooldown_key": "c-ob-1797865108529-4967bebe",
+        "cooldown_days": 1
+      },
+      {
+        "task_id": "P0-SELF-c-ob-1798010707533-733921f1",
+        "endpoint_slot": "competitor_profile",
+        "target_table": "03",
+        "label": "自家博主更新：梨的护肤日常",
+        "params": {
+          "blogger_id": "c-ob-1798010707533-733921f1",
+          "nickname": "梨的护肤日常",
+          "isSelf": true
+        },
+        "cooldown_bucket": "bloggers",
+        "cooldown_key": "c-ob-1798010707533-733921f1",
+        "cooldown_days": 1
+      },
+      {
+        "task_id": "P0-SELF-c-ob-1798027708489-98417ec6",
+        "endpoint_slot": "competitor_profile",
+        "target_table": "03",
+        "label": "自家博主更新：静静",
+        "params": {
+          "blogger_id": "c-ob-1798027708489-98417ec6",
+          "nickname": "静静",
+          "isSelf": true
+        },
+        "cooldown_bucket": "bloggers",
+        "cooldown_key": "c-ob-1798027708489-98417ec6",
+        "cooldown_days": 1
+      },
+      {
+        "task_id": "P0-SELF-c-ob-1798111776665-b61ffee2",
+        "endpoint_slot": "competitor_profile",
+        "target_table": "03",
+        "label": "自家博主更新：陆恒",
+        "params": {
+          "blogger_id": "c-ob-1798111776665-b61ffee2",
+          "nickname": "陆恒",
+          "isSelf": true
+        },
+        "cooldown_bucket": "bloggers",
+        "cooldown_key": "c-ob-1798111776665-b61ffee2",
+        "cooldown_days": 1
+      },
+      {
+        "task_id": "P0-CMT-6b17c4ac000000000a03c592",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：痘印严重的都去oliveyoung买这个！！！",
+        "params": {
+          "note_id": "6b17c4ac000000000a03c592",
+          "ev_id": "EV-02-003",
+          "title": "痘印严重的都去oliveyoung买这个！！！"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b17c4ac000000000a03c592",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b12675d0000000014019905",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：Oliveyoung这个护手霜好闻到颠覆认知了",
+        "params": {
+          "note_id": "6b12675d0000000014019905",
+          "ev_id": "EV-02-005",
+          "title": "Oliveyoung这个护手霜好闻到颠覆认知了"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b12675d0000000014019905",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-68883874000000002501fa4c",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：面霜圈5大巨头，我替你们挨个试完了",
+        "params": {
+          "note_id": "68883874000000002501fa4c",
+          "ev_id": "EV-02-006",
+          "title": "面霜圈5大巨头，我替你们挨个试完了"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "68883874000000002501fa4c",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b20deab000000000d005256",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：普通人不医美如何达到自身提亮上限",
+        "params": {
+          "note_id": "6b20deab000000000d005256",
+          "ev_id": "EV-02-008",
+          "title": "普通人不医美如何达到自身提亮上限"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b20deab000000000d005256",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b066c230000000024033ff1",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：手糙的可以试试韩国olive这个护手霜",
+        "params": {
+          "note_id": "6b066c230000000024033ff1",
+          "ev_id": "EV-02-009",
+          "title": "手糙的可以试试韩国olive这个护手霜"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b066c230000000024033ff1",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b1f6d540000000013005260",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：韩国这个黑头溶解剂好用到颠覆认知！！！",
+        "params": {
+          "note_id": "6b1f6d540000000013005260",
+          "ev_id": "EV-02-011",
+          "title": "韩国这个黑头溶解剂好用到颠覆认知！！！"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b1f6d540000000013005260",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b1407bf0000000028011ffd",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：无广锐评姐的34支护手霜合集。。。（千手观音版",
+        "params": {
+          "note_id": "6b1407bf0000000028011ffd",
+          "ev_id": "EV-02-012",
+          "title": "无广锐评姐的34支护手霜合集。。。（千手观音版"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b1407bf0000000028011ffd",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b24c883000000002a00c500",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：韩国的鬼面膜，要敷1h",
+        "params": {
+          "note_id": "6b24c883000000002a00c500",
+          "ev_id": "EV-02-013",
+          "title": "韩国的鬼面膜，要敷1h"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b24c883000000002a00c500",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b2435b400000000130089e4",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：韩国的鬼面膜，一片要敷1个小时",
+        "params": {
+          "note_id": "6b2435b400000000130089e4",
+          "ev_id": "EV-02-014",
+          "title": "韩国的鬼面膜，一片要敷1个小时"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b2435b400000000130089e4",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b1f6050000000000401b1c8",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：黑头多的都去oliveyoung买这个！！！",
+        "params": {
+          "note_id": "6b1f6050000000000401b1c8",
+          "ev_id": "EV-02-016",
+          "title": "黑头多的都去oliveyoung买这个！！！"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b1f6050000000000401b1c8",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b177a07000000002903e0d5",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：痘印多都去韩国olive买这个！！！！！",
+        "params": {
+          "note_id": "6b177a07000000002903e0d5",
+          "ev_id": "EV-02-017",
+          "title": "痘印多都去韩国olive买这个！！！！！"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b177a07000000002903e0d5",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b07ca10000000002a02cca0",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：黑头草莓鼻第一次感受到韩国这个的震撼！！",
+        "params": {
+          "note_id": "6b07ca10000000002a02cca0",
+          "ev_id": "EV-02-019",
+          "title": "黑头草莓鼻第一次感受到韩国这个的震撼！！"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b07ca10000000002a02cca0",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b20e808000000002903cde1",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：黑头明显的都去oliveyoung买这个！！！！！！",
+        "params": {
+          "note_id": "6b20e808000000002903cde1",
+          "ev_id": "EV-02-021",
+          "title": "黑头明显的都去oliveyoung买这个！！！！！！"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b20e808000000002903cde1",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b1fa8e1000000000f033a5c",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：韩国大创神奇的洁面",
+        "params": {
+          "note_id": "6b1fa8e1000000000f033a5c",
+          "ev_id": "EV-02-022",
+          "title": "韩国大创神奇的洁面"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b1fa8e1000000000f033a5c",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b0fca7e0000000034038d63",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：Oliveyoung这个护手霜好闻的有点颠覆认知了",
+        "params": {
+          "note_id": "6b0fca7e0000000034038d63",
+          "ev_id": "EV-02-023",
+          "title": "Oliveyoung这个护手霜好闻的有点颠覆认知了"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b0fca7e0000000034038d63",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b2527a3000000002501c9b9",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：强推一个小韩的黑头毳毛溶解剂",
+        "params": {
+          "note_id": "6b2527a3000000002501c9b9",
+          "ev_id": "EV-02-024",
+          "title": "强推一个小韩的黑头毳毛溶解剂"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b2527a3000000002501c9b9",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b239b7a0000000029011a17",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：强推一个oliveyoung的黑头脱落剂！！！",
+        "params": {
+          "note_id": "6b239b7a0000000029011a17",
+          "ev_id": "EV-02-025",
+          "title": "强推一个oliveyoung的黑头脱落剂！！！"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b239b7a0000000029011a17",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b164b71000000002a01275a",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：建议所有油痘肌把阿达帕林融入日常护肤",
+        "params": {
+          "note_id": "6b164b71000000002a01275a",
+          "ev_id": "EV-02-026",
+          "title": "建议所有油痘肌把阿达帕林融入日常护肤"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b164b71000000002a01275a",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b17724b000000000902ca8a",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：美白这件事，越懒越容易拿大结果",
+        "params": {
+          "note_id": "6b17724b000000000902ca8a",
+          "ev_id": "EV-02-034",
+          "title": "美白这件事，越懒越容易拿大结果"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b17724b000000000902ca8a",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b0ae62c000000002501ff11",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：强推一个韩国的黑头溶解剂！！！！",
+        "params": {
+          "note_id": "6b0ae62c000000002501ff11",
+          "ev_id": "EV-02-035",
+          "title": "强推一个韩国的黑头溶解剂！！！！"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b0ae62c000000002501ff11",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b223da0000000001003fd34",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：黑头毳毛多的都去oliveyoung买这个！！！",
+        "params": {
+          "note_id": "6b223da0000000001003fd34",
+          "ev_id": "EV-02-036",
+          "title": "黑头毳毛多的都去oliveyoung买这个！！！"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b223da0000000001003fd34",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b2246e2000000002903ce51",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：回购果酸两年，皮肤白到发光（新手实操版",
+        "params": {
+          "note_id": "6b2246e2000000002903ce51",
+          "ev_id": "EV-02-039",
+          "title": "回购果酸两年，皮肤白到发光（新手实操版"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b2246e2000000002903ce51",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b189140000000000901fd8a",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：西班牙的毛孔填平剂太吓人了",
+        "params": {
+          "note_id": "6b189140000000000901fd8a",
+          "ev_id": "EV-02-040",
+          "title": "西班牙的毛孔填平剂太吓人了"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b189140000000000901fd8a",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b17d98500000000130044f4",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：韩国的蜂窝毛孔填平剂好恐怖！！！！！！",
+        "params": {
+          "note_id": "6b17d98500000000130044f4",
+          "ev_id": "EV-02-041",
+          "title": "韩国的蜂窝毛孔填平剂好恐怖！！！！！！"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b17d98500000000130044f4",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b1a513e000000001300824f",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：毛孔下垂的都给我去韩国olive买这个！！！！！",
+        "params": {
+          "note_id": "6b1a513e000000001300824f",
+          "ev_id": "EV-02-042",
+          "title": "毛孔下垂的都给我去韩国olive买这个！！！！！"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b1a513e000000001300824f",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b092b5c0000000024030634",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：毛孔焦虑的都去小韩买这个！！！",
+        "params": {
+          "note_id": "6b092b5c0000000024030634",
+          "ev_id": "EV-02-043",
+          "title": "毛孔焦虑的都去小韩买这个！！！"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b092b5c0000000024030634",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b1f931200000000130055ce",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：韩国这个面霜有点东西",
+        "params": {
+          "note_id": "6b1f931200000000130055ce",
+          "ev_id": "EV-02-045",
+          "title": "韩国这个面霜有点东西"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b1f931200000000130055ce",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b125775000000001203eb2f",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：韩国这个面膜用完堪比打了水光",
+        "params": {
+          "note_id": "6b125775000000001203eb2f",
+          "ev_id": "EV-02-046",
+          "title": "韩国这个面膜用完堪比打了水光"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b125775000000001203eb2f",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b113a77000000002a012036",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：怒推一个美白嫩肤神物（旧到新版无限续瓶",
+        "params": {
+          "note_id": "6b113a77000000002a012036",
+          "ev_id": "EV-02-051",
+          "title": "怒推一个美白嫩肤神物（旧到新版无限续瓶"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b113a77000000002a012036",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b1268fd000000001300691c",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：💎秋冬精简抗老天花板✨25+素颜被夸全靠它",
+        "params": {
+          "note_id": "6b1268fd000000001300691c",
+          "ev_id": "EV-02-052",
+          "title": "💎秋冬精简抗老天花板✨25+素颜被夸全靠它"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b1268fd000000001300691c",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b17cdd6000000001203e52d",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：开启精简护肤后，皮肤反而乖了",
+        "params": {
+          "note_id": "6b17cdd6000000001203e52d",
+          "ev_id": "EV-02-053",
+          "title": "开启精简护肤后，皮肤反而乖了"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b17cdd6000000001203e52d",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b07d372000000001803be2b",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：英国佬的身体乳诚不欺我",
+        "params": {
+          "note_id": "6b07d372000000001803be2b",
+          "ev_id": "EV-02-056",
+          "title": "英国佬的身体乳诚不欺我"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b07d372000000001803be2b",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b099c2d0000000024031bcd",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：我之前简直是在画地为牢啊！抗老！",
+        "params": {
+          "note_id": "6b099c2d0000000024031bcd",
+          "ev_id": "EV-02-057",
+          "title": "我之前简直是在画地为牢啊！抗老！"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b099c2d0000000024031bcd",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b17ad0200000000280221c6",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：韩国olive对黑头毳毛最管用的一瓶",
+        "params": {
+          "note_id": "6b17ad0200000000280221c6",
+          "ev_id": "EV-02-058",
+          "title": "韩国olive对黑头毳毛最管用的一瓶"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b17ad0200000000280221c6",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b1fa8680000000013008426",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：热议！我们跟韩女的护肤步骤差在哪？",
+        "params": {
+          "note_id": "6b1fa8680000000013008426",
+          "ev_id": "EV-02-060",
+          "title": "热议！我们跟韩女的护肤步骤差在哪？"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b1fa8680000000013008426",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b098ca60000000025011ae8",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：我宣布！雪露紫马达面膜将成为我的本命面膜",
+        "params": {
+          "note_id": "6b098ca60000000025011ae8",
+          "ev_id": "EV-02-061",
+          "title": "我宣布！雪露紫马达面膜将成为我的本命面膜"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b098ca60000000025011ae8",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b1666ce000000000a03c489",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：黑头多的都去韩国olive买这个。。。",
+        "params": {
+          "note_id": "6b1666ce000000000a03c489",
+          "ev_id": "EV-02-062",
+          "title": "黑头多的都去韩国olive买这个。。。"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b1666ce000000000a03c489",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b290f05000000000e003f0e",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：韩国oliveyoung好吓人的黑头溶解剂",
+        "params": {
+          "note_id": "6b290f05000000000e003f0e",
+          "ev_id": "EV-02-063",
+          "title": "韩国oliveyoung好吓人的黑头溶解剂"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b290f05000000000e003f0e",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b1188c5000000000401d999",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：毫无败绩！油敏肌靠这瓶卸妆拿到了大结果",
+        "params": {
+          "note_id": "6b1188c5000000000401d999",
+          "ev_id": "EV-02-064",
+          "title": "毫无败绩！油敏肌靠这瓶卸妆拿到了大结果"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b1188c5000000000401d999",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b12f2e2000000000d039bcb",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：痘痘肌必看！痘痘的类型细分",
+        "params": {
+          "note_id": "6b12f2e2000000000d039bcb",
+          "ev_id": "EV-02-065",
+          "title": "痘痘肌必看！痘痘的类型细分"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b12f2e2000000000d039bcb",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b24ebf6000000001100ebeb",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：鬼面膜，第二天睡醒垃圾桶捡起来拍照。。。。",
+        "params": {
+          "note_id": "6b24ebf6000000001100ebeb",
+          "ev_id": "EV-02-031",
+          "title": "鬼面膜，第二天睡醒垃圾桶捡起来拍照。。。。"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b24ebf6000000001100ebeb",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b12316d000000002a00dcfd",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：强推一个韩国oliveyoung黑头溶解剂",
+        "params": {
+          "note_id": "6b12316d000000002a00dcfd",
+          "ev_id": "EV-02-066",
+          "title": "强推一个韩国oliveyoung黑头溶解剂"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b12316d000000002a00dcfd",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b0e3e03000000002503e5c3",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：大干皮真正该学的厚敷法",
+        "params": {
+          "note_id": "6b0e3e03000000002503e5c3",
+          "ev_id": "EV-02-067",
+          "title": "大干皮真正该学的厚敷法"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b0e3e03000000002503e5c3",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b07a0e5000000001802be68",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：年轻时用不明白，30+后才懂它的抗老权威。。",
+        "params": {
+          "note_id": "6b07a0e5000000001802be68",
+          "ev_id": "EV-02-069",
+          "title": "年轻时用不明白，30+后才懂它的抗老权威。。"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b07a0e5000000001802be68",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b20ec9f000000001401a4df",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：用空十瓶果酸，才敢发言（新手+老手版教程）",
+        "params": {
+          "note_id": "6b20ec9f000000001401a4df",
+          "ev_id": "EV-02-070",
+          "title": "用空十瓶果酸，才敢发言（新手+老手版教程）"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b20ec9f000000001401a4df",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b1d1d74000000000d005371",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：韩国巨像人类皮肤的素颜霜",
+        "params": {
+          "note_id": "6b1d1d74000000000d005371",
+          "ev_id": "EV-02-071",
+          "title": "韩国巨像人类皮肤的素颜霜"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b1d1d74000000000d005371",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b0e8189000000002c026de8",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：一生必入的洁面…皮肤越洗越好！！",
+        "params": {
+          "note_id": "6b0e8189000000002c026de8",
+          "ev_id": "EV-02-073",
+          "title": "一生必入的洁面…皮肤越洗越好！！"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b0e8189000000002c026de8",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b09418b000000002a011a75",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：啊啊啊啊啊鼻子上有黑头的看过来！！！",
+        "params": {
+          "note_id": "6b09418b000000002a011a75",
+          "ev_id": "EV-02-074",
+          "title": "啊啊啊啊啊鼻子上有黑头的看过来！！！"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b09418b000000002a011a75",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b07f184000000002301048d",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：BBW热门身体乳从夯到拉大测评（无广）",
+        "params": {
+          "note_id": "6b07f184000000002301048d",
+          "ev_id": "EV-02-075",
+          "title": "BBW热门身体乳从夯到拉大测评（无广）"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b07f184000000002301048d",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b093ec2000000001802ced1",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：ILCSI敏皮我直接膜拜膜拜你！！",
+        "params": {
+          "note_id": "6b093ec2000000001802ced1",
+          "ev_id": "EV-02-076",
+          "title": "ILCSI敏皮我直接膜拜膜拜你！！"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b093ec2000000001802ced1",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b1a4849000000000c00e964",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：🍉精简的手段，极致的美丽（护肤版）",
+        "params": {
+          "note_id": "6b1a4849000000000c00e964",
+          "ev_id": "EV-02-077",
+          "title": "🍉精简的手段，极致的美丽（护肤版）"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b1a4849000000000c00e964",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b17643f000000001b02ac01",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：韩国这个面霜有点太好用了",
+        "params": {
+          "note_id": "6b17643f000000001b02ac01",
+          "ev_id": "EV-02-078",
+          "title": "韩国这个面霜有点太好用了"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b17643f000000001b02ac01",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b0ced8c000000002b02a68c",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：强推一个闭口溶解剂！！！",
+        "params": {
+          "note_id": "6b0ced8c000000002b02a68c",
+          "ev_id": "EV-02-079",
+          "title": "强推一个闭口溶解剂！！！"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b0ced8c000000002b02a68c",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b129b58000000002503bc5b",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：🍉30+干皮敏皮的秋冬面霜选购思路",
+        "params": {
+          "note_id": "6b129b58000000002503bc5b",
+          "ev_id": "EV-02-080",
+          "title": "🍉30+干皮敏皮的秋冬面霜选购思路"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b129b58000000002503bc5b",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b275a2c000000000a03c189",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：防晒届卷王！！理肤泉3款各有各的厉害！",
+        "params": {
+          "note_id": "6b275a2c000000000a03c189",
+          "ev_id": "EV-02-081",
+          "title": "防晒届卷王！！理肤泉3款各有各的厉害！"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b275a2c000000000a03c189",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b0bb387000000002501fd3d",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：普通人第一次用贵妇面霜来讲讲使用感受",
+        "params": {
+          "note_id": "6b0bb387000000002501fd3d",
+          "ev_id": "EV-02-083",
+          "title": "普通人第一次用贵妇面霜来讲讲使用感受"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b0bb387000000002501fd3d",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b166f90000000000f02bfdb",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：💎我敢说 人类对色修的开发不足1%",
+        "params": {
+          "note_id": "6b166f90000000000f02bfdb",
+          "ev_id": "EV-02-084",
+          "title": "💎我敢说 人类对色修的开发不足1%"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b166f90000000000f02bfdb",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b127594000000002a00f2da",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：美白面霜就该有相宜本草一席之地！！！",
+        "params": {
+          "note_id": "6b127594000000002a00f2da",
+          "ev_id": "EV-02-086",
+          "title": "美白面霜就该有相宜本草一席之地！！！"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b127594000000002a00f2da",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b128af600000000040265f7",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：真让inn身体乳卷出绸缎冷白皮了。。。。。",
+        "params": {
+          "note_id": "6b128af600000000040265f7",
+          "ev_id": "EV-02-087",
+          "title": "真让inn身体乳卷出绸缎冷白皮了。。。。。"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b128af600000000040265f7",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P0-CMT-6b13df0d000000002a0118dc",
+        "endpoint_slot": "comment_analysis",
+        "target_table": "02",
+        "label": "评论分析：不是。。。这瓶面霜这么牛吗！！",
+        "params": {
+          "note_id": "6b13df0d000000002a0118dc",
+          "ev_id": "EV-02-089",
+          "title": "不是。。。这瓶面霜这么牛吗！！"
+        },
+        "cooldown_bucket": "comments",
+        "cooldown_key": "6b13df0d000000002a0118dc",
+        "cooldown_days": 14
+      }
+    ],
+    "P2_sku_ammo": [
+      {
+        "task_id": "P2-SKU-bioderma_sensibio_h2o",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：贝德玛 舒妍多效洁肤液（粉水）",
+        "params": {
+          "sku_id": "bioderma_sensibio_h2o",
+          "brand": "贝德玛",
+          "product_name": "舒妍多效洁肤液（粉水）",
+          "queries": [
+            "贝德玛 舒妍多效洁肤液（粉水） 避雷 翻车",
+            "贝德玛 舒妍多效洁肤液（粉水） 改版 新版 变稀",
+            "贝德玛 舒妍多效洁肤液（粉水） 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "bioderma_sensibio_h2o",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-rellet_ha_spray",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：颐莲 玻尿酸补水喷雾 2.0",
+        "params": {
+          "sku_id": "rellet_ha_spray",
+          "brand": "颐莲",
+          "product_name": "玻尿酸补水喷雾 2.0",
+          "queries": [
+            "颐莲 玻尿酸补水喷雾 2.0 避雷 翻车",
+            "颐莲 玻尿酸补水喷雾 2.0 改版 新版 变稀",
+            "颐莲 玻尿酸补水喷雾 2.0 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "rellet_ha_spray",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-vaseline_jelly",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：凡士林 经典修护晶冻",
+        "params": {
+          "sku_id": "vaseline_jelly",
+          "brand": "凡士林",
+          "product_name": "经典修护晶冻",
+          "queries": [
+            "凡士林 经典修护晶冻 避雷 翻车",
+            "凡士林 经典修护晶冻 改版 新版 变稀",
+            "凡士林 经典修护晶冻 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "vaseline_jelly",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-vaseline_niacinamide_lotion",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：凡士林 烟酰胺修护身体乳",
+        "params": {
+          "sku_id": "vaseline_niacinamide_lotion",
+          "brand": "凡士林",
+          "product_name": "烟酰胺修护身体乳",
+          "queries": [
+            "凡士林 烟酰胺修护身体乳 避雷 翻车",
+            "凡士林 烟酰胺修护身体乳 改版 新版 变稀",
+            "凡士林 烟酰胺修护身体乳 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "vaseline_niacinamide_lotion",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-roopy_hand_cream",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：润培 馥奇香氛护手霜",
+        "params": {
+          "sku_id": "roopy_hand_cream",
+          "brand": "润培",
+          "product_name": "馥奇香氛护手霜",
+          "queries": [
+            "润培 馥奇香氛护手霜 避雷 翻车",
+            "润培 馥奇香氛护手霜 改版 新版 变稀",
+            "润培 馥奇香氛护手霜 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "roopy_hand_cream",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-loccitane_shea_hand",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：欧舒丹 乳木果经典护手霜",
+        "params": {
+          "sku_id": "loccitane_shea_hand",
+          "brand": "欧舒丹",
+          "product_name": "乳木果经典护手霜",
+          "queries": [
+            "欧舒丹 乳木果经典护手霜 避雷 翻车",
+            "欧舒丹 乳木果经典护手霜 改版 新版 变稀",
+            "欧舒丹 乳木果经典护手霜 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "loccitane_shea_hand",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-kans_377_ampoule",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：韩束 377亮白棒美白次抛精华",
+        "params": {
+          "sku_id": "kans_377_ampoule",
+          "brand": "韩束",
+          "product_name": "377亮白棒美白次抛精华",
+          "queries": [
+            "韩束 377亮白棒美白次抛精华 避雷 翻车",
+            "韩束 377亮白棒美白次抛精华 改版 新版 变稀",
+            "韩束 377亮白棒美白次抛精华 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "kans_377_ampoule",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-guyu_glow_toner",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：谷雨 光感修护爽肤水（光感水）",
+        "params": {
+          "sku_id": "guyu_glow_toner",
+          "brand": "谷雨",
+          "product_name": "光感修护爽肤水（光感水）",
+          "queries": [
+            "谷雨 光感修护爽肤水（光感水） 避雷 翻车",
+            "谷雨 光感修护爽肤水（光感水） 改版 新版 变稀",
+            "谷雨 光感修护爽肤水（光感水） 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "guyu_glow_toner",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-uniskin_smile_eye",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：优时颜 第2代微笑眼霜",
+        "params": {
+          "sku_id": "uniskin_smile_eye",
+          "brand": "优时颜",
+          "product_name": "第2代微笑眼霜",
+          "queries": [
+            "优时颜 第2代微笑眼霜 避雷 翻车",
+            "优时颜 第2代微笑眼霜 改版 新版 变稀",
+            "优时颜 第2代微笑眼霜 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "uniskin_smile_eye",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-pibao_repair_cream",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：皮宝 舒缓修护霜",
+        "params": {
+          "sku_id": "pibao_repair_cream",
+          "brand": "皮宝",
+          "product_name": "舒缓修护霜",
+          "queries": [
+            "皮宝 舒缓修护霜 避雷 翻车",
+            "皮宝 舒缓修护霜 改版 新版 变稀",
+            "皮宝 舒缓修护霜 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "pibao_repair_cream",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-johnjeff_olive_serum",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：John Jeff 油橄榄精华液",
+        "params": {
+          "sku_id": "johnjeff_olive_serum",
+          "brand": "John Jeff",
+          "product_name": "油橄榄精华液",
+          "queries": [
+            "John Jeff 油橄榄精华液 避雷 翻车",
+            "John Jeff 油橄榄精华液 改版 新版 变稀",
+            "John Jeff 油橄榄精华液 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "johnjeff_olive_serum",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-anua_heartleaf_toner",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：ANUA 鱼腥草77%舒缓爽肤水",
+        "params": {
+          "sku_id": "anua_heartleaf_toner",
+          "brand": "ANUA",
+          "product_name": "鱼腥草77%舒缓爽肤水",
+          "queries": [
+            "ANUA 鱼腥草77%舒缓爽肤水 避雷 翻车",
+            "ANUA 鱼腥草77%舒缓爽肤水 改版 新版 变稀",
+            "ANUA 鱼腥草77%舒缓爽肤水 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "anua_heartleaf_toner",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-torriden_dive_in_serum",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：Torriden 低分子玻尿酸保湿精华",
+        "params": {
+          "sku_id": "torriden_dive_in_serum",
+          "brand": "Torriden",
+          "product_name": "低分子玻尿酸保湿精华",
+          "queries": [
+            "Torriden 低分子玻尿酸保湿精华 避雷 翻车",
+            "Torriden 低分子玻尿酸保湿精华 改版 新版 变稀",
+            "Torriden 低分子玻尿酸保湿精华 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "torriden_dive_in_serum",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-abib_heartleaf_mask",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：Abib 鱼腥草弱酸性贴片面膜",
+        "params": {
+          "sku_id": "abib_heartleaf_mask",
+          "brand": "Abib",
+          "product_name": "鱼腥草弱酸性贴片面膜",
+          "queries": [
+            "Abib 鱼腥草弱酸性贴片面膜 避雷 翻车",
+            "Abib 鱼腥草弱酸性贴片面膜 改版 新版 变稀",
+            "Abib 鱼腥草弱酸性贴片面膜 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "abib_heartleaf_mask",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-roundlab_dokdo_toner",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：Round Lab 独岛白桦树保湿爽肤水",
+        "params": {
+          "sku_id": "roundlab_dokdo_toner",
+          "brand": "Round Lab",
+          "product_name": "独岛白桦树保湿爽肤水",
+          "queries": [
+            "Round Lab 独岛白桦树保湿爽肤水 避雷 翻车",
+            "Round Lab 独岛白桦树保湿爽肤水 改版 新版 变稀",
+            "Round Lab 独岛白桦树保湿爽肤水 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "roundlab_dokdo_toner",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-comfy_focus_light",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：可复美 焦点面霜（清爽版乳霜）",
+        "params": {
+          "sku_id": "comfy_focus_light",
+          "brand": "可复美",
+          "product_name": "焦点面霜（清爽版乳霜）",
+          "queries": [
+            "可复美 焦点面霜（清爽版乳霜） 避雷 翻车",
+            "可复美 焦点面霜（清爽版乳霜） 改版 新版 变稀",
+            "可复美 焦点面霜（清爽版乳霜） 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "comfy_focus_light",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-comfy_focus_rich",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：可复美 焦点面霜（滋润版蜜霜）",
+        "params": {
+          "sku_id": "comfy_focus_rich",
+          "brand": "可复美",
+          "product_name": "焦点面霜（滋润版蜜霜）",
+          "queries": [
+            "可复美 焦点面霜（滋润版蜜霜） 避雷 翻车",
+            "可复美 焦点面霜（滋润版蜜霜） 改版 新版 变稀",
+            "可复美 焦点面霜（滋润版蜜霜） 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "comfy_focus_rich",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-skinceuticals_ce",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：修丽可 CE经典抗氧精华",
+        "params": {
+          "sku_id": "skinceuticals_ce",
+          "brand": "修丽可",
+          "product_name": "CE经典抗氧精华",
+          "queries": [
+            "修丽可 CE经典抗氧精华 避雷 翻车",
+            "修丽可 CE经典抗氧精华 改版 新版 变稀",
+            "修丽可 CE经典抗氧精华 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "skinceuticals_ce",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-skinceuticals_phyto",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：修丽可 色修精华",
+        "params": {
+          "sku_id": "skinceuticals_phyto",
+          "brand": "修丽可",
+          "product_name": "色修精华",
+          "queries": [
+            "修丽可 色修精华 避雷 翻车",
+            "修丽可 色修精华 改版 新版 变稀",
+            "修丽可 色修精华 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "skinceuticals_phyto",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-skinceuticals_ha",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：修丽可 紫米精华",
+        "params": {
+          "sku_id": "skinceuticals_ha",
+          "brand": "修丽可",
+          "product_name": "紫米精华",
+          "queries": [
+            "修丽可 紫米精华 避雷 翻车",
+            "修丽可 紫米精华 改版 新版 变稀",
+            "修丽可 紫米精华 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "skinceuticals_ha",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-lrp_b5_plus",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：理肤泉 B5+多效修复霜",
+        "params": {
+          "sku_id": "lrp_b5_plus",
+          "brand": "理肤泉",
+          "product_name": "B5+多效修复霜",
+          "queries": [
+            "理肤泉 B5+多效修复霜 避雷 翻车",
+            "理肤泉 B5+多效修复霜 改版 新版 变稀",
+            "理肤泉 B5+多效修复霜 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "lrp_b5_plus",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-winona_cream",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：薇诺娜 舒敏保湿特护霜",
+        "params": {
+          "sku_id": "winona_cream",
+          "brand": "薇诺娜",
+          "product_name": "舒敏保湿特护霜",
+          "queries": [
+            "薇诺娜 舒敏保湿特护霜 避雷 翻车",
+            "薇诺娜 舒敏保湿特护霜 改版 新版 变稀",
+            "薇诺娜 舒敏保湿特护霜 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "winona_cream",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-chuyin_azelaic",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：初尹 15%壬二酸精华乳",
+        "params": {
+          "sku_id": "chuyin_azelaic",
+          "brand": "初尹",
+          "product_name": "15%壬二酸精华乳",
+          "queries": [
+            "初尹 15%壬二酸精华乳 避雷 翻车",
+            "初尹 15%壬二酸精华乳 改版 新版 变稀",
+            "初尹 15%壬二酸精华乳 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "chuyin_azelaic",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-biohyalux_gauze",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：润百颜 白纱布次抛 4.0",
+        "params": {
+          "sku_id": "biohyalux_gauze",
+          "brand": "润百颜",
+          "product_name": "白纱布次抛 4.0",
+          "queries": [
+            "润百颜 白纱布次抛 4.0 避雷 翻车",
+            "润百颜 白纱布次抛 4.0 改版 新版 变稀",
+            "润百颜 白纱布次抛 4.0 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "biohyalux_gauze",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-hbn_glow_toner",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：HBN α-熊果苷发光水",
+        "params": {
+          "sku_id": "hbn_glow_toner",
+          "brand": "HBN",
+          "product_name": "α-熊果苷发光水",
+          "queries": [
+            "HBN α-熊果苷发光水 避雷 翻车",
+            "HBN α-熊果苷发光水 改版 新版 变稀",
+            "HBN α-熊果苷发光水 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "hbn_glow_toner",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-hbn_arbutin_serum",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：HBN α-熊果苷发光乳",
+        "params": {
+          "sku_id": "hbn_arbutin_serum",
+          "brand": "HBN",
+          "product_name": "α-熊果苷发光乳",
+          "queries": [
+            "HBN α-熊果苷发光乳 避雷 翻车",
+            "HBN α-熊果苷发光乳 改版 新版 变稀",
+            "HBN α-熊果苷发光乳 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "hbn_arbutin_serum",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-hbn_retinol_cream",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：HBN 双A醇晚霜",
+        "params": {
+          "sku_id": "hbn_retinol_cream",
+          "brand": "HBN",
+          "product_name": "双A醇晚霜",
+          "queries": [
+            "HBN 双A醇晚霜 避雷 翻车",
+            "HBN 双A醇晚霜 改版 新版 变稀",
+            "HBN 双A醇晚霜 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "hbn_retinol_cream",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-drwu_mandelic_6",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：DR.WU达尔肤 6%杏仁酸精华",
+        "params": {
+          "sku_id": "drwu_mandelic_6",
+          "brand": "DR.WU达尔肤",
+          "product_name": "6%杏仁酸精华",
+          "queries": [
+            "DR.WU达尔肤 6%杏仁酸精华 避雷 翻车",
+            "DR.WU达尔肤 6%杏仁酸精华 改版 新版 变稀",
+            "DR.WU达尔肤 6%杏仁酸精华 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "drwu_mandelic_6",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-drwu_mandelic_8",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：DR.WU达尔肤 8%杏仁酸精华",
+        "params": {
+          "sku_id": "drwu_mandelic_8",
+          "brand": "DR.WU达尔肤",
+          "product_name": "8%杏仁酸精华",
+          "queries": [
+            "DR.WU达尔肤 8%杏仁酸精华 避雷 翻车",
+            "DR.WU达尔肤 8%杏仁酸精华 改版 新版 变稀",
+            "DR.WU达尔肤 8%杏仁酸精华 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "drwu_mandelic_8",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-drwu_mandelic_18",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：DR.WU达尔肤 18%杏仁酸精华",
+        "params": {
+          "sku_id": "drwu_mandelic_18",
+          "brand": "DR.WU达尔肤",
+          "product_name": "18%杏仁酸精华",
+          "queries": [
+            "DR.WU达尔肤 18%杏仁酸精华 避雷 翻车",
+            "DR.WU达尔肤 18%杏仁酸精华 改版 新版 变稀",
+            "DR.WU达尔肤 18%杏仁酸精华 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "drwu_mandelic_18",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-to_glycolic",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：The Ordinary 7%甘醇酸爽肤水",
+        "params": {
+          "sku_id": "to_glycolic",
+          "brand": "The Ordinary",
+          "product_name": "7%甘醇酸爽肤水",
+          "queries": [
+            "The Ordinary 7%甘醇酸爽肤水 避雷 翻车",
+            "The Ordinary 7%甘醇酸爽肤水 改版 新版 变稀",
+            "The Ordinary 7%甘醇酸爽肤水 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "to_glycolic",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-to_niacinamide",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：The Ordinary 10%烟酰胺+1%锌精华",
+        "params": {
+          "sku_id": "to_niacinamide",
+          "brand": "The Ordinary",
+          "product_name": "10%烟酰胺+1%锌精华",
+          "queries": [
+            "The Ordinary 10%烟酰胺+1%锌精华 避雷 翻车",
+            "The Ordinary 10%烟酰胺+1%锌精华 改版 新版 变稀",
+            "The Ordinary 10%烟酰胺+1%锌精华 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "to_niacinamide",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-to_aha_bha",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：The Ordinary 30%果酸+2%水杨酸面膜（血面膜）",
+        "params": {
+          "sku_id": "to_aha_bha",
+          "brand": "The Ordinary",
+          "product_name": "30%果酸+2%水杨酸面膜（血面膜）",
+          "queries": [
+            "The Ordinary 30%果酸+2%水杨酸面膜（血面膜） 避雷 翻车",
+            "The Ordinary 30%果酸+2%水杨酸面膜（血面膜） 改版 新版 变稀",
+            "The Ordinary 30%果酸+2%水杨酸面膜（血面膜） 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "to_aha_bha",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-to_caffeine",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：The Ordinary 5%咖啡因眼精华",
+        "params": {
+          "sku_id": "to_caffeine",
+          "brand": "The Ordinary",
+          "product_name": "5%咖啡因眼精华",
+          "queries": [
+            "The Ordinary 5%咖啡因眼精华 避雷 翻车",
+            "The Ordinary 5%咖啡因眼精华 改版 新版 变稀",
+            "The Ordinary 5%咖啡因眼精华 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "to_caffeine",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-to_azelaic",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：The Ordinary 10%壬二酸悬浮乳",
+        "params": {
+          "sku_id": "to_azelaic",
+          "brand": "The Ordinary",
+          "product_name": "10%壬二酸悬浮乳",
+          "queries": [
+            "The Ordinary 10%壬二酸悬浮乳 避雷 翻车",
+            "The Ordinary 10%壬二酸悬浮乳 改版 新版 变稀",
+            "The Ordinary 10%壬二酸悬浮乳 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "to_azelaic",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-to_arbutin",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：The Ordinary 2%熊果苷+透明质酸精华",
+        "params": {
+          "sku_id": "to_arbutin",
+          "brand": "The Ordinary",
+          "product_name": "2%熊果苷+透明质酸精华",
+          "queries": [
+            "The Ordinary 2%熊果苷+透明质酸精华 避雷 翻车",
+            "The Ordinary 2%熊果苷+透明质酸精华 改版 新版 变稀",
+            "The Ordinary 2%熊果苷+透明质酸精华 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "to_arbutin",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-to_salicylic",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：The Ordinary 2%水杨酸精华",
+        "params": {
+          "sku_id": "to_salicylic",
+          "brand": "The Ordinary",
+          "product_name": "2%水杨酸精华",
+          "queries": [
+            "The Ordinary 2%水杨酸精华 避雷 翻车",
+            "The Ordinary 2%水杨酸精华 改版 新版 变稀",
+            "The Ordinary 2%水杨酸精华 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "to_salicylic",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-to_b5_ha",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：The Ordinary 2%玻尿酸+B5精华",
+        "params": {
+          "sku_id": "to_b5_ha",
+          "brand": "The Ordinary",
+          "product_name": "2%玻尿酸+B5精华",
+          "queries": [
+            "The Ordinary 2%玻尿酸+B5精华 避雷 翻车",
+            "The Ordinary 2%玻尿酸+B5精华 改版 新版 变稀",
+            "The Ordinary 2%玻尿酸+B5精华 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "to_b5_ha",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-cerave_lotion",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：适乐肤 C乳保湿润肤乳",
+        "params": {
+          "sku_id": "cerave_lotion",
+          "brand": "适乐肤",
+          "product_name": "C乳保湿润肤乳",
+          "queries": [
+            "适乐肤 C乳保湿润肤乳 避雷 翻车",
+            "适乐肤 C乳保湿润肤乳 改版 新版 变稀",
+            "适乐肤 C乳保湿润肤乳 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "cerave_lotion",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-cerave_cream",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：适乐肤 C霜修护润肤霜",
+        "params": {
+          "sku_id": "cerave_cream",
+          "brand": "适乐肤",
+          "product_name": "C霜修护润肤霜",
+          "queries": [
+            "适乐肤 C霜修护润肤霜 避雷 翻车",
+            "适乐肤 C霜修护润肤霜 改版 新版 变稀",
+            "适乐肤 C霜修护润肤霜 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "cerave_cream",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-cerave_pm",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：适乐肤 PM夜间修护乳",
+        "params": {
+          "sku_id": "cerave_pm",
+          "brand": "适乐肤",
+          "product_name": "PM夜间修护乳",
+          "queries": [
+            "适乐肤 PM夜间修护乳 避雷 翻车",
+            "适乐肤 PM夜间修护乳 改版 新版 变稀",
+            "适乐肤 PM夜间修护乳 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "cerave_pm",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-cerave_sa_cleanser",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：适乐肤 水杨酸焕肤净颜洁面啫喱",
+        "params": {
+          "sku_id": "cerave_sa_cleanser",
+          "brand": "适乐肤",
+          "product_name": "水杨酸焕肤净颜洁面啫喱",
+          "queries": [
+            "适乐肤 水杨酸焕肤净颜洁面啫喱 避雷 翻车",
+            "适乐肤 水杨酸焕肤净颜洁面啫喱 改版 新版 变稀",
+            "适乐肤 水杨酸焕肤净颜洁面啫喱 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "cerave_sa_cleanser",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-cerave_hydrating",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：适乐肤 温和保湿洁面乳",
+        "params": {
+          "sku_id": "cerave_hydrating",
+          "brand": "适乐肤",
+          "product_name": "温和保湿洁面乳",
+          "queries": [
+            "适乐肤 温和保湿洁面乳 避雷 翻车",
+            "适乐肤 温和保湿洁面乳 改版 新版 变稀",
+            "适乐肤 温和保湿洁面乳 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "cerave_hydrating",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-cerave_resurfacing",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：适乐肤 A醇蓝瓶焕肤精华",
+        "params": {
+          "sku_id": "cerave_resurfacing",
+          "brand": "适乐肤",
+          "product_name": "A醇蓝瓶焕肤精华",
+          "queries": [
+            "适乐肤 A醇蓝瓶焕肤精华 避雷 翻车",
+            "适乐肤 A醇蓝瓶焕肤精华 改版 新版 变稀",
+            "适乐肤 A醇蓝瓶焕肤精华 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "cerave_resurfacing",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-neutrogena_blue_tube",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：露得清 小蓝管A醇晚霜",
+        "params": {
+          "sku_id": "neutrogena_blue_tube",
+          "brand": "露得清",
+          "product_name": "小蓝管A醇晚霜",
+          "queries": [
+            "露得清 小蓝管A醇晚霜 避雷 翻车",
+            "露得清 小蓝管A醇晚霜 改版 新版 变稀",
+            "露得清 小蓝管A醇晚霜 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "neutrogena_blue_tube",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-neutrogena_purple_tube",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：露得清 小紫管焕采晚霜",
+        "params": {
+          "sku_id": "neutrogena_purple_tube",
+          "brand": "露得清",
+          "product_name": "小紫管焕采晚霜",
+          "queries": [
+            "露得清 小紫管焕采晚霜 避雷 翻车",
+            "露得清 小紫管焕采晚霜 改版 新版 变稀",
+            "露得清 小紫管焕采晚霜 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "neutrogena_purple_tube",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-neutrogena_jar",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：露得清 超A面霜",
+        "params": {
+          "sku_id": "neutrogena_jar",
+          "brand": "露得清",
+          "product_name": "超A面霜",
+          "queries": [
+            "露得清 超A面霜 避雷 翻车",
+            "露得清 超A面霜 改版 新版 变稀",
+            "露得清 超A面霜 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "neutrogena_jar",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-neutrogena_night",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：露得清 银瓶按压A醇晚霜",
+        "params": {
+          "sku_id": "neutrogena_night",
+          "brand": "露得清",
+          "product_name": "银瓶按压A醇晚霜",
+          "queries": [
+            "露得清 银瓶按压A醇晚霜 避雷 翻车",
+            "露得清 银瓶按压A醇晚霜 改版 新版 变稀",
+            "露得清 银瓶按压A醇晚霜 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "neutrogena_night",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-skinceuticals_age",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：修丽可 AGE紧致抗糖面霜",
+        "params": {
+          "sku_id": "skinceuticals_age",
+          "brand": "修丽可",
+          "product_name": "AGE紧致抗糖面霜",
+          "queries": [
+            "修丽可 AGE紧致抗糖面霜 避雷 翻车",
+            "修丽可 AGE紧致抗糖面霜 改版 新版 变稀",
+            "修丽可 AGE紧致抗糖面霜 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "skinceuticals_age",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-origins_mushroom_toner",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：悦木之源 灵芝焕能好底子精华水（菌菇水）",
+        "params": {
+          "sku_id": "origins_mushroom_toner",
+          "brand": "悦木之源",
+          "product_name": "灵芝焕能好底子精华水（菌菇水）",
+          "queries": [
+            "悦木之源 灵芝焕能好底子精华水（菌菇水） 避雷 翻车",
+            "悦木之源 灵芝焕能好底子精华水（菌菇水） 改版 新版 变稀",
+            "悦木之源 灵芝焕能好底子精华水（菌菇水） 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "origins_mushroom_toner",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-cpb_uv_cream",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：CPB肌肤之钥 御龄防晒乳霜 SPF50+",
+        "params": {
+          "sku_id": "cpb_uv_cream",
+          "brand": "CPB肌肤之钥",
+          "product_name": "御龄防晒乳霜 SPF50+",
+          "queries": [
+            "CPB肌肤之钥 御龄防晒乳霜 SPF50+ 避雷 翻车",
+            "CPB肌肤之钥 御龄防晒乳霜 SPF50+ 改版 新版 变稀",
+            "CPB肌肤之钥 御龄防晒乳霜 SPF50+ 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "cpb_uv_cream",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-shiseido_vital_lotion",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：资生堂 悦薇珀翡紧颜亮肤乳",
+        "params": {
+          "sku_id": "shiseido_vital_lotion",
+          "brand": "资生堂",
+          "product_name": "悦薇珀翡紧颜亮肤乳",
+          "queries": [
+            "资生堂 悦薇珀翡紧颜亮肤乳 避雷 翻车",
+            "资生堂 悦薇珀翡紧颜亮肤乳 改版 新版 变稀",
+            "资生堂 悦薇珀翡紧颜亮肤乳 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "shiseido_vital_lotion",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-bufang_caffeine_eye",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：毕生之研 早安咖啡因眼霜",
+        "params": {
+          "sku_id": "bufang_caffeine_eye",
+          "brand": "毕生之研",
+          "product_name": "早安咖啡因眼霜",
+          "queries": [
+            "毕生之研 早安咖啡因眼霜 避雷 翻车",
+            "毕生之研 早安咖啡因眼霜 改版 新版 变稀",
+            "毕生之研 早安咖啡因眼霜 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "bufang_caffeine_eye",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-biohyalux_gauze_3",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：润百颜 白纱布次抛 3.0",
+        "params": {
+          "sku_id": "biohyalux_gauze_3",
+          "brand": "润百颜",
+          "product_name": "白纱布次抛 3.0",
+          "queries": [
+            "润百颜 白纱布次抛 3.0 避雷 翻车",
+            "润百颜 白纱布次抛 3.0 改版 新版 变稀",
+            "润百颜 白纱布次抛 3.0 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "biohyalux_gauze_3",
+        "cooldown_days": 30
+      },
+      {
+        "task_id": "P2-SKU-haa_lip_balm",
+        "endpoint_slot": "sku_search",
+        "target_table": "04",
+        "label": "SKU 弹药深采：Haa 神经酰胺润唇膏",
+        "params": {
+          "sku_id": "haa_lip_balm",
+          "brand": "Haa",
+          "product_name": "神经酰胺润唇膏",
+          "queries": [
+            "Haa 神经酰胺润唇膏 避雷 翻车",
+            "Haa 神经酰胺润唇膏 改版 新版 变稀",
+            "Haa 神经酰胺润唇膏 真假 对比 怎么选"
+          ]
+        },
+        "cooldown_bucket": "skus",
+        "cooldown_key": "haa_lip_balm",
+        "cooldown_days": 30
+      }
+    ],
+    "P3_dual_probes": [
+      {
+        "task_id": "P3-PROBE-01",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：次抛精华出差怎么带",
+        "params": {
+          "keyword": "次抛精华出差怎么带",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "次抛精华出差怎么带",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-02",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：韩国oliveyoung护肤",
+        "params": {
+          "keyword": "韩国oliveyoung护肤",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "韩国oliveyoung护肤",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-03",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：护肤智商税拔草",
+        "params": {
+          "keyword": "护肤智商税拔草",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "护肤智商税拔草",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-04",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：贵妇面霜真心话",
+        "params": {
+          "keyword": "贵妇面霜真心话",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "贵妇面霜真心话",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-05",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：过年急救护肤清单",
+        "params": {
+          "keyword": "过年急救护肤清单",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "过年急救护肤清单",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-06",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：早春换季泛红修护",
+        "params": {
+          "keyword": "早春换季泛红修护",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "早春换季泛红修护",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-07",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：水杨酸壬二酸搭配",
+        "params": {
+          "keyword": "水杨酸壬二酸搭配",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "水杨酸壬二酸搭配",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-08",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：果酸水去黑头",
+        "params": {
+          "keyword": "果酸水去黑头",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "果酸水去黑头",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-09",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：油橄榄精华退红",
+        "params": {
+          "keyword": "油橄榄精华退红",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "油橄榄精华退红",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-10",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：传明酸精华怎么选",
+        "params": {
+          "keyword": "传明酸精华怎么选",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "传明酸精华怎么选",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-11",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：玻色因面霜对比",
+        "params": {
+          "keyword": "玻色因面霜对比",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "玻色因面霜对比",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-12",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：烟酰胺搓泥怎么办",
+        "params": {
+          "keyword": "烟酰胺搓泥怎么办",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "烟酰胺搓泥怎么办",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-13",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：宝拉水杨酸湿敷",
+        "params": {
+          "keyword": "宝拉水杨酸湿敷",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "宝拉水杨酸湿敷",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-14",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：博乐达水杨酸翻车",
+        "params": {
+          "keyword": "博乐达水杨酸翻车",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "博乐达水杨酸翻车",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-15",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：修丽可CE搭配",
+        "params": {
+          "keyword": "修丽可CE搭配",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "修丽可CE搭配",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-16",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：修丽可色修退红",
+        "params": {
+          "keyword": "修丽可色修退红",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "修丽可色修退红",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-17",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：TO烟酰胺搓泥",
+        "params": {
+          "keyword": "TO烟酰胺搓泥",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "TO烟酰胺搓泥",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-18",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：TO甘醇酸用法",
+        "params": {
+          "keyword": "TO甘醇酸用法",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "TO甘醇酸用法",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-19",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：杏仁酸刷酸脱皮",
+        "params": {
+          "keyword": "杏仁酸刷酸脱皮",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "杏仁酸刷酸脱皮",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-20",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：壬二酸爆痘耐受",
+        "params": {
+          "keyword": "壬二酸爆痘耐受",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "壬二酸爆痘耐受",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-21",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：A醇和酸怎么叠",
+        "params": {
+          "keyword": "A醇和酸怎么叠",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "A醇和酸怎么叠",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-22",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：VC精华氧化发黄",
+        "params": {
+          "keyword": "VC精华氧化发黄",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "VC精华氧化发黄",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-23",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：依克多因修护精华",
+        "params": {
+          "keyword": "依克多因修护精华",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "依克多因修护精华",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-24",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：蓝铜胜肽搭配禁忌",
+        "params": {
+          "keyword": "蓝铜胜肽搭配禁忌",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "蓝铜胜肽搭配禁忌",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-25",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：干皮秋冬用油",
+        "params": {
+          "keyword": "干皮秋冬用油",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "干皮秋冬用油",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-26",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：脂皮面霜推荐",
+        "params": {
+          "keyword": "脂皮面霜推荐",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "脂皮面霜推荐",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-27",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：智妍面霜用法",
+        "params": {
+          "keyword": "智妍面霜用法",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "智妍面霜用法",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-28",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：小棕瓶干皮实测",
+        "params": {
+          "keyword": "小棕瓶干皮实测",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "小棕瓶干皮实测",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-29",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：源力2.0和3.0",
+        "params": {
+          "keyword": "源力2.0和3.0",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "源力2.0和3.0",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-30",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：娇韵诗双萃混油",
+        "params": {
+          "keyword": "娇韵诗双萃混油",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "娇韵诗双萃混油",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-31",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：林清轩山茶花油",
+        "params": {
+          "keyword": "林清轩山茶花油",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "林清轩山茶花油",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-32",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：海蓝之谜经典vsSoft",
+        "params": {
+          "keyword": "海蓝之谜经典vsSoft",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "海蓝之谜经典vsSoft",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-33",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：可复美敷料怎么选",
+        "params": {
+          "keyword": "可复美敷料怎么选",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "可复美敷料怎么选",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-34",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：敷尔佳白膜改版",
+        "params": {
+          "keyword": "敷尔佳白膜改版",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "敷尔佳白膜改版",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-35",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：玉泽红白罐区别",
+        "params": {
+          "keyword": "玉泽红白罐区别",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "玉泽红白罐区别",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-36",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：珂润面霜闷痘",
+        "params": {
+          "keyword": "珂润面霜闷痘",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "珂润面霜闷痘",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-37",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：薇诺娜特护霜新版",
+        "params": {
+          "keyword": "薇诺娜特护霜新版",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "薇诺娜特护霜新版",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-38",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：干敏皮精简护肤",
+        "params": {
+          "keyword": "干敏皮精简护肤",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "干敏皮精简护肤",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-39",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：玫瑰痤疮护肤避雷",
+        "params": {
+          "keyword": "玫瑰痤疮护肤避雷",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "玫瑰痤疮护肤避雷",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-40",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：秋冬卡粉用什么油",
+        "params": {
+          "keyword": "秋冬卡粉用什么油",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "秋冬卡粉用什么油",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-41",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：雅顿金胶粉胶区别",
+        "params": {
+          "keyword": "雅顿金胶粉胶区别",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "雅顿金胶粉胶区别",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-42",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：至本面霜油敏皮",
+        "params": {
+          "keyword": "至本面霜油敏皮",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "至本面霜油敏皮",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-43",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：双抗3.0和4代",
+        "params": {
+          "keyword": "双抗3.0和4代",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "双抗3.0和4代",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-44",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：小黑瓶超修搓泥",
+        "params": {
+          "keyword": "小黑瓶超修搓泥",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "小黑瓶超修搓泥",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-45",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：科颜氏白泥一代二代",
+        "params": {
+          "keyword": "科颜氏白泥一代二代",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "科颜氏白泥一代二代",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-46",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：Mistine泰版国版",
+        "params": {
+          "keyword": "Mistine泰版国版",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "Mistine泰版国版",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-47",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：海蓝之谜精萃水改版",
+        "params": {
+          "keyword": "海蓝之谜精萃水改版",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "海蓝之谜精萃水改版",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-48",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：DUO+M和旧版区别",
+        "params": {
+          "keyword": "DUO+M和旧版区别",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "DUO+M和旧版区别",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-49",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：安热沙假货怎么辨",
+        "params": {
+          "keyword": "安热沙假货怎么辨",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "安热沙假货怎么辨",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-50",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：珀莱雅早C晚A套组",
+        "params": {
+          "keyword": "珀莱雅早C晚A套组",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "珀莱雅早C晚A套组",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-51",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：逐本卸妆油乳化",
+        "params": {
+          "keyword": "逐本卸妆油乳化",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "逐本卸妆油乳化",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-52",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：适乐肤C乳大白罐",
+        "params": {
+          "keyword": "适乐肤C乳大白罐",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "适乐肤C乳大白罐",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-53",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：丝塔芙大白罐变稀",
+        "params": {
+          "keyword": "丝塔芙大白罐变稀",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "丝塔芙大白罐变稀",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-54",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：露得清A醇爆皮",
+        "params": {
+          "keyword": "露得清A醇爆皮",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "露得清A醇爆皮",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-55",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：珀莱雅红宝石3.0",
+        "params": {
+          "keyword": "珀莱雅红宝石3.0",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "珀莱雅红宝石3.0",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-56",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：欧莱雅小蜜罐显黄",
+        "params": {
+          "keyword": "欧莱雅小蜜罐显黄",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "欧莱雅小蜜罐显黄",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-57",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：OLAY超红瓶搓泥",
+        "params": {
+          "keyword": "OLAY超红瓶搓泥",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "OLAY超红瓶搓泥",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-58",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：HBN发光水避雷",
+        "params": {
+          "keyword": "HBN发光水避雷",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "HBN发光水避雷",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-59",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：理肤泉B5厚敷闷痘",
+        "params": {
+          "keyword": "理肤泉B5厚敷闷痘",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "理肤泉B5厚敷闷痘",
+        "cooldown_days": 14
+      },
+      {
+        "task_id": "P3-PROBE-60",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "双词甜区探测：达尔肤杏仁酸浓度",
+        "params": {
+          "keyword": "达尔肤杏仁酸浓度",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes"
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "达尔肤杏仁酸浓度",
+        "cooldown_days": 14
+      }
+    ],
+    "P4_competitor_radar": [
+      {
+        "task_id": "P4-COMP-01",
+        "endpoint_slot": "competitor_profile",
+        "target_table": "03",
+        "label": "对标号正负样本雷达：dee",
+        "params": {
+          "nickname": "dee",
+          "includeNegativeControl": true,
+          "days": 90
+        },
+        "cooldown_bucket": "competitors",
+        "cooldown_key": "dee",
+        "cooldown_days": 7
+      },
+      {
+        "task_id": "P4-COMP-02",
+        "endpoint_slot": "competitor_profile",
+        "target_table": "03",
+        "label": "对标号正负样本雷达：梨的护肤日常",
+        "params": {
+          "nickname": "梨的护肤日常",
+          "includeNegativeControl": true,
+          "days": 90
+        },
+        "cooldown_bucket": "competitors",
+        "cooldown_key": "梨的护肤日常",
+        "cooldown_days": 7
+      },
+      {
+        "task_id": "P4-COMP-03",
+        "endpoint_slot": "competitor_profile",
+        "target_table": "03",
+        "label": "对标号正负样本雷达：炸毛贵妃",
+        "params": {
+          "nickname": "炸毛贵妃",
+          "includeNegativeControl": true,
+          "days": 90
+        },
+        "cooldown_bucket": "competitors",
+        "cooldown_key": "炸毛贵妃",
+        "cooldown_days": 7
+      },
+      {
+        "task_id": "P4-COMP-04",
+        "endpoint_slot": "competitor_profile",
+        "target_table": "03",
+        "label": "对标号正负样本雷达：欣鸽不鸽（成分勤更版",
+        "params": {
+          "nickname": "欣鸽不鸽（成分勤更版",
+          "includeNegativeControl": true,
+          "days": 90
+        },
+        "cooldown_bucket": "competitors",
+        "cooldown_key": "欣鸽不鸽（成分勤更版",
+        "cooldown_days": 7
+      },
+      {
+        "task_id": "P4-COMP-05",
+        "endpoint_slot": "competitor_profile",
+        "target_table": "03",
+        "label": "对标号正负样本雷达：阿宝读博中",
+        "params": {
+          "nickname": "阿宝读博中",
+          "includeNegativeControl": true,
+          "days": 90
+        },
+        "cooldown_bucket": "competitors",
+        "cooldown_key": "阿宝读博中",
+        "cooldown_days": 7
+      },
+      {
+        "task_id": "P4-COMP-06",
+        "endpoint_slot": "competitor_profile",
+        "target_table": "03",
+        "label": "对标号正负样本雷达：比格是个成分党（护肤版）",
+        "params": {
+          "nickname": "比格是个成分党（护肤版）",
+          "includeNegativeControl": true,
+          "days": 90
+        },
+        "cooldown_bucket": "competitors",
+        "cooldown_key": "比格是个成分党（护肤版）",
+        "cooldown_days": 7
+      },
+      {
+        "task_id": "P4-COMP-07",
+        "endpoint_slot": "competitor_profile",
+        "target_table": "03",
+        "label": "对标号正负样本雷达：安娜anna",
+        "params": {
+          "nickname": "安娜anna",
+          "includeNegativeControl": true,
+          "days": 90
+        },
+        "cooldown_bucket": "competitors",
+        "cooldown_key": "安娜anna",
+        "cooldown_days": 7
+      },
+      {
+        "task_id": "P4-COMP-08",
+        "endpoint_slot": "competitor_profile",
+        "target_table": "03",
+        "label": "对标号正负样本雷达：阿泥捏Ani",
+        "params": {
+          "nickname": "阿泥捏Ani",
+          "includeNegativeControl": true,
+          "days": 90
+        },
+        "cooldown_bucket": "competitors",
+        "cooldown_key": "阿泥捏Ani",
+        "cooldown_days": 7
+      },
+      {
+        "task_id": "P4-COMP-09",
+        "endpoint_slot": "competitor_profile",
+        "target_table": "03",
+        "label": "对标号正负样本雷达：粉粉佩奇",
+        "params": {
+          "nickname": "粉粉佩奇",
+          "includeNegativeControl": true,
+          "days": 90
+        },
+        "cooldown_bucket": "competitors",
+        "cooldown_key": "粉粉佩奇",
+        "cooldown_days": 7
+      }
+    ],
+    "P5_seasonal_backfill": [
+      {
+        "task_id": "P5-SEASON-01",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "换季预埋雷达：过年熬夜垮脸急救",
+        "params": {
+          "keyword": "过年熬夜垮脸急救",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes",
+          "isSeasonalPreheat": true
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "seasonal:过年熬夜垮脸急救",
+        "cooldown_days": 21
+      },
+      {
+        "task_id": "P5-SEASON-02",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "换季预埋雷达：春节出门护肤次抛清单",
+        "params": {
+          "keyword": "春节出门护肤次抛清单",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes",
+          "isSeasonalPreheat": true
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "seasonal:春节出门护肤次抛清单",
+        "cooldown_days": 21
+      },
+      {
+        "task_id": "P5-SEASON-03",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "换季预埋雷达：早春换季过敏退红",
+        "params": {
+          "keyword": "早春换季过敏退红",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes",
+          "isSeasonalPreheat": true
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "seasonal:早春换季过敏退红",
+        "cooldown_days": 21
+      },
+      {
+        "task_id": "P5-SEASON-04",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "换季预埋雷达：春季防晒不闷痘",
+        "params": {
+          "keyword": "春季防晒不闷痘",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes",
+          "isSeasonalPreheat": true
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "seasonal:春季防晒不闷痘",
+        "cooldown_days": 21
+      },
+      {
+        "task_id": "P5-SEASON-05",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "换季预埋雷达：开春去黄美白提亮",
+        "params": {
+          "keyword": "开春去黄美白提亮",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes",
+          "isSeasonalPreheat": true
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "seasonal:开春去黄美白提亮",
+        "cooldown_days": 21
+      },
+      {
+        "task_id": "P5-SEASON-06",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "换季预埋雷达：情人节护肤礼盒避雷",
+        "params": {
+          "keyword": "情人节护肤礼盒避雷",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes",
+          "isSeasonalPreheat": true
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "seasonal:情人节护肤礼盒避雷",
+        "cooldown_days": 21
+      },
+      {
+        "task_id": "P5-SEASON-07",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "换季预埋雷达：冬春交替起皮卡粉",
+        "params": {
+          "keyword": "冬春交替起皮卡粉",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes",
+          "isSeasonalPreheat": true
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "seasonal:冬春交替起皮卡粉",
+        "cooldown_days": 21
+      },
+      {
+        "task_id": "P5-SEASON-08",
+        "endpoint_slot": "search_probe",
+        "target_table": "01",
+        "label": "换季预埋雷达：复工熬夜暗沉救星",
+        "params": {
+          "keyword": "复工熬夜暗沉救星",
+          "category": "护肤",
+          "noteType": "图文",
+          "days": 30,
+          "sort": "likes",
+          "isSeasonalPreheat": true
+        },
+        "cooldown_bucket": "dual_probes",
+        "cooldown_key": "seasonal:复工熬夜暗沉救星",
+        "cooldown_days": 21
+      }
+    ]
+  }
+}

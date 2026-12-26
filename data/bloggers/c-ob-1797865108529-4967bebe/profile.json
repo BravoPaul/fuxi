@@ -1,0 +1,69 @@
+{
+  "blogger_id": "c-ob-1797865108529-4967bebe",
+  "name": "可可爱护肤（成分党版）",
+  "xhs_handle": "@可可爱护肤（成分党版）",
+  "org_id": "org-1797766884220-98aa582b",
+  "org_name": "杭州亚优文化",
+  "vertical": "skincare",
+  "format": "image_text",
+  "archetype": "B4",
+  "positioning": "不露脸原相机实拍｜MCN签约博主孵化·生活场景种草陪伴号；你在「杭州亚优文化」矩阵里主打【生活场景种草陪伴号】，深耕「MCN签约博主孵化」一线视角（用真实日常切片与随手好物体验建立高信任陪伴感），与同机构伙伴错位互补，把你的「目标驱动型签约博主」放大成高信任账号标签。",
+  "content_pillars": [
+    "本行外人不知道的避坑实话",
+    "日常高频实用清单",
+    "真实日常切片与互动问答"
+  ],
+  "preferred_templates": [
+    "T9",
+    "T6",
+    "T2",
+    "T5"
+  ],
+  "hard_boundaries": [
+    "不露脸拍摄/出镜",
+    "仅居家/桌面场景，不拍门店或外部场地"
+  ],
+  "organic_only": true,
+  "metrics_baseline": {
+    "fans": 1216,
+    "author_median_likes": 18.5,
+    "baseline_slr": 0.3154,
+    "baseline_pcqi": 44.1,
+    "total_archived_notes": 62,
+    "notes_with_saves": 28,
+    "notes_with_comments": 16
+  },
+  "source_meta": {
+    "imported_at": "2026-12-25T08:12:57.116Z",
+    "import_mode": "remote_readonly_get",
+    "showme_creator_id": "c-ob-1797865108529-4967bebe",
+    "recent_notes_source": "external_xhs_cache",
+    "xiujian_exact_match": {
+      "nickname": "可可爱护肤（成分党版）",
+      "notes_merged": 54
+    },
+    "has_context_cache": false,
+    "context_cache_summary": "",
+    "role_title": "MCN 签约博主孵化 · 机构矩阵号",
+    "agent_slogan": "每天 3 分钟拍图说大实话，稳步打造高信任个人IP",
+    "account_type": "org_member",
+    "xhs_account_id": "https://xhslink.com/o/AtdKBe6R4cg",
+    "xhs_user_id": "5ef547f90000000001004152",
+    "monitor_keywords": [],
+    "benchmark_accounts": [],
+    "memories": [
+      {
+        "category": "商业偏好",
+        "content": "博主成长目标：粉丝 1 万粉｜月广告收入 5千–1万 / 月｜私域直播：暂不考虑，专注图文与接广｜出镜底线：不露脸（手部/产品/桌面实拍）"
+      }
+    ],
+    "past_topic_titles": [],
+    "format_breakdown": {
+      "primaryFormat": "image_text",
+      "videoRatio": 0.13,
+      "totalNotes": 62,
+      "videoNotes": 8,
+      "imageNotes": 54
+    }
+  }
+}

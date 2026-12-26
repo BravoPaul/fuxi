@@ -1,0 +1,4026 @@
+{
+  "builtAt": "2026-12-24T17:10:10.726Z",
+  "totalTrackedBloggers": 50,
+  "skincareBloggers": 49,
+  "nonSkincareOutliers": 1,
+  "archetypeSummary": {
+    "B1": {
+      "label": "B1 · 成分配方/文献解析型",
+      "bloggerCount": 9,
+      "bloggers": [
+        "欣鸽不鸽（成分勤更版",
+        "阿宝读博中",
+        "kiki不吃鱼（成分版）",
+        "简仔Jane",
+        "dee",
+        "成分党馒馒子",
+        "阿宁（护肤版）",
+        "护肤圈卧底小号",
+        "冰镇脑花（成分版"
+      ],
+      "dominantTemplates": [
+        "T2",
+        "T10",
+        "T8"
+      ],
+      "totalNotesAll": 224,
+      "imageTextNotesValid": 220,
+      "medFans": 13789,
+      "medLikes": 325,
+      "medSLR": 0.5376,
+      "medPCQI": 48.7,
+      "pctSA": 0.1455,
+      "pctWcmGe2x": 0.1318
+    },
+    "B2": {
+      "label": "B2 · 行业内幕/产品经理锐评型",
+      "bloggerCount": 14,
+      "bloggers": [
+        "李想富",
+        "o麦嘎",
+        "金三米（资讯版）",
+        "三旬老奶xiexie",
+        "护肤品开发-短腿sk",
+        "扒成分的厚礼蟹（活人版）",
+        "钮祜禄芝士（护肤成分版",
+        "忧郁懒大王",
+        "懂成分的甄嬛（活人版）",
+        "关我西多士",
+        "ForReals",
+        "比格是个成分党（护肤版）",
+        "钟国仁",
+        "美妆圈陆恒"
+      ],
+      "dominantTemplates": [
+        "T1",
+        "T8",
+        "T3",
+        "T10"
+      ],
+      "totalNotesAll": 529,
+      "imageTextNotesValid": 525,
+      "medFans": 15070,
+      "medLikes": 341,
+      "medSLR": 0.5946,
+      "medPCQI": 52.2,
+      "pctSA": 0.1333,
+      "pctWcmGe2x": 0.0819
+    },
+    "B3": {
+      "label": "B3 · 备忘录/纯干货清单流型",
+      "bloggerCount": 9,
+      "bloggers": [
+        "薛珍珠",
+        "炸毛贵妃",
+        "烤蹄子（护肤版）",
+        "姜十一",
+        "CC护肤测评",
+        "樱桃味的小丸子",
+        "如此美萌的我们bot",
+        "福尔摩斯嘻",
+        "有啤酒肚的仙女（护肤版）"
+      ],
+      "dominantTemplates": [
+        "T1",
+        "T3",
+        "T10",
+        "T4"
+      ],
+      "totalNotesAll": 92,
+      "imageTextNotesValid": 89,
+      "medFans": 15466,
+      "medLikes": 569,
+      "medSLR": 0.7249,
+      "medPCQI": 59,
+      "pctSA": 0.2921,
+      "pctWcmGe2x": 0.2289
+    },
+    "B4": {
+      "label": "B4 · 真实肤质/日记实测上岸型",
+      "bloggerCount": 9,
+      "bloggers": [
+        "猫聪明（护肤版）",
+        "乌萨不奇",
+        "梨的护肤日常",
+        "摸鱼的Ep",
+        "不知甜糕底厚（护肤小号",
+        "可可爱护肤（成分党版）",
+        "HongGee",
+        "安娜anna",
+        "阿泥捏Ani"
+      ],
+      "dominantTemplates": [
+        "T9",
+        "T8",
+        "T10"
+      ],
+      "totalNotesAll": 505,
+      "imageTextNotesValid": 307,
+      "medFans": 7370,
+      "medLikes": 203,
+      "medSLR": 0.5541,
+      "medPCQI": 48.3,
+      "pctSA": 0.1889,
+      "pctWcmGe2x": 0.1842
+    },
+    "B5": {
+      "label": "B5 · 购物图鉴/对比红黑榜型",
+      "bloggerCount": 6,
+      "bloggers": [
+        "肉得配蒜",
+        "爱美小椰椰",
+        "螺蛳粉狂热爱好者",
+        "rich 土豆",
+        "粉粉佩奇",
+        "淡人vesper"
+      ],
+      "dominantTemplates": [
+        "T6",
+        "T7",
+        "T5",
+        "T3"
+      ],
+      "totalNotesAll": 27,
+      "imageTextNotesValid": 19,
+      "medFans": 7277,
+      "medLikes": 398,
+      "medSLR": 0.702,
+      "medPCQI": 57,
+      "pctSA": 0.3158,
+      "pctWcmGe2x": 0.1429
+    },
+    "B6": {
+      "label": "B6 · 泛好物/情绪种草带货型",
+      "bloggerCount": 2,
+      "bloggers": [
+        "沉睡辣la",
+        "佛系土豆美女"
+      ],
+      "dominantTemplates": [
+        "T10"
+      ],
+      "totalNotesAll": 125,
+      "imageTextNotesValid": 120,
+      "medFans": 71948,
+      "medLikes": 1212.5,
+      "medSLR": 0.548,
+      "medPCQI": 50.2,
+      "pctSA": 0.0083,
+      "pctWcmGe2x": 0.0083
+    },
+    "OUTLIER": {
+      "label": "OUTLIER · 非护肤对照号",
+      "bloggerCount": 1,
+      "bloggers": [
+        "Simon (创业中)"
+      ],
+      "dominantTemplates": [
+        "T10"
+      ],
+      "totalNotesAll": 27,
+      "imageTextNotesValid": 0,
+      "medFans": 6,
+      "medLikes": null,
+      "medSLR": null,
+      "medPCQI": null,
+      "pctSA": null,
+      "pctWcmGe2x": null
+    }
+  },
+  "templateStatsTracked": {
+    "T1": {
+      "label": "T1 · 备忘录/白底纯干货清单卡",
+      "n": 124,
+      "medLikes": 401,
+      "p75Likes": 1202.5,
+      "medSLR": 0.5888,
+      "medRCR": null,
+      "medLikeFanRatio": 0.0354,
+      "medWCM": 0.995,
+      "pctWcmGe2x": 0.1774,
+      "medPCQI": 52.5,
+      "pctSA": 0.2097
+    },
+    "T2": {
+      "label": "T2 · 表格讲义/参数矩阵筛选卡",
+      "n": 58,
+      "medLikes": 473.5,
+      "p75Likes": 820,
+      "medSLR": 0.6602,
+      "medRCR": 0.1367,
+      "medLikeFanRatio": 0.0388,
+      "medWCM": 1.24,
+      "pctWcmGe2x": 0.2414,
+      "medPCQI": 59.5,
+      "pctSA": 0.3103
+    },
+    "T3": {
+      "label": "T3 · 全线红黑榜/夯到拉梯队锐评",
+      "n": 25,
+      "medLikes": 578,
+      "p75Likes": 1920,
+      "medSLR": 0.5306,
+      "medRCR": null,
+      "medLikeFanRatio": 0.041,
+      "medWCM": 1.125,
+      "pctWcmGe2x": 0.24,
+      "medPCQI": 57.7,
+      "pctSA": 0.32
+    },
+    "T4": {
+      "label": "T4 · 大括号搭配脑图/早晚公式树",
+      "n": 31,
+      "medLikes": 376,
+      "p75Likes": 621.5,
+      "medSLR": 0.7249,
+      "medRCR": null,
+      "medLikeFanRatio": 0.0365,
+      "medWCM": 1,
+      "pctWcmGe2x": 0.1724,
+      "medPCQI": 51.5,
+      "pctSA": 0.2258
+    },
+    "T5": {
+      "label": "T5 · 肤质横排泳道/深色图鉴选型卡",
+      "n": 18,
+      "medLikes": 396.5,
+      "p75Likes": 471.3,
+      "medSLR": 0.5646,
+      "medRCR": null,
+      "medLikeFanRatio": 0.0533,
+      "medWCM": 1.291,
+      "pctWcmGe2x": 0.3333,
+      "medPCQI": 61,
+      "pctSA": 0.2778
+    },
+    "T6": {
+      "label": "T6 · 购物车/App截图+荧光贴字锐评",
+      "n": 71,
+      "medLikes": 354,
+      "p75Likes": 492,
+      "medSLR": 0.6778,
+      "medRCR": null,
+      "medLikeFanRatio": 0.031,
+      "medWCM": 1.084,
+      "pctWcmGe2x": 0.2143,
+      "medPCQI": 55.3,
+      "pctSA": 0.2817
+    },
+    "T7": {
+      "label": "T7 · 红棕三词标横评/黑底白字长贴条",
+      "n": 13,
+      "medLikes": 412,
+      "p75Likes": 554,
+      "medSLR": 0.4004,
+      "medRCR": null,
+      "medLikeFanRatio": 0.0457,
+      "medWCM": 1.163,
+      "pctWcmGe2x": 0.1111,
+      "medPCQI": 60,
+      "pctSA": 0.2308
+    },
+    "T8": {
+      "label": "T8 · 单品深扒/成分祛魅Q&A卡",
+      "n": 233,
+      "medLikes": 325,
+      "p75Likes": 442,
+      "medSLR": 0.6,
+      "medRCR": 0.1138,
+      "medLikeFanRatio": 0.0314,
+      "medWCM": 0.997,
+      "pctWcmGe2x": 0.0472,
+      "medPCQI": 51.5,
+      "pctSA": 0.1159
+    },
+    "T9": {
+      "label": "T9 · 保姆级跟练/问题肌SOP步骤卡",
+      "n": 78,
+      "medLikes": 408.5,
+      "p75Likes": 599.3,
+      "medSLR": 0.544,
+      "medRCR": null,
+      "medLikeFanRatio": 0.0369,
+      "medWCM": 1.039,
+      "pctWcmGe2x": 0.1795,
+      "medPCQI": 54.7,
+      "pctSA": 0.2692
+    },
+    "T10": {
+      "label": "T10 · 情绪钩子/悬念好物短图文",
+      "n": 629,
+      "medLikes": 328,
+      "p75Likes": 617,
+      "medSLR": 0.5443,
+      "medRCR": 0.1308,
+      "medLikeFanRatio": 0.0181,
+      "medWCM": 0.984,
+      "pctWcmGe2x": 0.09,
+      "medPCQI": 47.4,
+      "pctSA": 0.0922
+    }
+  },
+  "templateStatsFirstData": {
+    "T1": {
+      "label": "T1 · 备忘录/白底纯干货清单卡",
+      "n": 19,
+      "medLikes": 3764,
+      "p75Likes": 5443.5,
+      "medSLR": 0.7936,
+      "medRCR": null,
+      "medLikeFanRatio": 0.2179,
+      "medWCM": 1,
+      "pctWcmGe2x": 0.3684,
+      "medPCQI": 74.1,
+      "pctSA": 0.5263
+    },
+    "T2": {
+      "label": "T2 · 表格讲义/参数矩阵筛选卡",
+      "n": 17,
+      "medLikes": 539,
+      "p75Likes": 2485,
+      "medSLR": 0.9208,
+      "medRCR": 0.1367,
+      "medLikeFanRatio": 0.0416,
+      "medWCM": 1,
+      "pctWcmGe2x": 0.4118,
+      "medPCQI": 67.4,
+      "pctSA": 0.4706
+    },
+    "T3": {
+      "label": "T3 · 全线红黑榜/夯到拉梯队锐评",
+      "n": 7,
+      "medLikes": 14000,
+      "p75Likes": 31500,
+      "medSLR": 0.4608,
+      "medRCR": null,
+      "medLikeFanRatio": 0.2633,
+      "medWCM": 1,
+      "pctWcmGe2x": 0.2857,
+      "medPCQI": 58.8,
+      "pctSA": 0.1429
+    },
+    "T4": {
+      "label": "T4 · 大括号搭配脑图/早晚公式树",
+      "n": 9,
+      "medLikes": 360,
+      "p75Likes": 411,
+      "medSLR": 0.7056,
+      "medRCR": null,
+      "medLikeFanRatio": 0.0306,
+      "medWCM": 1,
+      "pctWcmGe2x": 0,
+      "medPCQI": 42.6,
+      "pctSA": 0.1111
+    },
+    "T5": {
+      "label": "T5 · 肤质横排泳道/深色图鉴选型卡",
+      "n": 5,
+      "medLikes": 398,
+      "p75Likes": 412,
+      "medSLR": 0.7743,
+      "medRCR": null,
+      "medLikeFanRatio": 0.0079,
+      "medWCM": 1,
+      "pctWcmGe2x": 0,
+      "medPCQI": 50.6,
+      "pctSA": 0
+    },
+    "T6": {
+      "label": "T6 · 购物车/App截图+荧光贴字锐评",
+      "n": 12,
+      "medLikes": 477,
+      "p75Likes": 845.8,
+      "medSLR": 0.6489,
+      "medRCR": null,
+      "medLikeFanRatio": 0.094,
+      "medWCM": 1.046,
+      "pctWcmGe2x": 0.2727,
+      "medPCQI": 68.6,
+      "pctSA": 0.5
+    },
+    "T7": {
+      "label": "T7 · 红棕三词标横评/黑底白字长贴条",
+      "n": 4,
+      "medLikes": 363.5,
+      "p75Likes": 473.8,
+      "medSLR": 0.3475,
+      "medRCR": null,
+      "medLikeFanRatio": 0.05,
+      "medWCM": null,
+      "pctWcmGe2x": null,
+      "medPCQI": 55.2,
+      "pctSA": 0.25
+    },
+    "T8": {
+      "label": "T8 · 单品深扒/成分祛魅Q&A卡",
+      "n": 16,
+      "medLikes": 1053.5,
+      "p75Likes": 1989,
+      "medSLR": 0.769,
+      "medRCR": 0.1138,
+      "medLikeFanRatio": 0.0434,
+      "medWCM": 1.012,
+      "pctWcmGe2x": 0.125,
+      "medPCQI": 63.5,
+      "pctSA": 0.375
+    },
+    "T9": {
+      "label": "T9 · 保姆级跟练/问题肌SOP步骤卡",
+      "n": 1,
+      "medLikes": 547,
+      "p75Likes": 547,
+      "medSLR": 0.3601,
+      "medRCR": null,
+      "medLikeFanRatio": 0.0034,
+      "medWCM": 1.053,
+      "pctWcmGe2x": 0,
+      "medPCQI": 30.4,
+      "pctSA": 0
+    },
+    "T10": {
+      "label": "T10 · 情绪钩子/悬念好物短图文",
+      "n": 12,
+      "medLikes": 3771,
+      "p75Likes": 9877,
+      "medSLR": 0.4378,
+      "medRCR": 0.1308,
+      "medLikeFanRatio": 0.0245,
+      "medWCM": 0.982,
+      "pctWcmGe2x": 0,
+      "medPCQI": 43.9,
+      "pctSA": 0.0833
+    }
+  },
+  "templateStatsHVOrg": {
+    "T1": {
+      "label": "T1 · 备忘录/白底纯干货清单卡",
+      "n": 6,
+      "medLikes": 1943,
+      "p75Likes": 2387.8,
+      "medSLR": 0.4961,
+      "medRCR": 0.0649,
+      "medLikeFanRatio": 0.0396,
+      "medWCM": 0.547,
+      "pctWcmGe2x": 0,
+      "medPCQI": 56.9,
+      "pctSA": 0.3333
+    },
+    "T2": {
+      "label": "T2 · 表格讲义/参数矩阵筛选卡",
+      "n": 1,
+      "medLikes": 2058,
+      "p75Likes": 2058,
+      "medSLR": 0.9679,
+      "medRCR": 0.1367,
+      "medLikeFanRatio": 0.1745,
+      "medWCM": 2.89,
+      "pctWcmGe2x": 1,
+      "medPCQI": 98.7,
+      "pctSA": 1
+    },
+    "T3": {
+      "label": "T3 · 全线红黑榜/夯到拉梯队锐评",
+      "n": 4,
+      "medLikes": 1332.5,
+      "p75Likes": 1428,
+      "medSLR": 0.333,
+      "medRCR": 0.0517,
+      "medLikeFanRatio": 0.122,
+      "medWCM": null,
+      "pctWcmGe2x": null,
+      "medPCQI": 66.2,
+      "pctSA": 0.5
+    },
+    "T4": {
+      "label": "T4 · 大括号搭配脑图/早晚公式树",
+      "n": 1,
+      "medLikes": 5828,
+      "p75Likes": 5828,
+      "medSLR": 0.0726,
+      "medRCR": 0.074,
+      "medLikeFanRatio": 32.5587,
+      "medWCM": 4.877,
+      "pctWcmGe2x": 1,
+      "medPCQI": 77.9,
+      "pctSA": 1
+    },
+    "T5": {
+      "label": "T5 · 肤质横排泳道/深色图鉴选型卡",
+      "n": 2,
+      "medLikes": 1345,
+      "p75Likes": 1425,
+      "medSLR": 0.6184,
+      "medRCR": 0.0764,
+      "medLikeFanRatio": 0.3805,
+      "medWCM": null,
+      "pctWcmGe2x": null,
+      "medPCQI": 95.6,
+      "pctSA": 1
+    },
+    "T6": {
+      "label": "T6 · 购物车/App截图+荧光贴字锐评",
+      "n": 2,
+      "medLikes": 2941,
+      "p75Likes": 3681,
+      "medSLR": 0.4519,
+      "medRCR": 0.06,
+      "medLikeFanRatio": 23.0345,
+      "medWCM": null,
+      "pctWcmGe2x": null,
+      "medPCQI": 95.7,
+      "pctSA": 1
+    },
+    "T8": {
+      "label": "T8 · 单品深扒/成分祛魅Q&A卡",
+      "n": 4,
+      "medLikes": 1608,
+      "p75Likes": 1918.3,
+      "medSLR": 0.6977,
+      "medRCR": 0.0849,
+      "medLikeFanRatio": 0.0712,
+      "medWCM": 1.995,
+      "pctWcmGe2x": 0.3333,
+      "medPCQI": 82.3,
+      "pctSA": 0.75
+    },
+    "T9": {
+      "label": "T9 · 保姆级跟练/问题肌SOP步骤卡",
+      "n": 5,
+      "medLikes": 1695,
+      "p75Likes": 1947,
+      "medSLR": 0.5168,
+      "medRCR": 0.0882,
+      "medLikeFanRatio": 0.6594,
+      "medWCM": null,
+      "pctWcmGe2x": null,
+      "medPCQI": 100,
+      "pctSA": 0.8
+    },
+    "T10": {
+      "label": "T10 · 情绪钩子/悬念好物短图文",
+      "n": 311,
+      "medLikes": 1683,
+      "p75Likes": 2853,
+      "medSLR": 0.1014,
+      "medRCR": 0.0762,
+      "medLikeFanRatio": 0.0669,
+      "medWCM": 1.02,
+      "pctWcmGe2x": 0.0556,
+      "medPCQI": 51.5,
+      "pctSA": 0.3601
+    }
+  },
+  "archetypeTemplateMatrix": {
+    "B1": {
+      "T1": {
+        "notes": 21,
+        "pctOfArchetype": 0.095,
+        "medLikes": 207,
+        "medPCQI": 52.9,
+        "medSLR": 0.6843,
+        "pctSA": 0.19
+      },
+      "T2": {
+        "notes": 26,
+        "pctOfArchetype": 0.118,
+        "medLikes": 506,
+        "medPCQI": 59.1,
+        "medSLR": 0.8558,
+        "pctSA": 0.346
+      },
+      "T3": {
+        "notes": 4,
+        "pctOfArchetype": 0.018,
+        "medLikes": 269,
+        "medPCQI": 46,
+        "medSLR": 0.469,
+        "pctSA": 0
+      },
+      "T4": {
+        "notes": 2,
+        "pctOfArchetype": 0.009,
+        "medLikes": 289.5,
+        "medPCQI": 48.5,
+        "medSLR": 0.6028,
+        "pctSA": 0
+      },
+      "T5": {
+        "notes": 1,
+        "pctOfArchetype": 0.005,
+        "medLikes": 198,
+        "medPCQI": 46.2,
+        "medSLR": 0.5051,
+        "pctSA": 0
+      },
+      "T6": {
+        "notes": 16,
+        "pctOfArchetype": 0.073,
+        "medLikes": 35,
+        "medPCQI": 56.8,
+        "medSLR": 0.7508,
+        "pctSA": 0.313
+      },
+      "T7": {
+        "notes": 2,
+        "pctOfArchetype": 0.009,
+        "medLikes": 423,
+        "medPCQI": 50.9,
+        "medSLR": 0.3805,
+        "pctSA": 0
+      },
+      "T8": {
+        "notes": 40,
+        "pctOfArchetype": 0.182,
+        "medLikes": 349.5,
+        "medPCQI": 48.6,
+        "medSLR": 0.4308,
+        "pctSA": 0.05
+      },
+      "T9": {
+        "notes": 14,
+        "pctOfArchetype": 0.064,
+        "medLikes": 392.5,
+        "medPCQI": 50.5,
+        "medSLR": 0.4182,
+        "pctSA": 0.143
+      },
+      "T10": {
+        "notes": 94,
+        "pctOfArchetype": 0.427,
+        "medLikes": 322,
+        "medPCQI": 45.2,
+        "medSLR": 0.4765,
+        "pctSA": 0.106
+      }
+    },
+    "B2": {
+      "T1": {
+        "notes": 42,
+        "pctOfArchetype": 0.08,
+        "medLikes": 316,
+        "medPCQI": 49.2,
+        "medSLR": 0.4081,
+        "pctSA": 0.119
+      },
+      "T2": {
+        "notes": 21,
+        "pctOfArchetype": 0.04,
+        "medLikes": 443,
+        "medPCQI": 58.6,
+        "medSLR": 0.6452,
+        "pctSA": 0.143
+      },
+      "T3": {
+        "notes": 10,
+        "pctOfArchetype": 0.019,
+        "medLikes": 1904,
+        "medPCQI": 59.6,
+        "medSLR": 0.4738,
+        "pctSA": 0.3
+      },
+      "T4": {
+        "notes": 3,
+        "pctOfArchetype": 0.006,
+        "medLikes": 453,
+        "medPCQI": 63.5,
+        "medSLR": 0.7656,
+        "pctSA": 0
+      },
+      "T5": {
+        "notes": 2,
+        "pctOfArchetype": 0.004,
+        "medLikes": 765.5,
+        "medPCQI": 62.6,
+        "medSLR": 0.2361,
+        "pctSA": 0
+      },
+      "T6": {
+        "notes": 25,
+        "pctOfArchetype": 0.048,
+        "medLikes": 390,
+        "medPCQI": 53.8,
+        "medSLR": 0.5897,
+        "pctSA": 0.16
+      },
+      "T7": {
+        "notes": 2,
+        "pctOfArchetype": 0.004,
+        "medLikes": 483,
+        "medPCQI": 68.4,
+        "medSLR": 0.6337,
+        "pctSA": 1
+      },
+      "T8": {
+        "notes": 140,
+        "pctOfArchetype": 0.267,
+        "medLikes": 346.5,
+        "medPCQI": 52.2,
+        "medSLR": 0.6854,
+        "pctSA": 0.129
+      },
+      "T9": {
+        "notes": 36,
+        "pctOfArchetype": 0.069,
+        "medLikes": 479.5,
+        "medPCQI": 59.3,
+        "medSLR": 0.5006,
+        "pctSA": 0.278
+      },
+      "T10": {
+        "notes": 244,
+        "pctOfArchetype": 0.465,
+        "medLikes": 297,
+        "medPCQI": 50.3,
+        "medSLR": 0.5738,
+        "pctSA": 0.102
+      }
+    },
+    "B3": {
+      "T1": {
+        "notes": 23,
+        "pctOfArchetype": 0.256,
+        "medLikes": 1563,
+        "medPCQI": 67,
+        "medSLR": 0.7846,
+        "pctSA": 0.478
+      },
+      "T2": {
+        "notes": 1,
+        "pctOfArchetype": 0.011,
+        "medLikes": 2583,
+        "medPCQI": 100,
+        "medSLR": 0.837,
+        "pctSA": 1
+      },
+      "T3": {
+        "notes": 2,
+        "pctOfArchetype": 0.022,
+        "medLikes": 4523,
+        "medPCQI": 100,
+        "medSLR": 0.9602,
+        "pctSA": 1
+      },
+      "T4": {
+        "notes": 23,
+        "pctOfArchetype": 0.256,
+        "medLikes": 360,
+        "medPCQI": 54.8,
+        "medSLR": 0.7097,
+        "pctSA": 0.273
+      },
+      "T5": {
+        "notes": 2,
+        "pctOfArchetype": 0.022,
+        "medLikes": 1681.5,
+        "medPCQI": 77.1,
+        "medSLR": 0.6342,
+        "pctSA": 0.5
+      },
+      "T6": {
+        "notes": 3,
+        "pctOfArchetype": 0.033,
+        "medLikes": 289,
+        "medPCQI": 49.1,
+        "medSLR": null,
+        "pctSA": 0
+      },
+      "T7": {
+        "notes": 1,
+        "pctOfArchetype": 0.011,
+        "medLikes": 529,
+        "medPCQI": 62.8,
+        "medSLR": null,
+        "pctSA": 0
+      },
+      "T8": {
+        "notes": 2,
+        "pctOfArchetype": 0.022,
+        "medLikes": 303.5,
+        "medPCQI": 42.3,
+        "medSLR": null,
+        "pctSA": 0
+      },
+      "T9": {
+        "notes": 8,
+        "pctOfArchetype": 0.089,
+        "medLikes": 381.5,
+        "medPCQI": 55.3,
+        "medSLR": 0.5481,
+        "pctSA": 0.375
+      },
+      "T10": {
+        "notes": 25,
+        "pctOfArchetype": 0.278,
+        "medLikes": 459,
+        "medPCQI": 53.2,
+        "medSLR": 0.4826,
+        "pctSA": 0.08
+      }
+    },
+    "B4": {
+      "T1": {
+        "notes": 17,
+        "pctOfArchetype": 0.055,
+        "medLikes": 242,
+        "medPCQI": 49.9,
+        "medSLR": 0.5557,
+        "pctSA": 0.353
+      },
+      "T2": {
+        "notes": 9,
+        "pctOfArchetype": 0.029,
+        "medLikes": 399,
+        "medPCQI": 68.8,
+        "medSLR": 0.4882,
+        "pctSA": 0.556
+      },
+      "T3": {
+        "notes": 9,
+        "pctOfArchetype": 0.029,
+        "medLikes": 523,
+        "medPCQI": 51.2,
+        "medSLR": 0.5745,
+        "pctSA": 0.333
+      },
+      "T4": {
+        "notes": 2,
+        "pctOfArchetype": 0.007,
+        "medLikes": 893,
+        "medPCQI": 64.6,
+        "medSLR": 1.0093,
+        "pctSA": 0.5
+      },
+      "T5": {
+        "notes": 8,
+        "pctOfArchetype": 0.026,
+        "medLikes": 368.5,
+        "medPCQI": 67.9,
+        "medSLR": 0.5043,
+        "pctSA": 0.5
+      },
+      "T6": {
+        "notes": 13,
+        "pctOfArchetype": 0.042,
+        "medLikes": 249,
+        "medPCQI": 55.5,
+        "medSLR": 0.5994,
+        "pctSA": 0.462
+      },
+      "T7": {
+        "notes": 3,
+        "pctOfArchetype": 0.01,
+        "medLikes": 55,
+        "medPCQI": 61.8,
+        "medSLR": 0.8727,
+        "pctSA": 0
+      },
+      "T8": {
+        "notes": 50,
+        "pctOfArchetype": 0.163,
+        "medLikes": 182.5,
+        "medPCQI": 49.7,
+        "medSLR": 0.512,
+        "pctSA": 0.14
+      },
+      "T9": {
+        "notes": 15,
+        "pctOfArchetype": 0.049,
+        "medLikes": 74,
+        "medPCQI": 43.1,
+        "medSLR": 0.5806,
+        "pctSA": 0.4
+      },
+      "T10": {
+        "notes": 181,
+        "pctOfArchetype": 0.59,
+        "medLikes": 209,
+        "medPCQI": 44.9,
+        "medSLR": 0.544,
+        "pctSA": 0.11
+      }
+    },
+    "B5": {
+      "T3": {
+        "notes": 7,
+        "pctOfArchetype": 0.259,
+        "medLikes": 0,
+        "medPCQI": null,
+        "medSLR": null,
+        "pctSA": null
+      },
+      "T5": {
+        "notes": 6,
+        "pctOfArchetype": 0.222,
+        "medLikes": 405,
+        "medPCQI": 50.6,
+        "medSLR": 0.7743,
+        "pctSA": 0
+      },
+      "T6": {
+        "notes": 10,
+        "pctOfArchetype": 0.37,
+        "medLikes": 463.5,
+        "medPCQI": 69.9,
+        "medSLR": 0.6489,
+        "pctSA": 0.5
+      },
+      "T7": {
+        "notes": 4,
+        "pctOfArchetype": 0.148,
+        "medLikes": 363.5,
+        "medPCQI": 55.2,
+        "medSLR": 0.3475,
+        "pctSA": 0.25
+      }
+    },
+    "B6": {
+      "T1": {
+        "notes": 21,
+        "pctOfArchetype": 0.175,
+        "medLikes": 1218,
+        "medPCQI": 52.6,
+        "medSLR": 0.5155,
+        "pctSA": 0
+      },
+      "T2": {
+        "notes": 1,
+        "pctOfArchetype": 0.008,
+        "medLikes": 1899,
+        "medPCQI": 50.2,
+        "medSLR": 0.3502,
+        "pctSA": 0
+      },
+      "T4": {
+        "notes": 2,
+        "pctOfArchetype": 0.017,
+        "medLikes": 1185,
+        "medPCQI": 51.9,
+        "medSLR": null,
+        "pctSA": 0
+      },
+      "T6": {
+        "notes": 4,
+        "pctOfArchetype": 0.033,
+        "medLikes": 1121.5,
+        "medPCQI": 42,
+        "medSLR": 0.8419,
+        "pctSA": 0
+      },
+      "T7": {
+        "notes": 1,
+        "pctOfArchetype": 0.008,
+        "medLikes": 1216,
+        "medPCQI": 52.5,
+        "medSLR": null,
+        "pctSA": 0
+      },
+      "T8": {
+        "notes": 1,
+        "pctOfArchetype": 0.008,
+        "medLikes": 1225,
+        "medPCQI": 52.7,
+        "medSLR": null,
+        "pctSA": 0
+      },
+      "T9": {
+        "notes": 5,
+        "pctOfArchetype": 0.042,
+        "medLikes": 1238,
+        "medPCQI": 55.1,
+        "medSLR": 0.5726,
+        "pctSA": 0
+      },
+      "T10": {
+        "notes": 85,
+        "pctOfArchetype": 0.708,
+        "medLikes": 1199,
+        "medPCQI": 45.2,
+        "medSLR": 0.5822,
+        "pctSA": 0.012
+      }
+    },
+    "OUTLIER": {
+      "T1": {
+        "notes": 1,
+        "pctOfArchetype": 0.038,
+        "medLikes": 1,
+        "medPCQI": null,
+        "medSLR": null,
+        "pctSA": null
+      },
+      "T2": {
+        "notes": 1,
+        "pctOfArchetype": 0.038,
+        "medLikes": 1,
+        "medPCQI": null,
+        "medSLR": null,
+        "pctSA": null
+      },
+      "T3": {
+        "notes": 1,
+        "pctOfArchetype": 0.038,
+        "medLikes": 0,
+        "medPCQI": null,
+        "medSLR": null,
+        "pctSA": null
+      },
+      "T6": {
+        "notes": 1,
+        "pctOfArchetype": 0.038,
+        "medLikes": 0,
+        "medPCQI": null,
+        "medSLR": null,
+        "pctSA": null
+      },
+      "T8": {
+        "notes": 1,
+        "pctOfArchetype": 0.038,
+        "medLikes": 0,
+        "medPCQI": null,
+        "medSLR": null,
+        "pctSA": null
+      },
+      "T9": {
+        "notes": 2,
+        "pctOfArchetype": 0.077,
+        "medLikes": 0.5,
+        "medPCQI": null,
+        "medSLR": null,
+        "pctSA": null
+      },
+      "T10": {
+        "notes": 19,
+        "pctOfArchetype": 0.731,
+        "medLikes": 0,
+        "medPCQI": null,
+        "medSLR": null,
+        "pctSA": null
+      }
+    }
+  },
+  "bloggers": [
+    {
+      "nickname": "欣鸽不鸽（成分勤更版",
+      "userId": "64c79c53000000000b00b116",
+      "source": "first_data_20",
+      "fans": 11795,
+      "fansSource": "first_data_corpus",
+      "bio": "",
+      "ipLocation": "广东",
+      "archetype": "B1",
+      "archetypeLabel": "B1 · 成分配方/文献解析型",
+      "styleCluster": "A2 · 表格讲义/成分筛选",
+      "dataQualityFlag": "ok",
+      "totalNotes": 8,
+      "imageTextNotes": 8,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 8,
+      "dominantTemplate": "T2",
+      "dominantTemplateLabel": "T2 · 表格讲义/参数矩阵筛选卡",
+      "templatesUsed": [
+        {
+          "template": "T2",
+          "count": 8,
+          "pct": 1
+        }
+      ],
+      "medianLikes": 712,
+      "p75Likes": 2190.8,
+      "p90Likes": 2638.2,
+      "expectedLikesByPowerLaw": 298.4,
+      "medianFanMult": 2.381,
+      "medianLikeFanRatio": 0.0604,
+      "medianSLR": 0.9212,
+      "medianCLR": 0.0517,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0.375,
+      "medianPCQI": 68.4,
+      "pctSA": 0.5,
+      "tierDistribution": {
+        "S": 3,
+        "A": 1,
+        "B": 1,
+        "C": 3,
+        "D": 0
+      }
+    },
+    {
+      "nickname": "阿宝读博中",
+      "userId": "64b13aae000000002b00a140",
+      "source": "first_data_20",
+      "fans": 28130,
+      "fansSource": "first_data_corpus",
+      "bio": "",
+      "ipLocation": "北京",
+      "archetype": "B1",
+      "archetypeLabel": "B1 · 成分配方/文献解析型",
+      "styleCluster": "A2 · 表格讲义/成分筛选",
+      "dataQualityFlag": "ok",
+      "totalNotes": 9,
+      "imageTextNotes": 9,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 9,
+      "dominantTemplate": "T2",
+      "dominantTemplateLabel": "T2 · 表格讲义/参数矩阵筛选卡",
+      "templatesUsed": [
+        {
+          "template": "T2",
+          "count": 9,
+          "pct": 1
+        }
+      ],
+      "medianLikes": 532,
+      "p75Likes": 2485,
+      "p90Likes": 3505.4,
+      "expectedLikesByPowerLaw": 716.7,
+      "medianFanMult": 0.743,
+      "medianLikeFanRatio": 0.0189,
+      "medianSLR": 0.9208,
+      "medianCLR": 0.1684,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0.4444,
+      "medianPCQI": 67.4,
+      "pctSA": 0.4444,
+      "tierDistribution": {
+        "S": 4,
+        "A": 0,
+        "B": 3,
+        "C": 2,
+        "D": 0
+      }
+    },
+    {
+      "nickname": "kiki不吃鱼（成分版）",
+      "userId": "6055af990000000001008bf3",
+      "source": "local_core_22",
+      "fans": 12308,
+      "fansSource": "xhs_profile_snapshot",
+      "bio": "成分分析/实操派/护肤大厂打工人 分享新品资讯➕自己觉得好用的 千人千面 小宝们按需选择🫶 /成分的实效，才是皮肤最好的答案 （别来copy我 禁止洗稿抄袭）",
+      "ipLocation": "山东",
+      "archetype": "B1",
+      "archetypeLabel": "B1 · 成分配方/文献解析型",
+      "styleCluster": null,
+      "dataQualityFlag": "ok",
+      "totalNotes": 60,
+      "imageTextNotes": 59,
+      "videoNotes": 1,
+      "syncedImageTextNotes": 19,
+      "dominantTemplate": "T10",
+      "dominantTemplateLabel": "T10 · 情绪钩子/悬念好物短图文",
+      "templatesUsed": [
+        {
+          "template": "T10",
+          "count": 25,
+          "pct": 0.424
+        },
+        {
+          "template": "T8",
+          "count": 17,
+          "pct": 0.288
+        },
+        {
+          "template": "T1",
+          "count": 7,
+          "pct": 0.119
+        },
+        {
+          "template": "T9",
+          "count": 4,
+          "pct": 0.068
+        },
+        {
+          "template": "T2",
+          "count": 2,
+          "pct": 0.034
+        },
+        {
+          "template": "T7",
+          "count": 1,
+          "pct": 0.017
+        },
+        {
+          "template": "T4",
+          "count": 1,
+          "pct": 0.017
+        },
+        {
+          "template": "T3",
+          "count": 1,
+          "pct": 0.017
+        },
+        {
+          "template": "T6",
+          "count": 1,
+          "pct": 0.017
+        }
+      ],
+      "medianLikes": 454,
+      "p75Likes": 586,
+      "p90Likes": 790.4,
+      "expectedLikesByPowerLaw": 311.5,
+      "medianFanMult": 1.456,
+      "medianLikeFanRatio": 0.0369,
+      "medianSLR": 0.407,
+      "medianCLR": 0.0235,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0.0678,
+      "medianPCQI": 52.2,
+      "pctSA": 0.0847,
+      "tierDistribution": {
+        "S": 1,
+        "A": 4,
+        "B": 25,
+        "C": 28,
+        "D": 1
+      }
+    },
+    {
+      "nickname": "简仔Jane",
+      "userId": "54e771e3b4c4d642ce828d4f",
+      "source": "local_core_22",
+      "fans": 13789,
+      "fansSource": "xhs_profile_snapshot",
+      "bio": "六年配方拆解师经验 结构决定性质 配方决定功效 不讲虚话 只扒成分表 📮jane7141@163.com",
+      "ipLocation": "广东",
+      "archetype": "B1",
+      "archetypeLabel": "B1 · 成分配方/文献解析型",
+      "styleCluster": null,
+      "dataQualityFlag": "ok",
+      "totalNotes": 22,
+      "imageTextNotes": 20,
+      "videoNotes": 2,
+      "syncedImageTextNotes": 18,
+      "dominantTemplate": "T10",
+      "dominantTemplateLabel": "T10 · 情绪钩子/悬念好物短图文",
+      "templatesUsed": [
+        {
+          "template": "T10",
+          "count": 9,
+          "pct": 0.45
+        },
+        {
+          "template": "T8",
+          "count": 4,
+          "pct": 0.2
+        },
+        {
+          "template": "T9",
+          "count": 3,
+          "pct": 0.15
+        },
+        {
+          "template": "T2",
+          "count": 2,
+          "pct": 0.1
+        },
+        {
+          "template": "T3",
+          "count": 1,
+          "pct": 0.05
+        },
+        {
+          "template": "T7",
+          "count": 1,
+          "pct": 0.05
+        }
+      ],
+      "medianLikes": 412,
+      "p75Likes": 442,
+      "p90Likes": 454.8,
+      "expectedLikesByPowerLaw": 349.2,
+      "medianFanMult": 1.179,
+      "medianLikeFanRatio": 0.0299,
+      "medianSLR": 0.4101,
+      "medianCLR": 0.0783,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0,
+      "medianPCQI": 51.5,
+      "pctSA": 0,
+      "tierDistribution": {
+        "S": 0,
+        "A": 0,
+        "B": 8,
+        "C": 12,
+        "D": 0
+      }
+    },
+    {
+      "nickname": "dee",
+      "userId": "69a29b590000000021020774",
+      "source": "local_discovered_8",
+      "fans": 12118,
+      "fansSource": "xhs_profile_snapshot",
+      "bio": "严谨护肤成分党，适合自己比什么都重要 从业10年归来仍是新人 道不同不相为谋，护肤也是",
+      "ipLocation": "四川",
+      "archetype": "B1",
+      "archetypeLabel": "B1 · 成分配方/文献解析型",
+      "styleCluster": null,
+      "dataQualityFlag": "ok",
+      "totalNotes": 23,
+      "imageTextNotes": 23,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 0,
+      "dominantTemplate": "T10",
+      "dominantTemplateLabel": "T10 · 情绪钩子/悬念好物短图文",
+      "templatesUsed": [
+        {
+          "template": "T10",
+          "count": 16,
+          "pct": 0.696
+        },
+        {
+          "template": "T3",
+          "count": 2,
+          "pct": 0.087
+        },
+        {
+          "template": "T8",
+          "count": 2,
+          "pct": 0.087
+        },
+        {
+          "template": "T1",
+          "count": 2,
+          "pct": 0.087
+        },
+        {
+          "template": "T4",
+          "count": 1,
+          "pct": 0.043
+        }
+      ],
+      "medianLikes": 219,
+      "p75Likes": 385.5,
+      "p90Likes": 7212,
+      "expectedLikesByPowerLaw": 306.6,
+      "medianFanMult": 0.715,
+      "medianLikeFanRatio": 0.0181,
+      "medianSLR": null,
+      "medianCLR": null,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0.2174,
+      "medianPCQI": 47.4,
+      "pctSA": 0.2174,
+      "tierDistribution": {
+        "S": 5,
+        "A": 0,
+        "B": 6,
+        "C": 11,
+        "D": 1
+      }
+    },
+    {
+      "nickname": "成分党馒馒子",
+      "userId": "6878ecba000000000d03f692",
+      "source": "local_core_22",
+      "fans": 1902,
+      "fansSource": "xhs_profile_snapshot",
+      "bio": "十年问题肌肤 稳定经验输出 研究护肤给自己研究成半个行家 都是真金白银自己购入 爱说点实话 分享各种硬核成分避坑绕路指南 努力写干货+分享自用产品",
+      "ipLocation": "广东",
+      "archetype": "B1",
+      "archetypeLabel": "B1 · 成分配方/文献解析型",
+      "styleCluster": null,
+      "dataQualityFlag": "ok",
+      "totalNotes": 60,
+      "imageTextNotes": 59,
+      "videoNotes": 1,
+      "syncedImageTextNotes": 19,
+      "dominantTemplate": "T10",
+      "dominantTemplateLabel": "T10 · 情绪钩子/悬念好物短图文",
+      "templatesUsed": [
+        {
+          "template": "T10",
+          "count": 27,
+          "pct": 0.458
+        },
+        {
+          "template": "T6",
+          "count": 12,
+          "pct": 0.203
+        },
+        {
+          "template": "T1",
+          "count": 9,
+          "pct": 0.153
+        },
+        {
+          "template": "T8",
+          "count": 7,
+          "pct": 0.119
+        },
+        {
+          "template": "T9",
+          "count": 3,
+          "pct": 0.051
+        },
+        {
+          "template": "T2",
+          "count": 1,
+          "pct": 0.017
+        }
+      ],
+      "medianLikes": 21,
+      "p75Likes": 31,
+      "p90Likes": 79.8,
+      "expectedLikesByPowerLaw": 48.4,
+      "medianFanMult": 0.445,
+      "medianLikeFanRatio": 0.011,
+      "medianSLR": 0.7742,
+      "medianCLR": 0.1,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0.1695,
+      "medianPCQI": 43.8,
+      "pctSA": 0.1695,
+      "tierDistribution": {
+        "S": 7,
+        "A": 3,
+        "B": 9,
+        "C": 28,
+        "D": 12
+      }
+    },
+    {
+      "nickname": "阿宁（护肤版）",
+      "userId": "6241c5830000000010005d69",
+      "source": "local_core_22",
+      "fans": 14221,
+      "fansSource": "xhs_profile_snapshot",
+      "bio": "护肤品公司打工人👷 实操派丨成分党丨写点护肤干货 每一条评论都会用心回复💕",
+      "ipLocation": "湖北",
+      "archetype": "B1",
+      "archetypeLabel": "B1 · 成分配方/文献解析型",
+      "styleCluster": null,
+      "dataQualityFlag": "ok",
+      "totalNotes": 14,
+      "imageTextNotes": 14,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 14,
+      "dominantTemplate": "T8",
+      "dominantTemplateLabel": "T8 · 单品深扒/成分祛魅Q&A卡",
+      "templatesUsed": [
+        {
+          "template": "T8",
+          "count": 3,
+          "pct": 0.214
+        },
+        {
+          "template": "T1",
+          "count": 3,
+          "pct": 0.214
+        },
+        {
+          "template": "T9",
+          "count": 2,
+          "pct": 0.143
+        },
+        {
+          "template": "T10",
+          "count": 2,
+          "pct": 0.143
+        },
+        {
+          "template": "T2",
+          "count": 2,
+          "pct": 0.143
+        },
+        {
+          "template": "T6",
+          "count": 1,
+          "pct": 0.071
+        },
+        {
+          "template": "T5",
+          "count": 1,
+          "pct": 0.071
+        }
+      ],
+      "medianLikes": 201,
+      "p75Likes": 294,
+      "p90Likes": 513.9,
+      "expectedLikesByPowerLaw": 360.2,
+      "medianFanMult": 0.559,
+      "medianLikeFanRatio": 0.0141,
+      "medianSLR": 0.3712,
+      "medianCLR": 0.0487,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0.1429,
+      "medianPCQI": 42.5,
+      "pctSA": 0.1429,
+      "tierDistribution": {
+        "S": 2,
+        "A": 0,
+        "B": 2,
+        "C": 4,
+        "D": 6
+      }
+    },
+    {
+      "nickname": "护肤圈卧底小号",
+      "userId": "693c35890000000037032afd",
+      "source": "local_discovered_8",
+      "fans": 39979,
+      "fansSource": "xhs_profile_snapshot",
+      "bio": "本来不打算开号的，但实在看不下去了 进过外企，读过文献，做过配方，也踩过坑 现在开个小号把这些说清楚",
+      "ipLocation": "湖北",
+      "archetype": "B1",
+      "archetypeLabel": "B1 · 成分配方/文献解析型",
+      "styleCluster": null,
+      "dataQualityFlag": "ok",
+      "totalNotes": 22,
+      "imageTextNotes": 22,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 5,
+      "dominantTemplate": "T10",
+      "dominantTemplateLabel": "T10 · 情绪钩子/悬念好物短图文",
+      "templatesUsed": [
+        {
+          "template": "T10",
+          "count": 12,
+          "pct": 0.545
+        },
+        {
+          "template": "T8",
+          "count": 7,
+          "pct": 0.318
+        },
+        {
+          "template": "T2",
+          "count": 2,
+          "pct": 0.091
+        },
+        {
+          "template": "T9",
+          "count": 1,
+          "pct": 0.045
+        }
+      ],
+      "medianLikes": 367,
+      "p75Likes": 401.5,
+      "p90Likes": 564.9,
+      "expectedLikesByPowerLaw": 1022.1,
+      "medianFanMult": 0.36,
+      "medianLikeFanRatio": 0.0092,
+      "medianSLR": 0.9205,
+      "medianCLR": 0.065,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0,
+      "medianPCQI": 42.1,
+      "pctSA": 0.0455,
+      "tierDistribution": {
+        "S": 0,
+        "A": 1,
+        "B": 4,
+        "C": 11,
+        "D": 6
+      }
+    },
+    {
+      "nickname": "冰镇脑花（成分版",
+      "userId": "6694adab000000000f036d93",
+      "source": "first_data_20",
+      "fans": 163138,
+      "fansSource": "first_data_corpus",
+      "bio": "",
+      "ipLocation": "江苏",
+      "archetype": "B1",
+      "archetypeLabel": "B1 · 成分配方/文献解析型",
+      "styleCluster": "Pool B · 10w-30w 不露脸纯图文天花板",
+      "dataQualityFlag": "ok",
+      "totalNotes": 6,
+      "imageTextNotes": 6,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 6,
+      "dominantTemplate": "T10",
+      "dominantTemplateLabel": "T10 · 情绪钩子/悬念好物短图文",
+      "templatesUsed": [
+        {
+          "template": "T10",
+          "count": 3,
+          "pct": 0.5
+        },
+        {
+          "template": "T6",
+          "count": 2,
+          "pct": 0.333
+        },
+        {
+          "template": "T9",
+          "count": 1,
+          "pct": 0.167
+        }
+      ],
+      "medianLikes": 519.5,
+      "p75Likes": 658.8,
+      "p90Likes": 1159.5,
+      "expectedLikesByPowerLaw": 4234.4,
+      "medianFanMult": 0.123,
+      "medianLikeFanRatio": 0.0032,
+      "medianSLR": 0.4551,
+      "medianCLR": 0.0279,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0.1667,
+      "medianPCQI": 32.8,
+      "pctSA": 0.1667,
+      "tierDistribution": {
+        "S": 0,
+        "A": 1,
+        "B": 0,
+        "C": 1,
+        "D": 4
+      }
+    },
+    {
+      "nickname": "李想富",
+      "userId": "66d56099000000001d0325a4",
+      "source": "local_core_22",
+      "fans": 7417,
+      "fansSource": "xhs_profile_snapshot",
+      "bio": "1️⃣五年护肤产品经理，脂皮上岸版 2️⃣擅长脂皮/修护/抗老/祛痘/美白等 3️⃣定期更新产品的深度解析 4️⃣私信不回，只回复评论区留言",
+      "ipLocation": "广东",
+      "archetype": "B2",
+      "archetypeLabel": "B2 · 行业内幕/产品经理锐评型",
+      "styleCluster": null,
+      "dataQualityFlag": "ok",
+      "totalNotes": 15,
+      "imageTextNotes": 15,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 15,
+      "dominantTemplate": "T1",
+      "dominantTemplateLabel": "T1 · 备忘录/白底纯干货清单卡",
+      "templatesUsed": [
+        {
+          "template": "T1",
+          "count": 8,
+          "pct": 0.533
+        },
+        {
+          "template": "T10",
+          "count": 3,
+          "pct": 0.2
+        },
+        {
+          "template": "T9",
+          "count": 3,
+          "pct": 0.2
+        },
+        {
+          "template": "T8",
+          "count": 1,
+          "pct": 0.067
+        }
+      ],
+      "medianLikes": 526,
+      "p75Likes": 727,
+      "p90Likes": 1226.2,
+      "expectedLikesByPowerLaw": 187.2,
+      "medianFanMult": 2.8,
+      "medianLikeFanRatio": 0.0709,
+      "medianSLR": 0.4856,
+      "medianCLR": 0.3577,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0.1333,
+      "medianPCQI": 65.5,
+      "pctSA": 0.4667,
+      "tierDistribution": {
+        "S": 2,
+        "A": 5,
+        "B": 4,
+        "C": 1,
+        "D": 3
+      }
+    },
+    {
+      "nickname": "o麦嘎",
+      "userId": "6330181100000000230394d4",
+      "source": "first_data_20",
+      "fans": 32903,
+      "fansSource": "first_data_corpus",
+      "bio": "",
+      "ipLocation": "山东",
+      "archetype": "B2",
+      "archetypeLabel": "B2 · 行业内幕/产品经理锐评型",
+      "styleCluster": "v1精选 · PM无广/实拍清单/夯到拉",
+      "dataQualityFlag": "ok",
+      "totalNotes": 5,
+      "imageTextNotes": 5,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 5,
+      "dominantTemplate": "T8",
+      "dominantTemplateLabel": "T8 · 单品深扒/成分祛魅Q&A卡",
+      "templatesUsed": [
+        {
+          "template": "T8",
+          "count": 4,
+          "pct": 0.8
+        },
+        {
+          "template": "T3",
+          "count": 1,
+          "pct": 0.2
+        }
+      ],
+      "medianLikes": 578,
+      "p75Likes": 886,
+      "p90Likes": 1493.2,
+      "expectedLikesByPowerLaw": 839.6,
+      "medianFanMult": 0.689,
+      "medianLikeFanRatio": 0.0176,
+      "medianSLR": 0.772,
+      "medianCLR": 0.0121,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0.2,
+      "medianPCQI": 64,
+      "pctSA": 0.4,
+      "tierDistribution": {
+        "S": 1,
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 2
+      }
+    },
+    {
+      "nickname": "金三米（资讯版）",
+      "userId": "6a71a99b0000000013021c00",
+      "source": "first_data_20",
+      "fans": 53162,
+      "fansSource": "first_data_corpus",
+      "bio": "",
+      "ipLocation": "山西",
+      "archetype": "B2",
+      "archetypeLabel": "B2 · 行业内幕/产品经理锐评型",
+      "styleCluster": "A3 · 全线红黑榜/对比锐评",
+      "dataQualityFlag": "ok",
+      "totalNotes": 5,
+      "imageTextNotes": 5,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 5,
+      "dominantTemplate": "T3",
+      "dominantTemplateLabel": "T3 · 全线红黑榜/夯到拉梯队锐评",
+      "templatesUsed": [
+        {
+          "template": "T3",
+          "count": 5,
+          "pct": 1
+        }
+      ],
+      "medianLikes": 20000,
+      "p75Likes": 43000,
+      "p90Likes": 51400,
+      "expectedLikesByPowerLaw": 1363.1,
+      "medianFanMult": 14.662,
+      "medianLikeFanRatio": 0.3762,
+      "medianSLR": 0.0909,
+      "medianCLR": 0.0007,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0.4,
+      "medianPCQI": 58.8,
+      "pctSA": 0.2,
+      "tierDistribution": {
+        "S": 0,
+        "A": 1,
+        "B": 2,
+        "C": 2,
+        "D": 0
+      }
+    },
+    {
+      "nickname": "三旬老奶xiexie",
+      "userId": "615acb95000000000201c811",
+      "source": "first_data_20",
+      "fans": 15567,
+      "fansSource": "first_data_corpus",
+      "bio": "",
+      "ipLocation": "广东",
+      "archetype": "B2",
+      "archetypeLabel": "B2 · 行业内幕/产品经理锐评型",
+      "styleCluster": "v1精选 · PM无广/实拍清单/夯到拉",
+      "dataQualityFlag": "ok",
+      "totalNotes": 6,
+      "imageTextNotes": 6,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 6,
+      "dominantTemplate": "T8",
+      "dominantTemplateLabel": "T8 · 单品深扒/成分祛魅Q&A卡",
+      "templatesUsed": [
+        {
+          "template": "T8",
+          "count": 5,
+          "pct": 0.833
+        },
+        {
+          "template": "T3",
+          "count": 1,
+          "pct": 0.167
+        }
+      ],
+      "medianLikes": 707,
+      "p75Likes": 1097,
+      "p90Likes": 1269.5,
+      "expectedLikesByPowerLaw": 394.6,
+      "medianFanMult": 1.79,
+      "medianLikeFanRatio": 0.0454,
+      "medianSLR": 0.6273,
+      "medianCLR": 0.0811,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0,
+      "medianPCQI": 58,
+      "pctSA": 0.3333,
+      "tierDistribution": {
+        "S": 0,
+        "A": 2,
+        "B": 3,
+        "C": 1,
+        "D": 0
+      }
+    },
+    {
+      "nickname": "护肤品开发-短腿sk",
+      "userId": "5a9202b34eacab0ab897ac09",
+      "source": "first_data_20",
+      "fans": 53258,
+      "fansSource": "first_data_corpus",
+      "bio": "",
+      "ipLocation": "上海",
+      "archetype": "B2",
+      "archetypeLabel": "B2 · 行业内幕/产品经理锐评型",
+      "styleCluster": "v1精选 · PM无广/实拍清单/夯到拉",
+      "dataQualityFlag": "ok",
+      "totalNotes": 8,
+      "imageTextNotes": 8,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 8,
+      "dominantTemplate": "T8",
+      "dominantTemplateLabel": "T8 · 单品深扒/成分祛魅Q&A卡",
+      "templatesUsed": [
+        {
+          "template": "T8",
+          "count": 7,
+          "pct": 0.875
+        },
+        {
+          "template": "T1",
+          "count": 1,
+          "pct": 0.125
+        }
+      ],
+      "medianLikes": 1805.5,
+      "p75Likes": 3315.3,
+      "p90Likes": 4934.5,
+      "expectedLikesByPowerLaw": 1365.6,
+      "medianFanMult": 1.322,
+      "medianLikeFanRatio": 0.0339,
+      "medianSLR": 0.7132,
+      "medianCLR": 0.132,
+      "medianWCM": 0.798,
+      "pctWcmGe2x": 0.125,
+      "medianPCQI": 56.4,
+      "pctSA": 0.25,
+      "tierDistribution": {
+        "S": 1,
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 1
+      }
+    },
+    {
+      "nickname": "扒成分的厚礼蟹（活人版）",
+      "userId": "6878d6da000000000d02c236",
+      "source": "local_core_22",
+      "fans": 9367,
+      "fansSource": "xhs_profile_snapshot",
+      "bio": "30岁｜entp｜敏肌｜护肤思路 个人博主，脚本都是自己写，不恰烂饭 感谢关注，只讲真话，是个活人 📮1265437658@qq.com",
+      "ipLocation": "湖北",
+      "archetype": "B2",
+      "archetypeLabel": "B2 · 行业内幕/产品经理锐评型",
+      "styleCluster": null,
+      "dataQualityFlag": "ok",
+      "totalNotes": 32,
+      "imageTextNotes": 32,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 25,
+      "dominantTemplate": "T10",
+      "dominantTemplateLabel": "T10 · 情绪钩子/悬念好物短图文",
+      "templatesUsed": [
+        {
+          "template": "T10",
+          "count": 12,
+          "pct": 0.375
+        },
+        {
+          "template": "T2",
+          "count": 11,
+          "pct": 0.344
+        },
+        {
+          "template": "T8",
+          "count": 8,
+          "pct": 0.25
+        },
+        {
+          "template": "T1",
+          "count": 1,
+          "pct": 0.031
+        }
+      ],
+      "medianLikes": 354,
+      "p75Likes": 396,
+      "p90Likes": 547.3,
+      "expectedLikesByPowerLaw": 236.6,
+      "medianFanMult": 1.494,
+      "medianLikeFanRatio": 0.0378,
+      "medianSLR": 0.6582,
+      "medianCLR": 0.0448,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0,
+      "medianPCQI": 56.3,
+      "pctSA": 0.0938,
+      "tierDistribution": {
+        "S": 0,
+        "A": 3,
+        "B": 20,
+        "C": 8,
+        "D": 1
+      }
+    },
+    {
+      "nickname": "钮祜禄芝士（护肤成分版",
+      "userId": "64d4c1e7000000000102cf14",
+      "source": "local_core_22",
+      "fans": 4661,
+      "fansSource": "xhs_profile_snapshot",
+      "bio": "护肤博主小号（悄悄说真话版） 五年护肤内鬼 爱分享行业八卦 喜欢分享敏皮能用的好东西 不立人设！理性种草！ 📮1440971197@qq.com",
+      "ipLocation": "广东",
+      "archetype": "B2",
+      "archetypeLabel": "B2 · 行业内幕/产品经理锐评型",
+      "styleCluster": null,
+      "dataQualityFlag": "ok",
+      "totalNotes": 68,
+      "imageTextNotes": 68,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 18,
+      "dominantTemplate": "T10",
+      "dominantTemplateLabel": "T10 · 情绪钩子/悬念好物短图文",
+      "templatesUsed": [
+        {
+          "template": "T10",
+          "count": 28,
+          "pct": 0.412
+        },
+        {
+          "template": "T8",
+          "count": 24,
+          "pct": 0.353
+        },
+        {
+          "template": "T1",
+          "count": 6,
+          "pct": 0.088
+        },
+        {
+          "template": "T9",
+          "count": 3,
+          "pct": 0.044
+        },
+        {
+          "template": "T3",
+          "count": 2,
+          "pct": 0.029
+        },
+        {
+          "template": "T6",
+          "count": 2,
+          "pct": 0.029
+        },
+        {
+          "template": "T2",
+          "count": 1,
+          "pct": 0.015
+        },
+        {
+          "template": "T5",
+          "count": 1,
+          "pct": 0.015
+        },
+        {
+          "template": "T7",
+          "count": 1,
+          "pct": 0.015
+        }
+      ],
+      "medianLikes": 227,
+      "p75Likes": 327.5,
+      "p90Likes": 391.8,
+      "expectedLikesByPowerLaw": 117.6,
+      "medianFanMult": 1.922,
+      "medianLikeFanRatio": 0.0487,
+      "medianSLR": 0.7946,
+      "medianCLR": 0.0579,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0.0588,
+      "medianPCQI": 55,
+      "pctSA": 0.2353,
+      "tierDistribution": {
+        "S": 7,
+        "A": 9,
+        "B": 37,
+        "C": 15,
+        "D": 0
+      }
+    },
+    {
+      "nickname": "忧郁懒大王",
+      "userId": "6788da86000000000801fc5d",
+      "source": "local_core_22",
+      "fans": 9446,
+      "fansSource": "xhs_profile_snapshot",
+      "bio": "如假包换的美妆业内人工作就是研究产品 阅品无数📝行走的百科全书 分享一切关于美的事物 千人千面👭理性种草",
+      "ipLocation": "韩国",
+      "archetype": "B2",
+      "archetypeLabel": "B2 · 行业内幕/产品经理锐评型",
+      "styleCluster": null,
+      "dataQualityFlag": "ok",
+      "totalNotes": 60,
+      "imageTextNotes": 57,
+      "videoNotes": 3,
+      "syncedImageTextNotes": 17,
+      "dominantTemplate": "T8",
+      "dominantTemplateLabel": "T8 · 单品深扒/成分祛魅Q&A卡",
+      "templatesUsed": [
+        {
+          "template": "T8",
+          "count": 18,
+          "pct": 0.316
+        },
+        {
+          "template": "T10",
+          "count": 16,
+          "pct": 0.281
+        },
+        {
+          "template": "T9",
+          "count": 11,
+          "pct": 0.193
+        },
+        {
+          "template": "T6",
+          "count": 6,
+          "pct": 0.105
+        },
+        {
+          "template": "T1",
+          "count": 4,
+          "pct": 0.07
+        },
+        {
+          "template": "T2",
+          "count": 1,
+          "pct": 0.018
+        },
+        {
+          "template": "T4",
+          "count": 1,
+          "pct": 0.018
+        }
+      ],
+      "medianLikes": 406,
+      "p75Likes": 485,
+      "p90Likes": 535,
+      "expectedLikesByPowerLaw": 238.7,
+      "medianFanMult": 1.698,
+      "medianLikeFanRatio": 0.043,
+      "medianSLR": 0.7261,
+      "medianCLR": 0.0333,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0.0175,
+      "medianPCQI": 54.1,
+      "pctSA": 0.1053,
+      "tierDistribution": {
+        "S": 1,
+        "A": 5,
+        "B": 38,
+        "C": 13,
+        "D": 0
+      }
+    },
+    {
+      "nickname": "懂成分的甄嬛（活人版）",
+      "userId": "633e364600000000180289e0",
+      "source": "local_core_22",
+      "fans": 11250,
+      "fansSource": "xhs_profile_snapshot",
+      "bio": "成分党/牛马打工人 实操派/分享平价的护肤通用思路 再PUA我撞💩给你看 （食用指南：有问题置顶评论区见，长期有效）",
+      "ipLocation": "湖北",
+      "archetype": "B2",
+      "archetypeLabel": "B2 · 行业内幕/产品经理锐评型",
+      "styleCluster": null,
+      "dataQualityFlag": "ok",
+      "totalNotes": 60,
+      "imageTextNotes": 60,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 20,
+      "dominantTemplate": "T8",
+      "dominantTemplateLabel": "T8 · 单品深扒/成分祛魅Q&A卡",
+      "templatesUsed": [
+        {
+          "template": "T8",
+          "count": 28,
+          "pct": 0.467
+        },
+        {
+          "template": "T10",
+          "count": 18,
+          "pct": 0.3
+        },
+        {
+          "template": "T6",
+          "count": 6,
+          "pct": 0.1
+        },
+        {
+          "template": "T9",
+          "count": 3,
+          "pct": 0.05
+        },
+        {
+          "template": "T1",
+          "count": 3,
+          "pct": 0.05
+        },
+        {
+          "template": "T2",
+          "count": 1,
+          "pct": 0.017
+        },
+        {
+          "template": "T7",
+          "count": 1,
+          "pct": 0.017
+        }
+      ],
+      "medianLikes": 411,
+      "p75Likes": 530,
+      "p90Likes": 644,
+      "expectedLikesByPowerLaw": 284.5,
+      "medianFanMult": 1.443,
+      "medianLikeFanRatio": 0.0365,
+      "medianSLR": 0.7026,
+      "medianCLR": 0.0378,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0.0167,
+      "medianPCQI": 53.4,
+      "pctSA": 0.15,
+      "tierDistribution": {
+        "S": 0,
+        "A": 9,
+        "B": 25,
+        "C": 26,
+        "D": 0
+      }
+    },
+    {
+      "nickname": "关我西多士",
+      "userId": "61f4bd76000000001000c7cd",
+      "source": "local_core_22",
+      "fans": 15821,
+      "fansSource": "xhs_profile_snapshot",
+      "bio": "护肤行业的老社畜的建议： 没有任何一个产品的好评率是100% 我能帮的就是多出干货&选出配方良心的品 多看少买、从小样开始尝鲜都是好习惯🫶🏻",
+      "ipLocation": "广东",
+      "archetype": "B2",
+      "archetypeLabel": "B2 · 行业内幕/产品经理锐评型",
+      "styleCluster": null,
+      "dataQualityFlag": "ok",
+      "totalNotes": 60,
+      "imageTextNotes": 60,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 20,
+      "dominantTemplate": "T10",
+      "dominantTemplateLabel": "T10 · 情绪钩子/悬念好物短图文",
+      "templatesUsed": [
+        {
+          "template": "T10",
+          "count": 45,
+          "pct": 0.75
+        },
+        {
+          "template": "T9",
+          "count": 5,
+          "pct": 0.083
+        },
+        {
+          "template": "T8",
+          "count": 4,
+          "pct": 0.067
+        },
+        {
+          "template": "T6",
+          "count": 2,
+          "pct": 0.033
+        },
+        {
+          "template": "T2",
+          "count": 2,
+          "pct": 0.033
+        },
+        {
+          "template": "T1",
+          "count": 1,
+          "pct": 0.017
+        },
+        {
+          "template": "T5",
+          "count": 1,
+          "pct": 0.017
+        }
+      ],
+      "medianLikes": 356,
+      "p75Likes": 595.5,
+      "p90Likes": 939.5,
+      "expectedLikesByPowerLaw": 401.1,
+      "medianFanMult": 0.888,
+      "medianLikeFanRatio": 0.0225,
+      "medianSLR": 0.3964,
+      "medianCLR": 0.098,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0.1667,
+      "medianPCQI": 49.6,
+      "pctSA": 0.1833,
+      "tierDistribution": {
+        "S": 1,
+        "A": 10,
+        "B": 16,
+        "C": 25,
+        "D": 8
+      }
+    },
+    {
+      "nickname": "ForReals",
+      "userId": "67e66a63000000000e01df84",
+      "source": "local_core_22",
+      "fans": 17430,
+      "fansSource": "xhs_profile_snapshot",
+      "bio": "🔹一个喜欢分享的前头部产品经理 🔹选购·合集·搭配·种草",
+      "ipLocation": "安徽",
+      "archetype": "B2",
+      "archetypeLabel": "B2 · 行业内幕/产品经理锐评型",
+      "styleCluster": null,
+      "dataQualityFlag": "ok",
+      "totalNotes": 21,
+      "imageTextNotes": 21,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 20,
+      "dominantTemplate": "T10",
+      "dominantTemplateLabel": "T10 · 情绪钩子/悬念好物短图文",
+      "templatesUsed": [
+        {
+          "template": "T10",
+          "count": 14,
+          "pct": 0.667
+        },
+        {
+          "template": "T1",
+          "count": 2,
+          "pct": 0.095
+        },
+        {
+          "template": "T2",
+          "count": 2,
+          "pct": 0.095
+        },
+        {
+          "template": "T8",
+          "count": 2,
+          "pct": 0.095
+        },
+        {
+          "template": "T9",
+          "count": 1,
+          "pct": 0.048
+        }
+      ],
+      "medianLikes": 545,
+      "p75Likes": 656,
+      "p90Likes": 840,
+      "expectedLikesByPowerLaw": 442.2,
+      "medianFanMult": 1.232,
+      "medianLikeFanRatio": 0.0313,
+      "medianSLR": 0.4983,
+      "medianCLR": 0.0502,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0.0476,
+      "medianPCQI": 49.5,
+      "pctSA": 0,
+      "tierDistribution": {
+        "S": 0,
+        "A": 0,
+        "B": 9,
+        "C": 7,
+        "D": 5
+      }
+    },
+    {
+      "nickname": "比格是个成分党（护肤版）",
+      "userId": "68973dda000000002800cdaf",
+      "source": "local_core_22",
+      "fans": 14572,
+      "fansSource": "xhs_profile_snapshot",
+      "bio": "- 玩点抽象/成分党/牛马社畜 - 实操派/分享通用护肤思路 - 别CPU我 活人分享 反弹反弹反弹 (食用指南：有问题评论区见📮）",
+      "ipLocation": "湖北",
+      "archetype": "B2",
+      "archetypeLabel": "B2 · 行业内幕/产品经理锐评型",
+      "styleCluster": null,
+      "dataQualityFlag": "ok",
+      "totalNotes": 68,
+      "imageTextNotes": 68,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 17,
+      "dominantTemplate": "T10",
+      "dominantTemplateLabel": "T10 · 情绪钩子/悬念好物短图文",
+      "templatesUsed": [
+        {
+          "template": "T10",
+          "count": 26,
+          "pct": 0.382
+        },
+        {
+          "template": "T8",
+          "count": 20,
+          "pct": 0.294
+        },
+        {
+          "template": "T9",
+          "count": 9,
+          "pct": 0.132
+        },
+        {
+          "template": "T6",
+          "count": 6,
+          "pct": 0.088
+        },
+        {
+          "template": "T1",
+          "count": 3,
+          "pct": 0.044
+        },
+        {
+          "template": "T4",
+          "count": 2,
+          "pct": 0.029
+        },
+        {
+          "template": "T2",
+          "count": 1,
+          "pct": 0.015
+        },
+        {
+          "template": "T3",
+          "count": 1,
+          "pct": 0.015
+        }
+      ],
+      "medianLikes": 342.5,
+      "p75Likes": 434.3,
+      "p90Likes": 503,
+      "expectedLikesByPowerLaw": 369.2,
+      "medianFanMult": 0.928,
+      "medianLikeFanRatio": 0.0235,
+      "medianSLR": 0.5686,
+      "medianCLR": 0.0515,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0.0441,
+      "medianPCQI": 49.5,
+      "pctSA": 0.0588,
+      "tierDistribution": {
+        "S": 2,
+        "A": 2,
+        "B": 19,
+        "C": 41,
+        "D": 4
+      }
+    },
+    {
+      "nickname": "钟国仁",
+      "userId": "637a5010000000001f01afad",
+      "source": "local_core_22",
+      "fans": 27324,
+      "fansSource": "xhs_profile_snapshot",
+      "bio": "1️⃣关注我=订阅一本护肤百科全书 2️⃣擅长祛痘/修护/脂皮/抗老/美白等 3️⃣护肤知识都整理在收藏，做好分类了 4️⃣私信不回，只回复评论区留言",
+      "ipLocation": "广东",
+      "archetype": "B2",
+      "archetypeLabel": "B2 · 行业内幕/产品经理锐评型",
+      "styleCluster": null,
+      "dataQualityFlag": "ok",
+      "totalNotes": 60,
+      "imageTextNotes": 60,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 21,
+      "dominantTemplate": "T10",
+      "dominantTemplateLabel": "T10 · 情绪钩子/悬念好物短图文",
+      "templatesUsed": [
+        {
+          "template": "T10",
+          "count": 32,
+          "pct": 0.533
+        },
+        {
+          "template": "T8",
+          "count": 14,
+          "pct": 0.233
+        },
+        {
+          "template": "T1",
+          "count": 10,
+          "pct": 0.167
+        },
+        {
+          "template": "T6",
+          "count": 2,
+          "pct": 0.033
+        },
+        {
+          "template": "T2",
+          "count": 1,
+          "pct": 0.017
+        },
+        {
+          "template": "T9",
+          "count": 1,
+          "pct": 0.017
+        }
+      ],
+      "medianLikes": 318,
+      "p75Likes": 436.3,
+      "p90Likes": 641.5,
+      "expectedLikesByPowerLaw": 696,
+      "medianFanMult": 0.458,
+      "medianLikeFanRatio": 0.0116,
+      "medianSLR": 0.3017,
+      "medianCLR": 0.0333,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0.1333,
+      "medianPCQI": 39.5,
+      "pctSA": 0.05,
+      "tierDistribution": {
+        "S": 1,
+        "A": 2,
+        "B": 7,
+        "C": 29,
+        "D": 21
+      }
+    },
+    {
+      "nickname": "美妆圈陆恒",
+      "userId": "62f2a89f000000001e01e1bb",
+      "source": "local_core_22",
+      "fans": 8100,
+      "fansSource": "xhs_profile_snapshot",
+      "bio": "一线美妆品牌经理 互联网大厂品牌负责人 大牌香水操盘手 推荐的都用过 藏有护肤品300+，香水200+ 懂行 才敢说值得",
+      "ipLocation": "上海",
+      "archetype": "B2",
+      "archetypeLabel": "B2 · 行业内幕/产品经理锐评型",
+      "styleCluster": null,
+      "dataQualityFlag": "ok",
+      "totalNotes": 61,
+      "imageTextNotes": 61,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 21,
+      "dominantTemplate": "T10",
+      "dominantTemplateLabel": "T10 · 情绪钩子/悬念好物短图文",
+      "templatesUsed": [
+        {
+          "template": "T10",
+          "count": 50,
+          "pct": 0.82
+        },
+        {
+          "template": "T8",
+          "count": 5,
+          "pct": 0.082
+        },
+        {
+          "template": "T1",
+          "count": 4,
+          "pct": 0.066
+        },
+        {
+          "template": "T6",
+          "count": 1,
+          "pct": 0.016
+        },
+        {
+          "template": "T2",
+          "count": 1,
+          "pct": 0.016
+        }
+      ],
+      "medianLikes": 24,
+      "p75Likes": 40,
+      "p90Likes": 55,
+      "expectedLikesByPowerLaw": 204.5,
+      "medianFanMult": 0.122,
+      "medianLikeFanRatio": 0.003,
+      "medianSLR": 0.7609,
+      "medianCLR": 0.4118,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0.1475,
+      "medianPCQI": 34.7,
+      "pctSA": 0.0656,
+      "tierDistribution": {
+        "S": 2,
+        "A": 2,
+        "B": 16,
+        "C": 7,
+        "D": 34
+      }
+    },
+    {
+      "nickname": "薛珍珠",
+      "userId": "6a1eca0d0000000002002404",
+      "source": "first_data_20",
+      "fans": 18117,
+      "fansSource": "first_data_corpus",
+      "bio": "",
+      "ipLocation": "山东",
+      "archetype": "B3",
+      "archetypeLabel": "B3 · 备忘录/纯干货清单流型",
+      "styleCluster": "A1 · 备忘录/纯干货清单卡",
+      "dataQualityFlag": "ok",
+      "totalNotes": 10,
+      "imageTextNotes": 10,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 10,
+      "dominantTemplate": "T1",
+      "dominantTemplateLabel": "T1 · 备忘录/白底纯干货清单卡",
+      "templatesUsed": [
+        {
+          "template": "T1",
+          "count": 10,
+          "pct": 1
+        }
+      ],
+      "medianLikes": 3990,
+      "p75Likes": 8540,
+      "p90Likes": 13200,
+      "expectedLikesByPowerLaw": 459.8,
+      "medianFanMult": 8.661,
+      "medianLikeFanRatio": 0.2202,
+      "medianSLR": 0.8022,
+      "medianCLR": 0,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0.3,
+      "medianPCQI": 76.3,
+      "pctSA": 0.6,
+      "tierDistribution": {
+        "S": 4,
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 0
+      }
+    },
+    {
+      "nickname": "炸毛贵妃",
+      "userId": "5fb93ec6000000000100b6b2",
+      "source": "local_core_22",
+      "fans": 5409,
+      "fansSource": "xhs_profile_snapshot",
+      "bio": "💃对护肤有亿点研究 不接烂饭，不装温柔， 只讲科学护肤的大实话。",
+      "ipLocation": "河南",
+      "archetype": "B3",
+      "archetypeLabel": "B3 · 备忘录/纯干货清单流型",
+      "styleCluster": null,
+      "dataQualityFlag": "ok",
+      "totalNotes": 5,
+      "imageTextNotes": 5,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 5,
+      "dominantTemplate": "T3",
+      "dominantTemplateLabel": "T3 · 全线红黑榜/夯到拉梯队锐评",
+      "templatesUsed": [
+        {
+          "template": "T3",
+          "count": 2,
+          "pct": 0.4
+        },
+        {
+          "template": "T4",
+          "count": 1,
+          "pct": 0.2
+        },
+        {
+          "template": "T1",
+          "count": 1,
+          "pct": 0.2
+        },
+        {
+          "template": "T9",
+          "count": 1,
+          "pct": 0.2
+        }
+      ],
+      "medianLikes": 376,
+      "p75Likes": 1920,
+      "p90Likes": 5043.6,
+      "expectedLikesByPowerLaw": 136.4,
+      "medianFanMult": 2.744,
+      "medianLikeFanRatio": 0.0695,
+      "medianSLR": 0.9052,
+      "medianCLR": 0.051,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0.4,
+      "medianPCQI": 74,
+      "pctSA": 0.6,
+      "tierDistribution": {
+        "S": 2,
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 0
+      }
+    },
+    {
+      "nickname": "烤蹄子（护肤版）",
+      "userId": "69cfb009000000003402d6be",
+      "source": "first_data_20",
+      "fans": 12814,
+      "fansSource": "first_data_corpus",
+      "bio": "",
+      "ipLocation": "山东",
+      "archetype": "B3",
+      "archetypeLabel": "B3 · 备忘录/纯干货清单流型",
+      "styleCluster": "A1 · 备忘录/纯干货清单卡",
+      "dataQualityFlag": "ok",
+      "totalNotes": 9,
+      "imageTextNotes": 9,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 9,
+      "dominantTemplate": "T1",
+      "dominantTemplateLabel": "T1 · 备忘录/白底纯干货清单卡",
+      "templatesUsed": [
+        {
+          "template": "T1",
+          "count": 9,
+          "pct": 1
+        }
+      ],
+      "medianLikes": 964,
+      "p75Likes": 5225,
+      "p90Likes": 5760.6,
+      "expectedLikesByPowerLaw": 324.3,
+      "medianFanMult": 2.966,
+      "medianLikeFanRatio": 0.0752,
+      "medianSLR": 0.7712,
+      "medianCLR": 0.0029,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0.4444,
+      "medianPCQI": 67,
+      "pctSA": 0.4444,
+      "tierDistribution": {
+        "S": 4,
+        "A": 0,
+        "B": 3,
+        "C": 2,
+        "D": 0
+      }
+    },
+    {
+      "nickname": "姜十一",
+      "userId": "69c1115d000000003402ea9d",
+      "source": "local_discovered_8",
+      "fans": 6825,
+      "fansSource": "xhs_profile_snapshot",
+      "bio": "姜十一 5年护肤圈牛马 📖研究脂皮|敏皮|油痘肌 实操派：分享护肤搭配与思路",
+      "ipLocation": "天津",
+      "archetype": "B3",
+      "archetypeLabel": "B3 · 备忘录/纯干货清单流型",
+      "styleCluster": null,
+      "dataQualityFlag": "ok",
+      "totalNotes": 49,
+      "imageTextNotes": 47,
+      "videoNotes": 2,
+      "syncedImageTextNotes": 4,
+      "dominantTemplate": "T10",
+      "dominantTemplateLabel": "T10 · 情绪钩子/悬念好物短图文",
+      "templatesUsed": [
+        {
+          "template": "T10",
+          "count": 16,
+          "pct": 0.34
+        },
+        {
+          "template": "T4",
+          "count": 12,
+          "pct": 0.255
+        },
+        {
+          "template": "T9",
+          "count": 7,
+          "pct": 0.149
+        },
+        {
+          "template": "T1",
+          "count": 3,
+          "pct": 0.064
+        },
+        {
+          "template": "T6",
+          "count": 3,
+          "pct": 0.064
+        },
+        {
+          "template": "T5",
+          "count": 2,
+          "pct": 0.043
+        },
+        {
+          "template": "T8",
+          "count": 2,
+          "pct": 0.043
+        },
+        {
+          "template": "T7",
+          "count": 1,
+          "pct": 0.021
+        },
+        {
+          "template": "T2",
+          "count": 1,
+          "pct": 0.021
+        }
+      ],
+      "medianLikes": 399,
+      "p75Likes": 630,
+      "p90Likes": 2588.6,
+      "expectedLikesByPowerLaw": 172.2,
+      "medianFanMult": 2.309,
+      "medianLikeFanRatio": 0.0585,
+      "medianSLR": 0.7498,
+      "medianCLR": 0.0253,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0.2128,
+      "medianPCQI": 56.4,
+      "pctSA": 0.234,
+      "tierDistribution": {
+        "S": 8,
+        "A": 3,
+        "B": 17,
+        "C": 17,
+        "D": 2
+      }
+    },
+    {
+      "nickname": "CC护肤测评",
+      "userId": "62fca362000000000f005b7f",
+      "source": "first_data_20",
+      "fans": 150645,
+      "fansSource": "first_data_corpus",
+      "bio": "",
+      "ipLocation": "福建",
+      "archetype": "B3",
+      "archetypeLabel": "B3 · 备忘录/纯干货清单流型",
+      "styleCluster": "Pool B · 10w-30w 不露脸纯图文天花板",
+      "dataQualityFlag": "ok",
+      "totalNotes": 5,
+      "imageTextNotes": 5,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 5,
+      "dominantTemplate": "T10",
+      "dominantTemplateLabel": "T10 · 情绪钩子/悬念好物短图文",
+      "templatesUsed": [
+        {
+          "template": "T10",
+          "count": 5,
+          "pct": 1
+        }
+      ],
+      "medianLikes": 10000,
+      "p75Likes": 11000,
+      "p90Likes": 11600,
+      "expectedLikesByPowerLaw": 3906.6,
+      "medianFanMult": 2.559,
+      "medianLikeFanRatio": 0.0664,
+      "medianSLR": 0.2965,
+      "medianCLR": 0.0164,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0,
+      "medianPCQI": 55.7,
+      "pctSA": 0.2,
+      "tierDistribution": {
+        "S": 0,
+        "A": 1,
+        "B": 2,
+        "C": 2,
+        "D": 0
+      }
+    },
+    {
+      "nickname": "樱桃味的小丸子",
+      "userId": "61ddca2c000000002102b205",
+      "source": "first_data_20",
+      "fans": 20339,
+      "fansSource": "first_data_corpus",
+      "bio": "",
+      "ipLocation": "广东",
+      "archetype": "B3",
+      "archetypeLabel": "B3 · 备忘录/纯干货清单流型",
+      "styleCluster": "Cluster A · 大括号搭配脑图/早晚公式树",
+      "dataQualityFlag": "ok",
+      "totalNotes": 2,
+      "imageTextNotes": 2,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 2,
+      "dominantTemplate": "T4",
+      "dominantTemplateLabel": "T4 · 大括号搭配脑图/早晚公式树",
+      "templatesUsed": [
+        {
+          "template": "T4",
+          "count": 2,
+          "pct": 1
+        }
+      ],
+      "medianLikes": 388.5,
+      "p75Likes": 505.3,
+      "p90Likes": 575.3,
+      "expectedLikesByPowerLaw": 516.7,
+      "medianFanMult": 0.752,
+      "medianLikeFanRatio": 0.0191,
+      "medianSLR": 0.8584,
+      "medianCLR": 0.0668,
+      "medianWCM": null,
+      "pctWcmGe2x": null,
+      "medianPCQI": 51.9,
+      "pctSA": 0,
+      "tierDistribution": {
+        "S": 0,
+        "A": 0,
+        "B": 1,
+        "C": 1,
+        "D": 0
+      }
+    },
+    {
+      "nickname": "如此美萌的我们bot",
+      "userId": "602363190000000001000256",
+      "source": "first_data_20",
+      "fans": 154092,
+      "fansSource": "first_data_corpus",
+      "bio": "",
+      "ipLocation": "上海",
+      "archetype": "B3",
+      "archetypeLabel": "B3 · 备忘录/纯干货清单流型",
+      "styleCluster": "Pool B · 10w-30w 不露脸纯图文天花板",
+      "dataQualityFlag": "ok",
+      "totalNotes": 4,
+      "imageTextNotes": 4,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 4,
+      "dominantTemplate": "T10",
+      "dominantTemplateLabel": "T10 · 情绪钩子/悬念好物短图文",
+      "templatesUsed": [
+        {
+          "template": "T10",
+          "count": 4,
+          "pct": 1
+        }
+      ],
+      "medianLikes": 2702.5,
+      "p75Likes": 3248.5,
+      "p90Likes": 4189,
+      "expectedLikesByPowerLaw": 3997,
+      "medianFanMult": 0.676,
+      "medianLikeFanRatio": 0.0175,
+      "medianSLR": 0.5189,
+      "medianCLR": 0.0703,
+      "medianWCM": null,
+      "pctWcmGe2x": null,
+      "medianPCQI": 43.9,
+      "pctSA": 0,
+      "tierDistribution": {
+        "S": 0,
+        "A": 0,
+        "B": 1,
+        "C": 3,
+        "D": 0
+      }
+    },
+    {
+      "nickname": "福尔摩斯嘻",
+      "userId": "6a6ad0970000000013020c01",
+      "source": "first_data_20",
+      "fans": 7371,
+      "fansSource": "first_data_corpus",
+      "bio": "",
+      "ipLocation": "四川",
+      "archetype": "B3",
+      "archetypeLabel": "B3 · 备忘录/纯干货清单流型",
+      "styleCluster": "Cluster A · 大括号搭配脑图/早晚公式树",
+      "dataQualityFlag": "ok",
+      "totalNotes": 7,
+      "imageTextNotes": 7,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 7,
+      "dominantTemplate": "T4",
+      "dominantTemplateLabel": "T4 · 大括号搭配脑图/早晚公式树",
+      "templatesUsed": [
+        {
+          "template": "T4",
+          "count": 7,
+          "pct": 1
+        }
+      ],
+      "medianLikes": 360,
+      "p75Likes": 408,
+      "p90Likes": 495,
+      "expectedLikesByPowerLaw": 186,
+      "medianFanMult": 1.93,
+      "medianLikeFanRatio": 0.0488,
+      "medianSLR": 0.4717,
+      "medianCLR": 0.0243,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0,
+      "medianPCQI": 42.1,
+      "pctSA": 0.1429,
+      "tierDistribution": {
+        "S": 0,
+        "A": 1,
+        "B": 2,
+        "C": 4,
+        "D": 0
+      }
+    },
+    {
+      "nickname": "有啤酒肚的仙女（护肤版）",
+      "userId": "6900d210000000003702ee1b",
+      "source": "first_data_20",
+      "fans": 0,
+      "fansSource": "unknown",
+      "bio": "",
+      "ipLocation": "安徽",
+      "archetype": "B3",
+      "archetypeLabel": "B3 · 备忘录/纯干货清单流型",
+      "styleCluster": "Cluster A · 大括号搭配脑图/早晚公式树",
+      "dataQualityFlag": "missing_fans",
+      "totalNotes": 1,
+      "imageTextNotes": 1,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 1,
+      "dominantTemplate": "T4",
+      "dominantTemplateLabel": "T4 · 大括号搭配脑图/早晚公式树",
+      "templatesUsed": [
+        {
+          "template": "T4",
+          "count": 1,
+          "pct": 1
+        }
+      ],
+      "medianLikes": 349,
+      "p75Likes": 349,
+      "p90Likes": 349,
+      "expectedLikesByPowerLaw": null,
+      "medianFanMult": null,
+      "medianLikeFanRatio": null,
+      "medianSLR": 0.49,
+      "medianCLR": 0.063,
+      "medianWCM": null,
+      "pctWcmGe2x": null,
+      "medianPCQI": null,
+      "pctSA": null,
+      "tierDistribution": {
+        "S": 0,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "nickname": "猫聪明（护肤版）",
+      "userId": "6a4d29110000000010001007",
+      "source": "local_core_22",
+      "fans": 2186,
+      "fansSource": "xhs_profile_snapshot",
+      "bio": "爱捣鼓护肤的一只猫 混油皮痘肌 脂溢性皮炎上岸 有护肤问题的欢迎评论～（只回复粉丝）",
+      "ipLocation": "广东",
+      "archetype": "B4",
+      "archetypeLabel": "B4 · 真实肤质/日记实测上岸型",
+      "styleCluster": null,
+      "dataQualityFlag": "ok",
+      "totalNotes": 14,
+      "imageTextNotes": 14,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 14,
+      "dominantTemplate": "T9",
+      "dominantTemplateLabel": "T9 · 保姆级跟练/问题肌SOP步骤卡",
+      "templatesUsed": [
+        {
+          "template": "T9",
+          "count": 5,
+          "pct": 0.357
+        },
+        {
+          "template": "T10",
+          "count": 5,
+          "pct": 0.357
+        },
+        {
+          "template": "T5",
+          "count": 3,
+          "pct": 0.214
+        },
+        {
+          "template": "T1",
+          "count": 1,
+          "pct": 0.071
+        }
+      ],
+      "medianLikes": 591.5,
+      "p75Likes": 1496,
+      "p90Likes": 2537.7,
+      "expectedLikesByPowerLaw": 55.4,
+      "medianFanMult": 10.505,
+      "medianLikeFanRatio": 0.2706,
+      "medianSLR": 0.5759,
+      "medianCLR": 0.2213,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0.2857,
+      "medianPCQI": 76.6,
+      "pctSA": 0.5714,
+      "tierDistribution": {
+        "S": 6,
+        "A": 2,
+        "B": 3,
+        "C": 2,
+        "D": 1
+      }
+    },
+    {
+      "nickname": "乌萨不奇",
+      "userId": "680f7250000000000d00a10e",
+      "source": "local_core_22",
+      "fans": 5115,
+      "fansSource": "xhs_profile_snapshot",
+      "bio": "🈚️人设，懂护肤 内行人｜就爱说点人话跟实话 天花乱坠都不如自己用脸体会",
+      "ipLocation": "上海",
+      "archetype": "B4",
+      "archetypeLabel": "B4 · 真实肤质/日记实测上岸型",
+      "styleCluster": null,
+      "dataQualityFlag": "ok",
+      "totalNotes": 60,
+      "imageTextNotes": 60,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 20,
+      "dominantTemplate": "T8",
+      "dominantTemplateLabel": "T8 · 单品深扒/成分祛魅Q&A卡",
+      "templatesUsed": [
+        {
+          "template": "T8",
+          "count": 35,
+          "pct": 0.583
+        },
+        {
+          "template": "T10",
+          "count": 20,
+          "pct": 0.333
+        },
+        {
+          "template": "T5",
+          "count": 2,
+          "pct": 0.033
+        },
+        {
+          "template": "T2",
+          "count": 1,
+          "pct": 0.017
+        },
+        {
+          "template": "T4",
+          "count": 1,
+          "pct": 0.017
+        },
+        {
+          "template": "T6",
+          "count": 1,
+          "pct": 0.017
+        }
+      ],
+      "medianLikes": 176.5,
+      "p75Likes": 240.3,
+      "p90Likes": 320.1,
+      "expectedLikesByPowerLaw": 129,
+      "medianFanMult": 1.365,
+      "medianLikeFanRatio": 0.0345,
+      "medianSLR": 0.5491,
+      "medianCLR": 0.0726,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0.0667,
+      "medianPCQI": 52.4,
+      "pctSA": 0.2,
+      "tierDistribution": {
+        "S": 2,
+        "A": 10,
+        "B": 19,
+        "C": 29,
+        "D": 0
+      }
+    },
+    {
+      "nickname": "梨的护肤日常",
+      "userId": "67f8b78b0000000006010062",
+      "source": "local_core_22",
+      "fans": 3656,
+      "fansSource": "xhs_profile_snapshot",
+      "bio": "试错过太多护肤品 只分享自己喜欢的产品 努力写干货 希望能帮助到大家",
+      "ipLocation": "江西",
+      "archetype": "B4",
+      "archetypeLabel": "B4 · 真实肤质/日记实测上岸型",
+      "styleCluster": null,
+      "dataQualityFlag": "ok",
+      "totalNotes": 68,
+      "imageTextNotes": 68,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 23,
+      "dominantTemplate": "T10",
+      "dominantTemplateLabel": "T10 · 情绪钩子/悬念好物短图文",
+      "templatesUsed": [
+        {
+          "template": "T10",
+          "count": 37,
+          "pct": 0.544
+        },
+        {
+          "template": "T1",
+          "count": 9,
+          "pct": 0.132
+        },
+        {
+          "template": "T6",
+          "count": 7,
+          "pct": 0.103
+        },
+        {
+          "template": "T9",
+          "count": 5,
+          "pct": 0.074
+        },
+        {
+          "template": "T8",
+          "count": 4,
+          "pct": 0.059
+        },
+        {
+          "template": "T7",
+          "count": 2,
+          "pct": 0.029
+        },
+        {
+          "template": "T3",
+          "count": 2,
+          "pct": 0.029
+        },
+        {
+          "template": "T5",
+          "count": 1,
+          "pct": 0.015
+        },
+        {
+          "template": "T2",
+          "count": 1,
+          "pct": 0.015
+        }
+      ],
+      "medianLikes": 60,
+      "p75Likes": 130,
+      "p90Likes": 262,
+      "expectedLikesByPowerLaw": 92.3,
+      "medianFanMult": 0.654,
+      "medianLikeFanRatio": 0.0164,
+      "medianSLR": 0.7214,
+      "medianCLR": 0.1097,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0.2794,
+      "medianPCQI": 49.9,
+      "pctSA": 0.2647,
+      "tierDistribution": {
+        "S": 10,
+        "A": 8,
+        "B": 14,
+        "C": 29,
+        "D": 7
+      }
+    },
+    {
+      "nickname": "摸鱼的Ep",
+      "userId": "64b792c6000000001403d31d",
+      "source": "local_core_22",
+      "fans": 13669,
+      "fansSource": "xhs_profile_snapshot",
+      "bio": "INFP 油痘肌 黄一白 祛痘 防晒 美白 希望我的内容对你有帮助🌹🎁 3435943920揪揪点com",
+      "ipLocation": "浙江",
+      "archetype": "B4",
+      "archetypeLabel": "B4 · 真实肤质/日记实测上岸型",
+      "styleCluster": null,
+      "dataQualityFlag": "ok",
+      "totalNotes": 60,
+      "imageTextNotes": 60,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 20,
+      "dominantTemplate": "T10",
+      "dominantTemplateLabel": "T10 · 情绪钩子/悬念好物短图文",
+      "templatesUsed": [
+        {
+          "template": "T10",
+          "count": 33,
+          "pct": 0.55
+        },
+        {
+          "template": "T8",
+          "count": 8,
+          "pct": 0.133
+        },
+        {
+          "template": "T6",
+          "count": 5,
+          "pct": 0.083
+        },
+        {
+          "template": "T2",
+          "count": 4,
+          "pct": 0.067
+        },
+        {
+          "template": "T3",
+          "count": 4,
+          "pct": 0.067
+        },
+        {
+          "template": "T1",
+          "count": 3,
+          "pct": 0.05
+        },
+        {
+          "template": "T5",
+          "count": 2,
+          "pct": 0.033
+        },
+        {
+          "template": "T7",
+          "count": 1,
+          "pct": 0.017
+        }
+      ],
+      "medianLikes": 284.5,
+      "p75Likes": 402.8,
+      "p90Likes": 915,
+      "expectedLikesByPowerLaw": 346.1,
+      "medianFanMult": 0.823,
+      "medianLikeFanRatio": 0.0208,
+      "medianSLR": 0.447,
+      "medianCLR": 0.13,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0.1833,
+      "medianPCQI": 48,
+      "pctSA": 0.1667,
+      "tierDistribution": {
+        "S": 5,
+        "A": 5,
+        "B": 11,
+        "C": 38,
+        "D": 1
+      }
+    },
+    {
+      "nickname": "不知甜糕底厚（护肤小号",
+      "userId": "67b9b46c000000000e013876",
+      "source": "local_discovered_8",
+      "fans": 15151,
+      "fansSource": "xhs_profile_snapshot",
+      "bio": "容易长痘体质（近期稳定上岸",
+      "ipLocation": "广东",
+      "archetype": "B4",
+      "archetypeLabel": "B4 · 真实肤质/日记实测上岸型",
+      "styleCluster": null,
+      "dataQualityFlag": "ok",
+      "totalNotes": 63,
+      "imageTextNotes": 3,
+      "videoNotes": 60,
+      "syncedImageTextNotes": 0,
+      "dominantTemplate": "T10",
+      "dominantTemplateLabel": "T10 · 情绪钩子/悬念好物短图文",
+      "templatesUsed": [
+        {
+          "template": "T10",
+          "count": 3,
+          "pct": 1
+        }
+      ],
+      "medianLikes": 310,
+      "p75Likes": 329.5,
+      "p90Likes": 341.2,
+      "expectedLikesByPowerLaw": 384,
+      "medianFanMult": 0.808,
+      "medianLikeFanRatio": 0.0205,
+      "medianSLR": null,
+      "medianCLR": null,
+      "medianWCM": null,
+      "pctWcmGe2x": null,
+      "medianPCQI": 46.4,
+      "pctSA": 0,
+      "tierDistribution": {
+        "S": 0,
+        "A": 0,
+        "B": 0,
+        "C": 3,
+        "D": 0
+      }
+    },
+    {
+      "nickname": "可可爱护肤（成分党版）",
+      "userId": "5ef547f90000000001004152",
+      "source": "local_core_22",
+      "fans": 1216,
+      "fansSource": "xhs_profile_snapshot",
+      "bio": "🧴护肤博主碎碎念小号 爱买买的成分探索家 深耕护肤品配方解析📑 全部本人亲测上脸体验🙋‍♀️客观分享产品感受✨ 帮姐妹们护肤避雷，少花冤枉钱💰",
+      "ipLocation": "广东",
+      "archetype": "B4",
+      "archetypeLabel": "B4 · 真实肤质/日记实测上岸型",
+      "styleCluster": null,
+      "dataQualityFlag": "ok",
+      "totalNotes": 54,
+      "imageTextNotes": 46,
+      "videoNotes": 8,
+      "syncedImageTextNotes": 12,
+      "dominantTemplate": "T10",
+      "dominantTemplateLabel": "T10 · 情绪钩子/悬念好物短图文",
+      "templatesUsed": [
+        {
+          "template": "T10",
+          "count": 37,
+          "pct": 0.804
+        },
+        {
+          "template": "T9",
+          "count": 5,
+          "pct": 0.109
+        },
+        {
+          "template": "T1",
+          "count": 2,
+          "pct": 0.043
+        },
+        {
+          "template": "T8",
+          "count": 1,
+          "pct": 0.022
+        },
+        {
+          "template": "T2",
+          "count": 1,
+          "pct": 0.022
+        }
+      ],
+      "medianLikes": 14,
+      "p75Likes": 29.8,
+      "p90Likes": 46,
+      "expectedLikesByPowerLaw": 31.3,
+      "medianFanMult": 0.464,
+      "medianLikeFanRatio": 0.0115,
+      "medianSLR": 0.3154,
+      "medianCLR": 0.1067,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0.2609,
+      "medianPCQI": 44.1,
+      "pctSA": 0.1304,
+      "tierDistribution": {
+        "S": 2,
+        "A": 4,
+        "B": 10,
+        "C": 23,
+        "D": 7
+      }
+    },
+    {
+      "nickname": "HongGee",
+      "userId": "565a788382718c119186a8a2",
+      "source": "local_discovered_8",
+      "fans": 110932,
+      "fansSource": "xhs_profile_snapshot",
+      "bio": "不看私信，置顶留言； 推荐的都用过，理性种草； 📮：honggeew@gmail.com",
+      "ipLocation": "浙江",
+      "archetype": "B4",
+      "archetypeLabel": "B4 · 真实肤质/日记实测上岸型",
+      "styleCluster": null,
+      "dataQualityFlag": "ok",
+      "totalNotes": 64,
+      "imageTextNotes": 59,
+      "videoNotes": 5,
+      "syncedImageTextNotes": 9,
+      "dominantTemplate": "T10",
+      "dominantTemplateLabel": "T10 · 情绪钩子/悬念好物短图文",
+      "templatesUsed": [
+        {
+          "template": "T10",
+          "count": 48,
+          "pct": 0.814
+        },
+        {
+          "template": "T3",
+          "count": 3,
+          "pct": 0.051
+        },
+        {
+          "template": "T8",
+          "count": 3,
+          "pct": 0.051
+        },
+        {
+          "template": "T2",
+          "count": 2,
+          "pct": 0.034
+        },
+        {
+          "template": "T1",
+          "count": 2,
+          "pct": 0.034
+        },
+        {
+          "template": "T4",
+          "count": 1,
+          "pct": 0.017
+        }
+      ],
+      "medianLikes": 595,
+      "p75Likes": 840,
+      "p90Likes": 1285.6,
+      "expectedLikesByPowerLaw": 2867,
+      "medianFanMult": 0.208,
+      "medianLikeFanRatio": 0.0054,
+      "medianSLR": 0.6276,
+      "medianCLR": 0.1239,
+      "medianWCM": 1.016,
+      "pctWcmGe2x": 0.1356,
+      "medianPCQI": 38.2,
+      "pctSA": 0.0847,
+      "tierDistribution": {
+        "S": 0,
+        "A": 5,
+        "B": 5,
+        "C": 28,
+        "D": 21
+      }
+    },
+    {
+      "nickname": "安娜anna",
+      "userId": "5b6182f7e8ac2b44bf1cf883",
+      "source": "local_discovered_8",
+      "fans": 74255,
+      "fansSource": "xhs_profile_snapshot",
+      "bio": "油/脂/痘/敏 佛系养生人&生命不息学习不止✌️ 希望大家既有追逐美的勇气，也有不歧视他人容貌的善良 📮550692384@qq.com",
+      "ipLocation": "四川",
+      "archetype": "B4",
+      "archetypeLabel": "B4 · 真实肤质/日记实测上岸型",
+      "styleCluster": null,
+      "dataQualityFlag": "ok",
+      "totalNotes": 61,
+      "imageTextNotes": 0,
+      "videoNotes": 61,
+      "syncedImageTextNotes": 0,
+      "dominantTemplate": "T10",
+      "dominantTemplateLabel": "T10 · 情绪钩子/悬念好物短图文",
+      "templatesUsed": [],
+      "medianLikes": null,
+      "p75Likes": null,
+      "p90Likes": null,
+      "expectedLikesByPowerLaw": 1910.7,
+      "medianFanMult": null,
+      "medianLikeFanRatio": null,
+      "medianSLR": null,
+      "medianCLR": null,
+      "medianWCM": null,
+      "pctWcmGe2x": null,
+      "medianPCQI": null,
+      "pctSA": null,
+      "tierDistribution": {
+        "S": 0,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "nickname": "阿泥捏Ani",
+      "userId": "5b362b8ce8ac2b05f148686e",
+      "source": "local_discovered_8",
+      "fans": 7370,
+      "fansSource": "xhs_profile_snapshot",
+      "bio": "🧚‍♀️一个爱分享的活人 ⭐️混油皮｜黄一白｜皮肤状态不稳定 👀护肤干货｜好物分享｜美妆小tips 真诚的分享一些实用的干货、好东西💕",
+      "ipLocation": "广东",
+      "archetype": "B4",
+      "archetypeLabel": "B4 · 真实肤质/日记实测上岸型",
+      "styleCluster": null,
+      "dataQualityFlag": "ok",
+      "totalNotes": 61,
+      "imageTextNotes": 0,
+      "videoNotes": 61,
+      "syncedImageTextNotes": 0,
+      "dominantTemplate": "T10",
+      "dominantTemplateLabel": "T10 · 情绪钩子/悬念好物短图文",
+      "templatesUsed": [],
+      "medianLikes": null,
+      "p75Likes": null,
+      "p90Likes": null,
+      "expectedLikesByPowerLaw": 186,
+      "medianFanMult": null,
+      "medianLikeFanRatio": null,
+      "medianSLR": null,
+      "medianCLR": null,
+      "medianWCM": null,
+      "pctWcmGe2x": null,
+      "medianPCQI": null,
+      "pctSA": null,
+      "tierDistribution": {
+        "S": 0,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "nickname": "肉得配蒜",
+      "userId": "591742106a6a6923b03e80ad",
+      "source": "first_data_20",
+      "fans": 3344,
+      "fansSource": "first_data_corpus",
+      "bio": "",
+      "ipLocation": "广东",
+      "archetype": "B5",
+      "archetypeLabel": "B5 · 购物图鉴/对比红黑榜型",
+      "styleCluster": "Cluster C · 购物车/App截图+荧光贴字锐评",
+      "dataQualityFlag": "ok",
+      "totalNotes": 1,
+      "imageTextNotes": 1,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 1,
+      "dominantTemplate": "T6",
+      "dominantTemplateLabel": "T6 · 购物车/App截图+荧光贴字锐评",
+      "templatesUsed": [
+        {
+          "template": "T6",
+          "count": 1,
+          "pct": 1
+        }
+      ],
+      "medianLikes": 480,
+      "p75Likes": 480,
+      "p90Likes": 480,
+      "expectedLikesByPowerLaw": 84.4,
+      "medianFanMult": 5.632,
+      "medianLikeFanRatio": 0.1435,
+      "medianSLR": 0.5958,
+      "medianCLR": 0.0208,
+      "medianWCM": null,
+      "pctWcmGe2x": null,
+      "medianPCQI": 81.5,
+      "pctSA": 1,
+      "tierDistribution": {
+        "S": 1,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "nickname": "爱美小椰椰",
+      "userId": "5c165a38000000000602fb11",
+      "source": "first_data_20",
+      "fans": 4463,
+      "fansSource": "first_data_corpus",
+      "bio": "",
+      "ipLocation": "广东",
+      "archetype": "B5",
+      "archetypeLabel": "B5 · 购物图鉴/对比红黑榜型",
+      "styleCluster": "Cluster C · 购物车/App截图+荧光贴字锐评",
+      "dataQualityFlag": "ok",
+      "totalNotes": 9,
+      "imageTextNotes": 9,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 9,
+      "dominantTemplate": "T6",
+      "dominantTemplateLabel": "T6 · 购物车/App截图+荧光贴字锐评",
+      "templatesUsed": [
+        {
+          "template": "T6",
+          "count": 9,
+          "pct": 1
+        }
+      ],
+      "medianLikes": 453,
+      "p75Likes": 637,
+      "p90Likes": 1414,
+      "expectedLikesByPowerLaw": 112.6,
+      "medianFanMult": 3.996,
+      "medianLikeFanRatio": 0.1015,
+      "medianSLR": 0.702,
+      "medianCLR": 0.043,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0.2222,
+      "medianPCQI": 67.2,
+      "pctSA": 0.4444,
+      "tierDistribution": {
+        "S": 3,
+        "A": 1,
+        "B": 5,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "nickname": "螺蛳粉狂热爱好者",
+      "userId": "68596272000000001b01826a",
+      "source": "first_data_20",
+      "fans": 7277,
+      "fansSource": "scrape_task_manifest_backfill",
+      "bio": "",
+      "ipLocation": "",
+      "archetype": "B5",
+      "archetypeLabel": "B5 · 购物图鉴/对比红黑榜型",
+      "styleCluster": "Cluster D · 红棕三词标横评/黑底白字长贴条",
+      "dataQualityFlag": "ok",
+      "totalNotes": 4,
+      "imageTextNotes": 4,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 4,
+      "dominantTemplate": "T7",
+      "dominantTemplateLabel": "T7 · 红棕三词标横评/黑底白字长贴条",
+      "templatesUsed": [
+        {
+          "template": "T7",
+          "count": 4,
+          "pct": 1
+        }
+      ],
+      "medianLikes": 363.5,
+      "p75Likes": 473.8,
+      "p90Likes": 649.7,
+      "expectedLikesByPowerLaw": 183.6,
+      "medianFanMult": 1.975,
+      "medianLikeFanRatio": 0.05,
+      "medianSLR": 0.3475,
+      "medianCLR": 0.027,
+      "medianWCM": null,
+      "pctWcmGe2x": null,
+      "medianPCQI": 55.2,
+      "pctSA": 0.25,
+      "tierDistribution": {
+        "S": 0,
+        "A": 1,
+        "B": 3,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "nickname": "rich 土豆",
+      "userId": "563b59f6a75c957737317379",
+      "source": "first_data_20",
+      "fans": 50150,
+      "fansSource": "first_data_corpus",
+      "bio": "",
+      "ipLocation": "江苏",
+      "archetype": "B5",
+      "archetypeLabel": "B5 · 购物图鉴/对比红黑榜型",
+      "styleCluster": "Cluster B · 肤质横排泳道/深咖暗底奶油标图鉴",
+      "dataQualityFlag": "ok",
+      "totalNotes": 5,
+      "imageTextNotes": 5,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 5,
+      "dominantTemplate": "T5",
+      "dominantTemplateLabel": "T5 · 肤质横排泳道/深色图鉴选型卡",
+      "templatesUsed": [
+        {
+          "template": "T5",
+          "count": 5,
+          "pct": 1
+        }
+      ],
+      "medianLikes": 398,
+      "p75Likes": 412,
+      "p90Likes": 426.4,
+      "expectedLikesByPowerLaw": 1285.1,
+      "medianFanMult": 0.31,
+      "medianLikeFanRatio": 0.0079,
+      "medianSLR": 0.7743,
+      "medianCLR": 0.1216,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0,
+      "medianPCQI": 50.6,
+      "pctSA": 0,
+      "tierDistribution": {
+        "S": 0,
+        "A": 0,
+        "B": 0,
+        "C": 5,
+        "D": 0
+      }
+    },
+    {
+      "nickname": "粉粉佩奇",
+      "userId": "678a4933000000000e01c400",
+      "source": "first_data_20",
+      "fans": 7688,
+      "fansSource": "first_data_corpus",
+      "bio": "",
+      "ipLocation": "广东",
+      "archetype": "B5",
+      "archetypeLabel": "B5 · 购物图鉴/对比红黑榜型",
+      "styleCluster": "A3 · 全线红黑榜/对比锐评",
+      "dataQualityFlag": "scraper_zero_bug",
+      "totalNotes": 7,
+      "imageTextNotes": 7,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 7,
+      "dominantTemplate": "T3",
+      "dominantTemplateLabel": "T3 · 全线红黑榜/夯到拉梯队锐评",
+      "templatesUsed": [
+        {
+          "template": "T3",
+          "count": 7,
+          "pct": 1
+        }
+      ],
+      "medianLikes": 0,
+      "p75Likes": 0,
+      "p90Likes": 0,
+      "expectedLikesByPowerLaw": 194.1,
+      "medianFanMult": 0.005,
+      "medianLikeFanRatio": 0,
+      "medianSLR": null,
+      "medianCLR": null,
+      "medianWCM": null,
+      "pctWcmGe2x": null,
+      "medianPCQI": null,
+      "pctSA": null,
+      "tierDistribution": {
+        "S": 0,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "nickname": "淡人vesper",
+      "userId": "64868cf50000000012037763",
+      "source": "first_data_20",
+      "fans": 0,
+      "fansSource": "unknown",
+      "bio": "",
+      "ipLocation": "",
+      "archetype": "B5",
+      "archetypeLabel": "B5 · 购物图鉴/对比红黑榜型",
+      "styleCluster": "Cluster B · 肤质横排泳道/深咖暗底奶油标图鉴",
+      "dataQualityFlag": "missing_fans",
+      "totalNotes": 1,
+      "imageTextNotes": 1,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 1,
+      "dominantTemplate": "T5",
+      "dominantTemplateLabel": "T5 · 肤质横排泳道/深色图鉴选型卡",
+      "templatesUsed": [
+        {
+          "template": "T5",
+          "count": 1,
+          "pct": 1
+        }
+      ],
+      "medianLikes": 492,
+      "p75Likes": 492,
+      "p90Likes": 492,
+      "expectedLikesByPowerLaw": null,
+      "medianFanMult": null,
+      "medianLikeFanRatio": null,
+      "medianSLR": 0.9085,
+      "medianCLR": 0.002,
+      "medianWCM": null,
+      "pctWcmGe2x": null,
+      "medianPCQI": null,
+      "pctSA": null,
+      "tierDistribution": {
+        "S": 0,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "nickname": "沉睡辣la",
+      "userId": "5ef186ff000000000101c268",
+      "source": "local_core_22",
+      "fans": 34132,
+      "fansSource": "xhs_profile_snapshot",
+      "bio": "一级热衷护肤选手 买对不买贵 🈴️后台邀约 📮 𝟙𝟞𝟡𝟚𝟝𝟜𝟞𝟙𝟟𝟡🎯𝕢𝕢.𝕔𝕠𝕞 另一部分的我@一个万年蚌精",
+      "ipLocation": "山东",
+      "archetype": "B6",
+      "archetypeLabel": "B6 · 泛好物/情绪种草带货型",
+      "styleCluster": null,
+      "dataQualityFlag": "ok",
+      "totalNotes": 60,
+      "imageTextNotes": 60,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 20,
+      "dominantTemplate": "T10",
+      "dominantTemplateLabel": "T10 · 情绪钩子/悬念好物短图文",
+      "templatesUsed": [
+        {
+          "template": "T10",
+          "count": 31,
+          "pct": 0.517
+        },
+        {
+          "template": "T1",
+          "count": 20,
+          "pct": 0.333
+        },
+        {
+          "template": "T9",
+          "count": 5,
+          "pct": 0.083
+        },
+        {
+          "template": "T4",
+          "count": 2,
+          "pct": 0.033
+        },
+        {
+          "template": "T8",
+          "count": 1,
+          "pct": 0.017
+        },
+        {
+          "template": "T7",
+          "count": 1,
+          "pct": 0.017
+        }
+      ],
+      "medianLikes": 1217.5,
+      "p75Likes": 1239.3,
+      "p90Likes": 1309.1,
+      "expectedLikesByPowerLaw": 871.2,
+      "medianFanMult": 1.397,
+      "medianLikeFanRatio": 0.0357,
+      "medianSLR": 0.5462,
+      "medianCLR": 0.0437,
+      "medianWCM": 1,
+      "pctWcmGe2x": 0.0167,
+      "medianPCQI": 52.6,
+      "pctSA": 0.0167,
+      "tierDistribution": {
+        "S": 0,
+        "A": 1,
+        "B": 40,
+        "C": 19,
+        "D": 0
+      }
+    },
+    {
+      "nickname": "佛系土豆美女",
+      "userId": "5f6806cc000000000101f054",
+      "source": "local_discovered_8",
+      "fans": 109763,
+      "fansSource": "xhs_profile_snapshot",
+      "bio": "只分享自己喜欢的 找我请后台邀约 heyue_000@qq.com",
+      "ipLocation": "山东",
+      "archetype": "B6",
+      "archetypeLabel": "B6 · 泛好物/情绪种草带货型",
+      "styleCluster": null,
+      "dataQualityFlag": "ok",
+      "totalNotes": 65,
+      "imageTextNotes": 65,
+      "videoNotes": 0,
+      "syncedImageTextNotes": 10,
+      "dominantTemplate": "T10",
+      "dominantTemplateLabel": "T10 · 情绪钩子/悬念好物短图文",
+      "templatesUsed": [
+        {
+          "template": "T10",
+          "count": 59,
+          "pct": 0.908
+        },
+        {
+          "template": "T6",
+          "count": 4,
+          "pct": 0.062
+        },
+        {
+          "template": "T1",
+          "count": 1,
+          "pct": 0.015
+        },
+        {
+          "template": "T2",
+          "count": 1,
+          "pct": 0.015
+        }
+      ],
+      "medianLikes": 1196,
+      "p75Likes": 1318,
+      "p90Likes": 1451.4,
+      "expectedLikesByPowerLaw": 2836.4,
+      "medianFanMult": 0.422,
+      "medianLikeFanRatio": 0.0109,
+      "medianSLR": 0.3926,
+      "medianCLR": 0.0207,
+      "medianWCM": 1.002,
+      "pctWcmGe2x": 0,
+      "medianPCQI": 42.7,
+      "pctSA": 0,
+      "tierDistribution": {
+        "S": 0,
+        "A": 0,
+        "B": 4,
+        "C": 56,
+        "D": 5
+      }
+    },
+    {
+      "nickname": "Simon (创业中)",
+      "userId": "69a9734f00000000330383bc",
+      "source": "local_core_22",
+      "fans": 6,
+      "fansSource": "xhs_profile_snapshot",
+      "bio": "国内第一批做AI的人｜前阿里算法专家 现操盘5000万营收的生意 把AI Agent卖进百亿级企业，服务100+品牌客户 对AI创业有巨大热情",
+      "ipLocation": "美国",
+      "archetype": "OUTLIER",
+      "archetypeLabel": "OUTLIER · 非护肤对照号",
+      "styleCluster": null,
+      "dataQualityFlag": "off_topic_non_skincare",
+      "totalNotes": 27,
+      "imageTextNotes": 26,
+      "videoNotes": 1,
+      "syncedImageTextNotes": 20,
+      "dominantTemplate": "T10",
+      "dominantTemplateLabel": "T10 · 情绪钩子/悬念好物短图文",
+      "templatesUsed": [
+        {
+          "template": "T10",
+          "count": 19,
+          "pct": 0.731
+        },
+        {
+          "template": "T9",
+          "count": 2,
+          "pct": 0.077
+        },
+        {
+          "template": "T3",
+          "count": 1,
+          "pct": 0.038
+        },
+        {
+          "template": "T2",
+          "count": 1,
+          "pct": 0.038
+        },
+        {
+          "template": "T1",
+          "count": 1,
+          "pct": 0.038
+        },
+        {
+          "template": "T8",
+          "count": 1,
+          "pct": 0.038
+        },
+        {
+          "template": "T6",
+          "count": 1,
+          "pct": 0.038
+        }
+      ],
+      "medianLikes": 0,
+      "p75Likes": 0.8,
+      "p90Likes": 1,
+      "expectedLikesByPowerLaw": 1.5,
+      "medianFanMult": 0.4,
+      "medianLikeFanRatio": 0,
+      "medianSLR": null,
+      "medianCLR": null,
+      "medianWCM": null,
+      "pctWcmGe2x": null,
+      "medianPCQI": null,
+      "pctSA": null,
+      "tierDistribution": {
+        "S": 0,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    }
+  ]
+}

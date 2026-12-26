@@ -1,0 +1,4868 @@
+{
+  "generatedAt": "2026-12-25T08:19:59.769Z",
+  "date": "2026-12-25",
+  "totalSeedsGenerated": 152,
+  "seedsByKind": {
+    "viral_clone_7d": 40,
+    "huitun_sweet_spot": 19,
+    "huitun_red_ocean_sku_slice": 12,
+    "sku_verified_painpoint": 18,
+    "sku_controversy": 27,
+    "benchmark_real_comment": 20,
+    "competitor_breakout": 16
+  },
+  "perBlogger": {
+    "c-ob-1797862535617-00ebfd6a": {
+      "blogger_id": "c-ob-1797862535617-00ebfd6a",
+      "name": "成分党馒馒子",
+      "archetype": "B1",
+      "positioning": "不露脸原相机实拍｜MCN签约博主孵化·极简干货清单派；你在「杭州亚优文化」矩阵里主打【极简干货清单派】，深耕「MCN签约博主孵化」一线视角（把复杂决策压成 3 步清单与直接抄作业方案，主打高收藏），与同机构伙伴错位互补，把你的「目标驱动型签约博主」放大成高信任账号标签。",
+      "hard_boundaries": [
+        "不露脸拍摄/出镜",
+        "仅居家/桌面场景，不拍门店或外部场地"
+      ],
+      "archived_notes": 74,
+      "top_opportunities": [
+        {
+          "seed_id": "SEED-V-EV-02-001",
+          "source_kind": "viral_clone_7d",
+          "query": "这种闭口到底该怎么办呀",
+          "query_key": "这种闭口到底该怎么办呀",
+          "label": "🔥直接翻拍爆款：这种闭口到底该怎么办呀（92粉/13106赞/1801评）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V3",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "毛孔大怎么办呀（灰豚评论分析实采2026-12-25前3页；词云:闭口8/生理盐水5/熬夜5）"
+          ],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-033",
+            "keyword": "收毛孔去闭口",
+            "search_note_count_30d": 917,
+            "supply_band": "sweet_spot",
+            "top1_likes": 13000,
+            "top1_slr": 0.71,
+            "top5_median_slr": 0.418,
+            "paid_rate_top5": 0.4,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-001",
+              "title": "这种闭口到底该怎么办呀",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b17ffbe000000001b028f74?xsec_token=CBLaKTlOy9iwupLzuYy2l7h5oIHXMUmOF3r0sEixQqh6Y=&xsec_source=app_share",
+              "likes": 13106,
+              "slr": 0.704,
+              "has_real_comments": true,
+              "hot_comment_question": "毛孔大怎么办呀（灰豚评论分析实采2026-12-25前3页；词云:闭口8/生理盐水5/熬夜5）",
+              "inferred_template": "T10"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-001",
+            "EV-01-SEARCH-033"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "深扒❗️❗️画梅安利的精华，到底该怎么选❗️❓",
+            "maxTitleSim": 0.093,
+            "queryKey": "这种闭口到底该怎么办呀",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 98,
+            "E": 25,
+            "H": 18,
+            "S": 20,
+            "I": 15,
+            "P": 10,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 86,
+            "D": 18,
+            "S": 20,
+            "U": 18,
+            "O": 13,
+            "F": 6,
+            "A": 6,
+            "C": 5
+          },
+          "personalized_rank_score": 103
+        },
+        {
+          "seed_id": "SEED-V-EV-02-004",
+          "source_kind": "viral_clone_7d",
+          "query": "已经1个月没长黑头了",
+          "query_key": "已经1个月没长黑头了",
+          "label": "🔥直接翻拍爆款：已经1个月没长黑头了。。。（71粉/4478赞/45评）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V3",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "咋整的姐妹（灰豚评论分析实采2026-12-25前3页；词云:词云暂无数据）"
+          ],
+          "search_signal_summary": null,
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-004",
+              "title": "已经1个月没长黑头了。。。",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b1686f2000000002503850d?xsec_token=FBxLUcGdI9ivnvOcTkEOxRGaLFJOYf6sBe2td5O9K0GIU=&xsec_source=app_share",
+              "likes": 4478,
+              "slr": 0.747,
+              "has_real_comments": true,
+              "hot_comment_question": "咋整的姐妹（灰豚评论分析实采2026-12-25前3页；词云:词云暂无数据）",
+              "inferred_template": "T10"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-004"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "黑头退退退大招（手把手版",
+            "maxTitleSim": 0.029,
+            "queryKey": "已经1个月没长黑头了",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 95,
+            "E": 25,
+            "H": 18,
+            "S": 18,
+            "I": 14,
+            "P": 10,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 71,
+            "D": 10,
+            "S": 13,
+            "U": 18,
+            "O": 13,
+            "F": 6,
+            "A": 6,
+            "C": 5
+          },
+          "personalized_rank_score": 100
+        },
+        {
+          "seed_id": "SEED-V-EV-02-020",
+          "source_kind": "viral_clone_7d",
+          "query": "韩国olive随手买的去",
+          "query_key": "韩国olive随手买的去",
+          "label": "🔥直接翻拍爆款：韩国olive随手买的！！去闭口好牛啊！！！！（25059粉/2055赞/56评）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "这款用湿敷后要洗脸吗？ / 哇哦。 适合敏感肌吗 / 真的吗？（灰豚评论分析实采2026-12-25前3页；词云:闭口6/这款4/适合3）"
+          ],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-033",
+            "keyword": "收毛孔去闭口",
+            "search_note_count_30d": 917,
+            "supply_band": "sweet_spot",
+            "top1_likes": 13000,
+            "top1_slr": 0.71,
+            "top5_median_slr": 0.418,
+            "paid_rate_top5": 0.4,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-020",
+              "title": "韩国olive随手买的！！去闭口好牛啊！！！！",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b18ec7400000000150270b1?xsec_token=CBIqD3Ql5ZBky90fOrPqHbrmcoeSnk9kSC4YXZgC2HeWY=&xsec_source=app_share",
+              "likes": 2055,
+              "slr": 0.864,
+              "has_real_comments": true,
+              "hot_comment_question": "这款用湿敷后要洗脸吗？ / 哇哦。 适合敏感肌吗 / 真的吗？（灰豚评论分析实采2026-12-25前3页；词云:闭口6/这款4/适合3）",
+              "inferred_template": "T6"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-020",
+            "EV-01-SEARCH-033"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "韩国 Oliveyoung 面膜从夯到拉排名（毒评",
+            "maxTitleSim": 0.12,
+            "queryKey": "韩国olive随手买的去",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 94,
+            "E": 25,
+            "H": 16,
+            "S": 20,
+            "I": 14,
+            "P": 9,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 86,
+            "D": 18,
+            "S": 20,
+            "U": 18,
+            "O": 13,
+            "F": 6,
+            "A": 6,
+            "C": 5
+          },
+          "personalized_rank_score": 99
+        },
+        {
+          "seed_id": "SEED-V-EV-02-007",
+          "source_kind": "viral_clone_7d",
+          "query": "身体乳大面积涂抹且驻留",
+          "query_key": "身体乳大面积涂抹且驻留",
+          "label": "🔥直接翻拍爆款：身体乳大面积涂抹且驻留（22粉/3644赞/3188评）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "香港版强生婴儿甜睡润肤露宝宝身体乳BB香500ml有吗 / 欧舒丹乳木果身体乳有吗？ / 适乐肤c乳有吗（灰豚评论分析实采2026-12-25前3页；词云:身体28/成分24/防腐剂17）"
+          ],
+          "search_signal_summary": null,
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-007",
+              "title": "身体乳大面积涂抹且驻留",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b24d896000000000202e7cb?xsec_token=YBwLs9ma6HXHpI7kMDoVmy51zryDcBhiujUeyfCsAnoXM=&xsec_source=app_share",
+              "likes": 3644,
+              "slr": 1.209,
+              "has_real_comments": true,
+              "hot_comment_question": "香港版强生婴儿甜睡润肤露宝宝身体乳BB香500ml有吗 / 欧舒丹乳木果身体乳有吗？ / 适乐肤c乳有吗（灰豚评论分析实采2026-12-25前3页；词云:身体28/成分24/防腐剂17）",
+              "inferred_template": "T10"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-007"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "身体乳大面积涂抹且驻留",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 92,
+            "E": 25,
+            "H": 14,
+            "S": 18,
+            "I": 15,
+            "P": 10,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 71,
+            "D": 10,
+            "S": 13,
+            "U": 18,
+            "O": 13,
+            "F": 6,
+            "A": 6,
+            "C": 5
+          },
+          "personalized_rank_score": 97
+        },
+        {
+          "seed_id": "SEED-VC-EV-03-024",
+          "source_kind": "viral_clone_7d",
+          "query": "The Ordinary真相",
+          "query_key": "theordinary真相",
+          "label": "🔥大流量爆款洗稿：炸毛贵妃「一篇锐评The Ordinary全线20款（」（赞7126/WCM 18.952）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": "to_glycolic",
+          "primary_sku_name": "The Ordinary 7%甘醇酸爽肤水",
+          "sku_evidence_tier": "generic_pending",
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-031",
+            "keyword": "TO护肤",
+            "search_note_count_30d": 170,
+            "supply_band": "sweet_spot",
+            "top1_likes": 7895,
+            "top1_slr": 1.109,
+            "top5_median_slr": 0.508,
+            "paid_rate_top5": 0.2,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [],
+          "competitor_refs": [
+            {
+              "ev_id": "EV-03-024",
+              "blogger": "炸毛贵妃",
+              "title": "一篇锐评The Ordinary全线20款（从夯到拉",
+              "angle": "B3号T3全线锐评：The Ordinary全线20款从夯到拉，WCM18.952、SLR0.91、PCQI74，优先抄全线分级榜可截图结构",
+              "wcm": 18.952,
+              "slr": 0.9052
+            }
+          ],
+          "evidence_refs": [
+            "EV-03-024",
+            "EV-04-to_glycolic"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "一篇说清楚The Ordinary家族怎么买❗️❗️",
+            "maxTitleSim": 0.196,
+            "queryKey": "theordinary真相",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 92,
+            "E": 24,
+            "H": 16,
+            "S": 20,
+            "I": 14,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 86,
+            "D": 17,
+            "S": 20,
+            "U": 17,
+            "O": 13,
+            "F": 9,
+            "A": 6,
+            "C": 4
+          },
+          "personalized_rank_score": 97
+        },
+        {
+          "seed_id": "SEED-V-EV-02-027",
+          "source_kind": "viral_clone_7d",
+          "query": "强推一个韩国olive的",
+          "query_key": "强推一个韩国olive的",
+          "label": "🔥直接翻拍爆款：强推一个韩国olive的黑头闭口溶解剂（24654粉/1729赞/380评）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "有人有反馈吗 / 洗面奶干搓吗？ / 谁买了？蹲两天了（灰豚评论分析实采2026-12-25前3页；词云:后续14/反馈10/收到7）"
+          ],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-033",
+            "keyword": "收毛孔去闭口",
+            "search_note_count_30d": 917,
+            "supply_band": "sweet_spot",
+            "top1_likes": 13000,
+            "top1_slr": 0.71,
+            "top5_median_slr": 0.418,
+            "paid_rate_top5": 0.4,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-027",
+              "title": "强推一个韩国olive的黑头闭口溶解剂",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b06a070000000002c00f745?xsec_token=CBtSnJcV6ysvNXShEUiie5Fz0cXoD2uEQx6p7n6s-ndwI=&xsec_source=app_share",
+              "likes": 1729,
+              "slr": 0.716,
+              "has_real_comments": true,
+              "hot_comment_question": "有人有反馈吗 / 洗面奶干搓吗？ / 谁买了？蹲两天了（灰豚评论分析实采2026-12-25前3页；词云:后续14/反馈10/收到7）",
+              "inferred_template": "T6"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-027",
+            "EV-01-SEARCH-033"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "韩国 Oliveyoung 面膜从夯到拉排名（毒评",
+            "maxTitleSim": 0.111,
+            "queryKey": "强推一个韩国olive的",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 90,
+            "E": 22,
+            "H": 14,
+            "S": 20,
+            "I": 15,
+            "P": 9,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 86,
+            "D": 18,
+            "S": 20,
+            "U": 18,
+            "O": 13,
+            "F": 6,
+            "A": 6,
+            "C": 5
+          },
+          "personalized_rank_score": 95
+        },
+        {
+          "seed_id": "SEED-VC-EV-03-005",
+          "source_kind": "viral_clone_7d",
+          "query": "适乐肤真相",
+          "query_key": "适乐肤真相",
+          "label": "🔥大流量爆款洗稿：dee「适乐肤到底该怎么买？一篇讲清楚」（赞11000/WCM 50.228）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": "cerave_lotion",
+          "primary_sku_name": "适乐肤 C乳保湿润肤乳",
+          "sku_evidence_tier": "generic_pending",
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [],
+          "search_signal_summary": null,
+          "benchmark_refs": [],
+          "competitor_refs": [
+            {
+              "ev_id": "EV-03-005",
+              "blogger": "dee",
+              "title": "适乐肤到底该怎么买？一篇讲清楚",
+              "angle": "B1成分号T10选型问句：适乐肤到底怎么买一篇讲清，WCM50.228异常跑赢（赞11000/中位219）优先抄单品牌选型对照；数据缺失待巡检：缺slr，无法判收藏质量、慎防低中位放大",
+              "wcm": 50.228,
+              "slr": null
+            }
+          ],
+          "evidence_refs": [
+            "EV-03-005",
+            "EV-04-cerave_lotion"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "一篇讲清楚 椰子油到底怎么用❗️❓",
+            "maxTitleSim": 0.133,
+            "queryKey": "适乐肤真相",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 90,
+            "E": 24,
+            "H": 18,
+            "S": 16,
+            "I": 14,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 79,
+            "D": 17,
+            "S": 13,
+            "U": 17,
+            "O": 13,
+            "F": 9,
+            "A": 6,
+            "C": 4
+          },
+          "personalized_rank_score": 95
+        },
+        {
+          "seed_id": "SEED-V-EV-02-028",
+          "source_kind": "viral_clone_7d",
+          "query": "目前买到的最好用面霜To",
+          "query_key": "目前买到的最好用面霜to",
+          "label": "🔥直接翻拍爆款：目前买到的最好用面霜Top.1！求提名（3920粉/1618赞/1381评）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V3",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "有图吗 / 没有贫穷的姐妹推荐丝塔芙大白罐吗？便宜大碗，冬天皮肤干也能用 / 姐妹什么肤质（灰豚评论分析实采2026-12-25前3页；词云:面霜7/雅诗兰黛4）"
+          ],
+          "search_signal_summary": null,
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-028",
+              "title": "目前买到的最好用面霜Top.1！求提名",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b1431550000000028022bbc?xsec_token=CBUwklQbsDfq7mCJOwrYzOXRed1SUZQUwnSR7cOH9wkwU=&xsec_source=app_share",
+              "likes": 1618,
+              "slr": 0.959,
+              "has_real_comments": true,
+              "hot_comment_question": "有图吗 / 没有贫穷的姐妹推荐丝塔芙大白罐吗？便宜大碗，冬天皮肤干也能用 / 姐妹什么肤质（灰豚评论分析实采2026-12-25前3页；词云:面霜7/雅诗兰黛4）",
+              "inferred_template": "T10"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-028"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "毒评C咖全网销量TOP的4个品(铁面无私版)",
+            "maxTitleSim": 0.037,
+            "queryKey": "目前买到的最好用面霜to",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 88,
+            "E": 18,
+            "H": 18,
+            "S": 18,
+            "I": 15,
+            "P": 10,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 78,
+            "D": 14,
+            "S": 13,
+            "U": 18,
+            "O": 13,
+            "F": 10,
+            "A": 6,
+            "C": 4
+          },
+          "personalized_rank_score": 93
+        },
+        {
+          "seed_id": "SEED-VC-EV-03-016",
+          "source_kind": "viral_clone_7d",
+          "query": "内行人实测：LED红光养",
+          "query_key": "内行人实测led红光养",
+          "label": "🔥大流量爆款洗稿：钮祜禄芝士（护肤成分版「内行人实测：LED红光养发无效的真相！！！」（赞2493/WCM 10.982）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [],
+          "search_signal_summary": null,
+          "benchmark_refs": [],
+          "competitor_refs": [
+            {
+              "ev_id": "EV-03-016",
+              "blogger": "钮祜禄芝士（护肤成分版",
+              "title": "内行人实测：LED红光养发无效的真相！！！",
+              "angle": "B2成分号T10辟谣实测：LED红光养发无效真相，WCM10.982、SLR0.79，抄『仪器智商税实测辟谣』高冲突切口",
+              "wcm": 10.982,
+              "slr": 0.7946
+            }
+          ],
+          "evidence_refs": [
+            "EV-03-016"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "LED红光养发帽值不值？成分党拆解真相",
+            "maxTitleSim": 0.14,
+            "queryKey": "内行人实测led红光养",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 85,
+            "E": 24,
+            "H": 16,
+            "S": 13,
+            "I": 14,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 77,
+            "D": 17,
+            "S": 13,
+            "U": 17,
+            "O": 13,
+            "F": 7,
+            "A": 6,
+            "C": 4
+          },
+          "personalized_rank_score": 93
+        },
+        {
+          "seed_id": "SEED-A-EV-01-SEARCH-002",
+          "source_kind": "huitun_sweet_spot",
+          "query": "理肤泉B5闷痘",
+          "query_key": "理肤泉b5闷痘",
+          "label": "理肤泉B5闷痘",
+          "mix_bucket": "爆品横评避雷",
+          "suggested_template": "T2",
+          "primary_sku_id": "lrp_duo_plus",
+          "primary_sku_name": "理肤泉 清痘净肤双重修护乳（DUO+M）",
+          "sku_evidence_tier": "verified_real",
+          "has_version_controversy": true,
+          "verified_pain_points": "【实采6篇·batch6】点涂刺痛疼、留黑印 / 旧DUO+厚敷/全脸灼伤爆皮多例 / 不可全脸当面霜、不可厚敷 / 不能同天叠K乳等酸类 / 破口痘慎",
+          "version_change_or_promo": "DUO+M与旧DUO+须区分，旧版全脸/厚敷灼伤反馈多（实采batch6）",
+          "real_comment_questions": [],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-002",
+            "keyword": "理肤泉B5闷痘",
+            "search_note_count_30d": 119,
+            "supply_band": "sweet_spot",
+            "top1_likes": 1522,
+            "top1_slr": 0.299,
+            "top5_median_slr": 0.433,
+            "paid_rate_top5": 1,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-081",
+              "title": "防晒届卷王！！理肤泉3款各有各的厉害！",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b275a2c000000000a03c189?xsec_token=YBXyXqQRf8f6vur_Hj1g3KovnALM6ERYL8Cc92ghLLWnA=&xsec_source=app_share",
+              "likes": 1327,
+              "slr": 0.357,
+              "has_real_comments": false,
+              "hot_comment_question": "",
+              "inferred_template": "T7"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-01-SEARCH-002",
+            "EV-04-lrp_duo_plus",
+            "EV-02-081"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "一篇讲透理肤泉B5霜到底怎么用❗️❓",
+            "maxTitleSim": 0.235,
+            "queryKey": "理肤泉b5闷痘",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 91,
+            "E": 22,
+            "H": 19,
+            "S": 20,
+            "I": 12,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 85.5,
+            "D": 14,
+            "S": 20,
+            "U": 19,
+            "O": 11.5,
+            "F": 10,
+            "A": 7,
+            "C": 4
+          },
+          "personalized_rank_score": 93
+        },
+        {
+          "seed_id": "SEED-V-EV-02-003",
+          "source_kind": "viral_clone_7d",
+          "query": "痘印严重的都去olive",
+          "query_key": "痘印严重的都去olive",
+          "label": "🔥直接翻拍爆款：痘印严重的都去oliveyoung买这个！！！（62905粉/7690赞/853评）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [],
+          "search_signal_summary": null,
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-003",
+              "title": "痘印严重的都去oliveyoung买这个！！！",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b17c4ac000000000a03c592?xsec_token=CB5N_W8z8YklVsTCMHmTYndOufGrJSW3S8ZNUltY80fy8=&xsec_source=app_share",
+              "likes": 7690,
+              "slr": 0.603,
+              "has_real_comments": false,
+              "hot_comment_question": "",
+              "inferred_template": "T6"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-003"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "韩国 Oliveyoung 面膜从夯到拉排名（毒评",
+            "maxTitleSim": 0.176,
+            "queryKey": "痘印严重的都去olive",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 87,
+            "E": 25,
+            "H": 16,
+            "S": 13,
+            "I": 15,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 76,
+            "D": 17,
+            "S": 13,
+            "U": 17,
+            "O": 13,
+            "F": 6,
+            "A": 6,
+            "C": 4
+          },
+          "personalized_rank_score": 92
+        },
+        {
+          "seed_id": "SEED-V-EV-02-021",
+          "source_kind": "viral_clone_7d",
+          "query": "黑头明显的都去olive",
+          "query_key": "黑头明显的都去olive",
+          "label": "🔥直接翻拍爆款：黑头明显的都去oliveyoung买这个！！！！！！（33358粉/2047赞/538评）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [],
+          "search_signal_summary": null,
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-021",
+              "title": "黑头明显的都去oliveyoung买这个！！！！！！",
+              "note_url": "https://www.xiaohongshu.com/explore/6b20e808000000002903cde1?xhsshare=CopyLink",
+              "likes": 2047,
+              "slr": 0.555,
+              "has_real_comments": false,
+              "hot_comment_question": "",
+              "inferred_template": "T6"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-021"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "韩国 Oliveyoung 面膜从夯到拉排名（毒评",
+            "maxTitleSim": 0.176,
+            "queryKey": "黑头明显的都去olive",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 87,
+            "E": 24,
+            "H": 16,
+            "S": 13,
+            "I": 15,
+            "P": 9,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 77,
+            "D": 17,
+            "S": 13,
+            "U": 17,
+            "O": 13,
+            "F": 6,
+            "A": 6,
+            "C": 5
+          },
+          "personalized_rank_score": 92
+        },
+        {
+          "seed_id": "SEED-VC-EV-03-012",
+          "source_kind": "viral_clone_7d",
+          "query": "25+熟龄抗老，千元贵妇",
+          "query_key": "25熟龄抗老千元贵妇",
+          "label": "🔥大流量爆款洗稿：金三米（资讯版）「25+熟龄抗老，千元贵妇面霜真心话」（赞57000/WCM 2.85）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [],
+          "search_signal_summary": null,
+          "benchmark_refs": [],
+          "competitor_refs": [
+            {
+              "ev_id": "EV-03-012",
+              "blogger": "金三米（资讯版）",
+              "title": "25+熟龄抗老，千元贵妇面霜真心话",
+              "angle": "B2资讯号T3贵妇面霜：25+熟龄抗老千元面霜真心话，赞57000、WCM2.85但SLR仅0.09极低藏，疑流量型/投放帖，只借熟龄抗老选题、不抄其收藏结构",
+              "wcm": 2.85,
+              "slr": 0.0909
+            }
+          ],
+          "evidence_refs": [
+            "EV-03-012"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "一篇看懂新手怎么选抗老美容仪",
+            "maxTitleSim": 0.019,
+            "queryKey": "25熟龄抗老千元贵妇",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 87,
+            "E": 24,
+            "H": 14,
+            "S": 16,
+            "I": 14,
+            "P": 9,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 78,
+            "D": 17,
+            "S": 13,
+            "U": 17,
+            "O": 13,
+            "F": 7,
+            "A": 6,
+            "C": 5
+          },
+          "personalized_rank_score": 92
+        },
+        {
+          "seed_id": "SEED-VC-EV-03-023",
+          "source_kind": "viral_clone_7d",
+          "query": "普通人如何低成本改善闭口",
+          "query_key": "普通人如何低成本改善闭口",
+          "label": "🔥大流量爆款洗稿：薛珍珠「普通人如何低成本改善闭口」（赞15000/WCM 3.759）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [],
+          "search_signal_summary": null,
+          "benchmark_refs": [],
+          "competitor_refs": [
+            {
+              "ev_id": "EV-03-023",
+              "blogger": "薛珍珠",
+              "title": "普通人如何低成本改善闭口",
+              "angle": "B3号T1低成本攻略：普通人如何低成本改善闭口，WCM3.759、SLR0.80、PCQI76.3，优先抄『普通人+低成本+单一问题』公式",
+              "wcm": 3.759,
+              "slr": 0.8022
+            }
+          ],
+          "evidence_refs": [
+            "EV-03-023"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "油皮夏日低成本护肤干货✨",
+            "maxTitleSim": 0.047,
+            "queryKey": "普通人如何低成本改善闭口",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 87,
+            "E": 24,
+            "H": 14,
+            "S": 16,
+            "I": 14,
+            "P": 9,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 71,
+            "D": 10,
+            "S": 13,
+            "U": 17,
+            "O": 13,
+            "F": 7,
+            "A": 6,
+            "C": 5
+          },
+          "personalized_rank_score": 92
+        }
+      ]
+    },
+    "c-ob-1797865108529-4967bebe": {
+      "blogger_id": "c-ob-1797865108529-4967bebe",
+      "name": "可可爱护肤（成分党版）",
+      "archetype": "B4",
+      "positioning": "不露脸原相机实拍｜MCN签约博主孵化·生活场景种草陪伴号；你在「杭州亚优文化」矩阵里主打【生活场景种草陪伴号】，深耕「MCN签约博主孵化」一线视角（用真实日常切片与随手好物体验建立高信任陪伴感），与同机构伙伴错位互补，把你的「目标驱动型签约博主」放大成高信任账号标签。",
+      "hard_boundaries": [
+        "不露脸拍摄/出镜",
+        "仅居家/桌面场景，不拍门店或外部场地"
+      ],
+      "archived_notes": 62,
+      "top_opportunities": [
+        {
+          "seed_id": "SEED-V-EV-02-001",
+          "source_kind": "viral_clone_7d",
+          "query": "这种闭口到底该怎么办呀",
+          "query_key": "这种闭口到底该怎么办呀",
+          "label": "🔥直接翻拍爆款：这种闭口到底该怎么办呀（92粉/13106赞/1801评）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V3",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "毛孔大怎么办呀（灰豚评论分析实采2026-12-25前3页；词云:闭口8/生理盐水5/熬夜5）"
+          ],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-033",
+            "keyword": "收毛孔去闭口",
+            "search_note_count_30d": 917,
+            "supply_band": "sweet_spot",
+            "top1_likes": 13000,
+            "top1_slr": 0.71,
+            "top5_median_slr": 0.418,
+            "paid_rate_top5": 0.4,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-001",
+              "title": "这种闭口到底该怎么办呀",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b17ffbe000000001b028f74?xsec_token=CBLaKTlOy9iwupLzuYy2l7h5oIHXMUmOF3r0sEixQqh6Y=&xsec_source=app_share",
+              "likes": 13106,
+              "slr": 0.704,
+              "has_real_comments": true,
+              "hot_comment_question": "毛孔大怎么办呀（灰豚评论分析实采2026-12-25前3页；词云:闭口8/生理盐水5/熬夜5）",
+              "inferred_template": "T10"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-001",
+            "EV-01-SEARCH-033"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "沙发怎么自救",
+            "maxTitleSim": 0.029,
+            "queryKey": "这种闭口到底该怎么办呀",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 98,
+            "E": 25,
+            "H": 18,
+            "S": 20,
+            "I": 15,
+            "P": 10,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 87,
+            "D": 18,
+            "S": 20,
+            "U": 18,
+            "O": 13,
+            "F": 6,
+            "A": 7,
+            "C": 5
+          },
+          "personalized_rank_score": 103
+        },
+        {
+          "seed_id": "SEED-V-EV-02-004",
+          "source_kind": "viral_clone_7d",
+          "query": "已经1个月没长黑头了",
+          "query_key": "已经1个月没长黑头了",
+          "label": "🔥直接翻拍爆款：已经1个月没长黑头了。。。（71粉/4478赞/45评）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V3",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "咋整的姐妹（灰豚评论分析实采2026-12-25前3页；词云:词云暂无数据）"
+          ],
+          "search_signal_summary": null,
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-004",
+              "title": "已经1个月没长黑头了。。。",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b1686f2000000002503850d?xsec_token=FBxLUcGdI9ivnvOcTkEOxRGaLFJOYf6sBe2td5O9K0GIU=&xsec_source=app_share",
+              "likes": 4478,
+              "slr": 0.747,
+              "has_real_comments": true,
+              "hot_comment_question": "咋整的姐妹（灰豚评论分析实采2026-12-25前3页；词云:词云暂无数据）",
+              "inferred_template": "T10"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-004"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "自用顽固性黑头的解决办法！",
+            "maxTitleSim": 0.028,
+            "queryKey": "已经1个月没长黑头了",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 95,
+            "E": 25,
+            "H": 18,
+            "S": 18,
+            "I": 14,
+            "P": 10,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 72,
+            "D": 10,
+            "S": 13,
+            "U": 18,
+            "O": 13,
+            "F": 6,
+            "A": 7,
+            "C": 5
+          },
+          "personalized_rank_score": 100
+        },
+        {
+          "seed_id": "SEED-V-EV-02-020",
+          "source_kind": "viral_clone_7d",
+          "query": "韩国olive随手买的去",
+          "query_key": "韩国olive随手买的去",
+          "label": "🔥直接翻拍爆款：韩国olive随手买的！！去闭口好牛啊！！！！（25059粉/2055赞/56评）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "这款用湿敷后要洗脸吗？ / 哇哦。 适合敏感肌吗 / 真的吗？（灰豚评论分析实采2026-12-25前3页；词云:闭口6/这款4/适合3）"
+          ],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-033",
+            "keyword": "收毛孔去闭口",
+            "search_note_count_30d": 917,
+            "supply_band": "sweet_spot",
+            "top1_likes": 13000,
+            "top1_slr": 0.71,
+            "top5_median_slr": 0.418,
+            "paid_rate_top5": 0.4,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-020",
+              "title": "韩国olive随手买的！！去闭口好牛啊！！！！",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b18ec7400000000150270b1?xsec_token=CBIqD3Ql5ZBky90fOrPqHbrmcoeSnk9kSC4YXZgC2HeWY=&xsec_source=app_share",
+              "likes": 2055,
+              "slr": 0.864,
+              "has_real_comments": true,
+              "hot_comment_question": "这款用湿敷后要洗脸吗？ / 哇哦。 适合敏感肌吗 / 真的吗？（灰豚评论分析实采2026-12-25前3页；词云:闭口6/这款4/适合3）",
+              "inferred_template": "T6"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-020",
+            "EV-01-SEARCH-033"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "随手买的十几块沐浴油…居然这么好用！！",
+            "maxTitleSim": 0.064,
+            "queryKey": "韩国olive随手买的去",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 94,
+            "E": 25,
+            "H": 16,
+            "S": 20,
+            "I": 14,
+            "P": 9,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 87,
+            "D": 18,
+            "S": 20,
+            "U": 18,
+            "O": 13,
+            "F": 6,
+            "A": 7,
+            "C": 5
+          },
+          "personalized_rank_score": 99
+        },
+        {
+          "seed_id": "SEED-V-EV-02-007",
+          "source_kind": "viral_clone_7d",
+          "query": "身体乳大面积涂抹且驻留",
+          "query_key": "身体乳大面积涂抹且驻留",
+          "label": "🔥直接翻拍爆款：身体乳大面积涂抹且驻留（22粉/3644赞/3188评）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "香港版强生婴儿甜睡润肤露宝宝身体乳BB香500ml有吗 / 欧舒丹乳木果身体乳有吗？ / 适乐肤c乳有吗（灰豚评论分析实采2026-12-25前3页；词云:身体28/成分24/防腐剂17）"
+          ],
+          "search_signal_summary": null,
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-007",
+              "title": "身体乳大面积涂抹且驻留",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b24d896000000000202e7cb?xsec_token=YBwLs9ma6HXHpI7kMDoVmy51zryDcBhiujUeyfCsAnoXM=&xsec_source=app_share",
+              "likes": 3644,
+              "slr": 1.209,
+              "has_real_comments": true,
+              "hot_comment_question": "香港版强生婴儿甜睡润肤露宝宝身体乳BB香500ml有吗 / 欧舒丹乳木果身体乳有吗？ / 适乐肤c乳有吗（灰豚评论分析实采2026-12-25前3页；词云:身体28/成分24/防腐剂17）",
+              "inferred_template": "T10"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-007"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "618高端洗护看这一篇就够了！",
+            "maxTitleSim": 0.024,
+            "queryKey": "身体乳大面积涂抹且驻留",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 92,
+            "E": 25,
+            "H": 14,
+            "S": 18,
+            "I": 15,
+            "P": 10,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 72,
+            "D": 10,
+            "S": 13,
+            "U": 18,
+            "O": 13,
+            "F": 6,
+            "A": 7,
+            "C": 5
+          },
+          "personalized_rank_score": 97
+        },
+        {
+          "seed_id": "SEED-VC-EV-03-024",
+          "source_kind": "viral_clone_7d",
+          "query": "The Ordinary真相",
+          "query_key": "theordinary真相",
+          "label": "🔥大流量爆款洗稿：炸毛贵妃「一篇锐评The Ordinary全线20款（」（赞7126/WCM 18.952）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": "to_glycolic",
+          "primary_sku_name": "The Ordinary 7%甘醇酸爽肤水",
+          "sku_evidence_tier": "generic_pending",
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-031",
+            "keyword": "TO护肤",
+            "search_note_count_30d": 170,
+            "supply_band": "sweet_spot",
+            "top1_likes": 7895,
+            "top1_slr": 1.109,
+            "top5_median_slr": 0.508,
+            "paid_rate_top5": 0.2,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [],
+          "competitor_refs": [
+            {
+              "ev_id": "EV-03-024",
+              "blogger": "炸毛贵妃",
+              "title": "一篇锐评The Ordinary全线20款（从夯到拉",
+              "angle": "B3号T3全线锐评：The Ordinary全线20款从夯到拉，WCM18.952、SLR0.91、PCQI74，优先抄全线分级榜可截图结构",
+              "wcm": 18.952,
+              "slr": 0.9052
+            }
+          ],
+          "evidence_refs": [
+            "EV-03-024",
+            "EV-04-to_glycolic"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "618高端洗护看这一篇就够了！",
+            "maxTitleSim": 0.036,
+            "queryKey": "theordinary真相",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 92,
+            "E": 24,
+            "H": 16,
+            "S": 20,
+            "I": 14,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 87,
+            "D": 17,
+            "S": 20,
+            "U": 17,
+            "O": 13,
+            "F": 9,
+            "A": 7,
+            "C": 4
+          },
+          "personalized_rank_score": 97
+        },
+        {
+          "seed_id": "SEED-A-EV-01-SEARCH-010",
+          "source_kind": "huitun_sweet_spot",
+          "query": "可复美焦点面霜",
+          "query_key": "可复美焦点面霜",
+          "label": "可复美焦点面霜",
+          "mix_bucket": "常青搜索",
+          "suggested_template": "V3",
+          "primary_sku_id": "comfy_collagen_mask",
+          "primary_sku_name": "可复美 重组胶原蛋白敷料",
+          "sku_evidence_tier": "verified_real",
+          "has_version_controversy": true,
+          "verified_pain_points": "【实采6篇·batch9】贵：单片约20-100元、日常性价比低 / 无星款无效真假疑虑、五星无星区别 / Y型次抛/R型乳膏非贴片样本混入粘腻 / 对痘黑印作用有限",
+          "version_change_or_promo": "五星/无星款区别及Y型/R型非贴片混杂须核（实采batch9）",
+          "real_comment_questions": [
+            "那家买的呀求！ / 混油皮可以吗 / 真的吗宝宝（灰豚评论分析实采2026-12-25前3页；词云:评论9/收到5/面膜5）"
+          ],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-010",
+            "keyword": "可复美焦点面霜",
+            "search_note_count_30d": 76,
+            "supply_band": "sweet_spot",
+            "top1_likes": 1148,
+            "top1_slr": 0.712,
+            "top5_median_slr": 0.567,
+            "paid_rate_top5": null,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-013",
+              "title": "韩国的鬼面膜，要敷1h",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b24c883000000002a00c500?xsec_token=CBKD1qX7_IsBsOR2Ka2ZV93_ma6Av-VIehAq_BYjOWGpc=&xsec_source=app_share",
+              "likes": 2464,
+              "slr": 0.421,
+              "has_real_comments": false,
+              "hot_comment_question": "",
+              "inferred_template": "T10"
+            },
+            {
+              "ev_id": "EV-02-014",
+              "title": "韩国的鬼面膜，一片要敷1个小时",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b2435b400000000130089e4?xsec_token=YBJDGzIqhOTJe90jusSB6lnz-6YrEIw2V0EHJc5ZoE0ps=&xsec_source=app_share",
+              "likes": 2401,
+              "slr": 0.595,
+              "has_real_comments": false,
+              "hot_comment_question": "",
+              "inferred_template": "T10"
+            },
+            {
+              "ev_id": "EV-02-018",
+              "title": "在韩国看到这个面膜一定要买",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b173705000000000901b065?xsec_token=CBBkXkBvzBHvQYvSD-NpS_zwHu6fTUCxqJxmaVqt5TKzs=&xsec_source=app_share",
+              "likes": 2196,
+              "slr": 0.673,
+              "has_real_comments": true,
+              "hot_comment_question": "那家买的呀求！ / 混油皮可以吗 / 真的吗宝宝（灰豚评论分析实采2026-12-25前3页；词云:评论9/收到5/面膜5）",
+              "inferred_template": "T10"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-01-SEARCH-010",
+            "EV-04-comfy_collagen_mask",
+            "EV-02-013",
+            "EV-02-014",
+            "EV-02-018"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "秋冬爱用面霜分享",
+            "maxTitleSim": 0.083,
+            "queryKey": "可复美焦点面霜",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 94,
+            "E": 22,
+            "H": 19,
+            "S": 20,
+            "I": 15,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 88,
+            "D": 14,
+            "S": 20,
+            "U": 20,
+            "O": 13,
+            "F": 10,
+            "A": 7,
+            "C": 4
+          },
+          "personalized_rank_score": 96
+        },
+        {
+          "seed_id": "SEED-V-EV-02-027",
+          "source_kind": "viral_clone_7d",
+          "query": "强推一个韩国olive的",
+          "query_key": "强推一个韩国olive的",
+          "label": "🔥直接翻拍爆款：强推一个韩国olive的黑头闭口溶解剂（24654粉/1729赞/380评）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "有人有反馈吗 / 洗面奶干搓吗？ / 谁买了？蹲两天了（灰豚评论分析实采2026-12-25前3页；词云:后续14/反馈10/收到7）"
+          ],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-033",
+            "keyword": "收毛孔去闭口",
+            "search_note_count_30d": 917,
+            "supply_band": "sweet_spot",
+            "top1_likes": 13000,
+            "top1_slr": 0.71,
+            "top5_median_slr": 0.418,
+            "paid_rate_top5": 0.4,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-027",
+              "title": "强推一个韩国olive的黑头闭口溶解剂",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b06a070000000002c00f745?xsec_token=CBtSnJcV6ysvNXShEUiie5Fz0cXoD2uEQx6p7n6s-ndwI=&xsec_source=app_share",
+              "likes": 1729,
+              "slr": 0.716,
+              "has_real_comments": true,
+              "hot_comment_question": "有人有反馈吗 / 洗面奶干搓吗？ / 谁买了？蹲两天了（灰豚评论分析实采2026-12-25前3页；词云:后续14/反馈10/收到7）",
+              "inferred_template": "T6"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-027",
+            "EV-01-SEARCH-033"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "锐评！RéVive油霜搭档｜要不要成套入？",
+            "maxTitleSim": 0.036,
+            "queryKey": "强推一个韩国olive的",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 90,
+            "E": 22,
+            "H": 14,
+            "S": 20,
+            "I": 15,
+            "P": 9,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 87,
+            "D": 18,
+            "S": 20,
+            "U": 18,
+            "O": 13,
+            "F": 6,
+            "A": 7,
+            "C": 5
+          },
+          "personalized_rank_score": 95
+        },
+        {
+          "seed_id": "SEED-VC-EV-03-005",
+          "source_kind": "viral_clone_7d",
+          "query": "适乐肤真相",
+          "query_key": "适乐肤真相",
+          "label": "🔥大流量爆款洗稿：dee「适乐肤到底该怎么买？一篇讲清楚」（赞11000/WCM 50.228）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": "cerave_lotion",
+          "primary_sku_name": "适乐肤 C乳保湿润肤乳",
+          "sku_evidence_tier": "generic_pending",
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [],
+          "search_signal_summary": null,
+          "benchmark_refs": [],
+          "competitor_refs": [
+            {
+              "ev_id": "EV-03-005",
+              "blogger": "dee",
+              "title": "适乐肤到底该怎么买？一篇讲清楚",
+              "angle": "B1成分号T10选型问句：适乐肤到底怎么买一篇讲清，WCM50.228异常跑赢（赞11000/中位219）优先抄单品牌选型对照；数据缺失待巡检：缺slr，无法判收藏质量、慎防低中位放大",
+              "wcm": 50.228,
+              "slr": null
+            }
+          ],
+          "evidence_refs": [
+            "EV-03-005",
+            "EV-04-cerave_lotion"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "赫莲娜黑白绷带怎么选？一篇讲清楚✨",
+            "maxTitleSim": 0.106,
+            "queryKey": "适乐肤真相",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 90,
+            "E": 24,
+            "H": 18,
+            "S": 16,
+            "I": 14,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 80,
+            "D": 17,
+            "S": 13,
+            "U": 17,
+            "O": 13,
+            "F": 9,
+            "A": 7,
+            "C": 4
+          },
+          "personalized_rank_score": 95
+        },
+        {
+          "seed_id": "SEED-A-EV-01-SEARCH-002",
+          "source_kind": "huitun_sweet_spot",
+          "query": "理肤泉B5闷痘",
+          "query_key": "理肤泉b5闷痘",
+          "label": "理肤泉B5闷痘",
+          "mix_bucket": "爆品横评避雷",
+          "suggested_template": "V3",
+          "primary_sku_id": "lrp_duo_plus",
+          "primary_sku_name": "理肤泉 清痘净肤双重修护乳（DUO+M）",
+          "sku_evidence_tier": "verified_real",
+          "has_version_controversy": true,
+          "verified_pain_points": "【实采6篇·batch6】点涂刺痛疼、留黑印 / 旧DUO+厚敷/全脸灼伤爆皮多例 / 不可全脸当面霜、不可厚敷 / 不能同天叠K乳等酸类 / 破口痘慎",
+          "version_change_or_promo": "DUO+M与旧DUO+须区分，旧版全脸/厚敷灼伤反馈多（实采batch6）",
+          "real_comment_questions": [],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-002",
+            "keyword": "理肤泉B5闷痘",
+            "search_note_count_30d": 119,
+            "supply_band": "sweet_spot",
+            "top1_likes": 1522,
+            "top1_slr": 0.299,
+            "top5_median_slr": 0.433,
+            "paid_rate_top5": 1,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-081",
+              "title": "防晒届卷王！！理肤泉3款各有各的厉害！",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b275a2c000000000a03c189?xsec_token=YBXyXqQRf8f6vur_Hj1g3KovnALM6ERYL8Cc92ghLLWnA=&xsec_source=app_share",
+              "likes": 1327,
+              "slr": 0.357,
+              "has_real_comments": false,
+              "hot_comment_question": "",
+              "inferred_template": "T7"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-01-SEARCH-002",
+            "EV-04-lrp_duo_plus",
+            "EV-02-081"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "理肤泉B5面膜，值得专门买一盒吗？",
+            "maxTitleSim": 0.25,
+            "queryKey": "理肤泉b5闷痘",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 92,
+            "E": 22,
+            "H": 20,
+            "S": 20,
+            "I": 12,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 83.5,
+            "D": 14,
+            "S": 20,
+            "U": 17,
+            "O": 11.5,
+            "F": 10,
+            "A": 7,
+            "C": 4
+          },
+          "personalized_rank_score": 94
+        },
+        {
+          "seed_id": "SEED-A-EV-01-SEARCH-011",
+          "source_kind": "huitun_sweet_spot",
+          "query": "早C晚A不翻车",
+          "query_key": "早c晚a不翻车",
+          "label": "早C晚A不翻车",
+          "mix_bucket": "常青搜索",
+          "suggested_template": "V3",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-011",
+            "keyword": "早C晚A不翻车",
+            "search_note_count_30d": 59,
+            "supply_band": "sweet_spot",
+            "top1_likes": 862,
+            "top1_slr": 0.329,
+            "top5_median_slr": 0.329,
+            "paid_rate_top5": 0.8,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-01-SEARCH-011"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "早c晚a不翻车",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 92,
+            "E": 22,
+            "H": 20,
+            "S": 20,
+            "I": 12,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 84.5,
+            "D": 14,
+            "S": 20,
+            "U": 17,
+            "O": 12.5,
+            "F": 10,
+            "A": 7,
+            "C": 4
+          },
+          "personalized_rank_score": 94
+        },
+        {
+          "seed_id": "SEED-C-EV-02-001",
+          "source_kind": "benchmark_real_comment",
+          "query": "这种闭口到底该怎么办",
+          "query_key": "这种闭口到底该怎么办",
+          "label": "高藏评论问句：这种闭口到底该怎么办呀（赞13106/SLR 0.704）",
+          "mix_bucket": "争议问诊讨论",
+          "suggested_template": "V3",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "毛孔大怎么办呀（灰豚评论分析实采2026-12-25前3页；词云:闭口8/生理盐水5/熬夜5）"
+          ],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-033",
+            "keyword": "收毛孔去闭口",
+            "search_note_count_30d": 917,
+            "supply_band": "sweet_spot",
+            "top1_likes": 13000,
+            "top1_slr": 0.71,
+            "top5_median_slr": 0.418,
+            "paid_rate_top5": 0.4,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-001",
+              "title": "这种闭口到底该怎么办呀",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b17ffbe000000001b028f74?xsec_token=CBLaKTlOy9iwupLzuYy2l7h5oIHXMUmOF3r0sEixQqh6Y=&xsec_source=app_share",
+              "likes": 13106,
+              "slr": 0.704,
+              "has_real_comments": true,
+              "hot_comment_question": "毛孔大怎么办呀（灰豚评论分析实采2026-12-25前3页；词云:闭口8/生理盐水5/熬夜5）",
+              "inferred_template": "T10"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-001",
+            "EV-01-SEARCH-033"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "沙发怎么自救",
+            "maxTitleSim": 0.03,
+            "queryKey": "这种闭口到底该怎么办",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 94,
+            "E": 23,
+            "H": 18,
+            "S": 20,
+            "I": 14,
+            "P": 9,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 87,
+            "D": 18,
+            "S": 20,
+            "U": 18,
+            "O": 13,
+            "F": 6,
+            "A": 7,
+            "C": 5
+          },
+          "personalized_rank_score": 94
+        },
+        {
+          "seed_id": "SEED-V-EV-02-028",
+          "source_kind": "viral_clone_7d",
+          "query": "目前买到的最好用面霜To",
+          "query_key": "目前买到的最好用面霜to",
+          "label": "🔥直接翻拍爆款：目前买到的最好用面霜Top.1！求提名（3920粉/1618赞/1381评）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V3",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "有图吗 / 没有贫穷的姐妹推荐丝塔芙大白罐吗？便宜大碗，冬天皮肤干也能用 / 姐妹什么肤质（灰豚评论分析实采2026-12-25前3页；词云:面霜7/雅诗兰黛4）"
+          ],
+          "search_signal_summary": null,
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-028",
+              "title": "目前买到的最好用面霜Top.1！求提名",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b1431550000000028022bbc?xsec_token=CBUwklQbsDfq7mCJOwrYzOXRed1SUZQUwnSR7cOH9wkwU=&xsec_source=app_share",
+              "likes": 1618,
+              "slr": 0.959,
+              "has_real_comments": true,
+              "hot_comment_question": "有图吗 / 没有贫穷的姐妹推荐丝塔芙大白罐吗？便宜大碗，冬天皮肤干也能用 / 姐妹什么肤质（灰豚评论分析实采2026-12-25前3页；词云:面霜7/雅诗兰黛4）",
+              "inferred_template": "T10"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-028"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "秋冬爱用面霜分享",
+            "maxTitleSim": 0.048,
+            "queryKey": "目前买到的最好用面霜to",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 88,
+            "E": 18,
+            "H": 18,
+            "S": 18,
+            "I": 15,
+            "P": 10,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 79,
+            "D": 14,
+            "S": 13,
+            "U": 18,
+            "O": 13,
+            "F": 10,
+            "A": 7,
+            "C": 4
+          },
+          "personalized_rank_score": 93
+        },
+        {
+          "seed_id": "SEED-A-EV-01-SEARCH-031",
+          "source_kind": "huitun_sweet_spot",
+          "query": "TO护肤",
+          "query_key": "to护肤",
+          "label": "TO护肤",
+          "mix_bucket": "常青搜索",
+          "suggested_template": "V3",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-031",
+            "keyword": "TO护肤",
+            "search_note_count_30d": 170,
+            "supply_band": "sweet_spot",
+            "top1_likes": 7895,
+            "top1_slr": 1.109,
+            "top5_median_slr": 0.508,
+            "paid_rate_top5": 0.2,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-01-SEARCH-031"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "干皮少买护肤品吧。。。",
+            "maxTitleSim": 0.111,
+            "queryKey": "to护肤",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 91,
+            "E": 23,
+            "H": 16,
+            "S": 20,
+            "I": 14,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 89,
+            "D": 18,
+            "S": 20,
+            "U": 17,
+            "O": 13,
+            "F": 10,
+            "A": 7,
+            "C": 4
+          },
+          "personalized_rank_score": 93
+        },
+        {
+          "seed_id": "SEED-A-EV-01-SEARCH-035",
+          "source_kind": "huitun_sweet_spot",
+          "query": "可丽金胶原大膜",
+          "query_key": "可丽金胶原大膜",
+          "label": "可丽金胶原大膜",
+          "mix_bucket": "常青搜索",
+          "suggested_template": "V3",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-035",
+            "keyword": "可丽金胶原大膜",
+            "search_note_count_30d": 29,
+            "supply_band": "sweet_spot",
+            "top1_likes": 1584,
+            "top1_slr": 0.257,
+            "top5_median_slr": 0.527,
+            "paid_rate_top5": 1,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-01-SEARCH-035"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "可丽金胶原大膜",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 91,
+            "E": 23,
+            "H": 16,
+            "S": 20,
+            "I": 14,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 87.5,
+            "D": 18,
+            "S": 20,
+            "U": 17,
+            "O": 11.5,
+            "F": 10,
+            "A": 7,
+            "C": 4
+          },
+          "personalized_rank_score": 93
+        }
+      ]
+    },
+    "c-ob-1798010707533-733921f1": {
+      "blogger_id": "c-ob-1798010707533-733921f1",
+      "name": "梨的护肤日常",
+      "archetype": "B4",
+      "positioning": "不露脸原相机实拍｜MCN签约博主孵化·一线专业拆解主理人；你在「杭州亚优文化」矩阵里主打【一线专业拆解主理人】，深耕「MCN签约博主孵化」一线视角（站在本职专业一线视角，用大白话拆解行业真相与选型标准），与同机构伙伴错位互补，把你的「目标驱动型签约博主」放大成高信任账号标签。",
+      "hard_boundaries": [
+        "不露脸拍摄/出镜",
+        "仅居家/桌面场景，不拍门店或外部场地"
+      ],
+      "archived_notes": 68,
+      "top_opportunities": [
+        {
+          "seed_id": "SEED-V-EV-02-001",
+          "source_kind": "viral_clone_7d",
+          "query": "这种闭口到底该怎么办呀",
+          "query_key": "这种闭口到底该怎么办呀",
+          "label": "🔥直接翻拍爆款：这种闭口到底该怎么办呀（92粉/13106赞/1801评）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V3",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "毛孔大怎么办呀（灰豚评论分析实采2026-12-25前3页；词云:闭口8/生理盐水5/熬夜5）"
+          ],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-033",
+            "keyword": "收毛孔去闭口",
+            "search_note_count_30d": 917,
+            "supply_band": "sweet_spot",
+            "top1_likes": 13000,
+            "top1_slr": 0.71,
+            "top5_median_slr": 0.418,
+            "paid_rate_top5": 0.4,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-001",
+              "title": "这种闭口到底该怎么办呀",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b17ffbe000000001b028f74?xsec_token=CBLaKTlOy9iwupLzuYy2l7h5oIHXMUmOF3r0sEixQqh6Y=&xsec_source=app_share",
+              "likes": 13106,
+              "slr": 0.704,
+              "has_real_comments": true,
+              "hot_comment_question": "毛孔大怎么办呀（灰豚评论分析实采2026-12-25前3页；词云:闭口8/生理盐水5/熬夜5）",
+              "inferred_template": "T10"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-001",
+            "EV-01-SEARCH-033"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "冬天脚后跟裂开怎么办？",
+            "maxTitleSim": 0.054,
+            "queryKey": "这种闭口到底该怎么办呀",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 98,
+            "E": 25,
+            "H": 18,
+            "S": 20,
+            "I": 15,
+            "P": 10,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 87,
+            "D": 18,
+            "S": 20,
+            "U": 18,
+            "O": 13,
+            "F": 6,
+            "A": 7,
+            "C": 5
+          },
+          "personalized_rank_score": 103
+        },
+        {
+          "seed_id": "SEED-V-EV-02-004",
+          "source_kind": "viral_clone_7d",
+          "query": "已经1个月没长黑头了",
+          "query_key": "已经1个月没长黑头了",
+          "label": "🔥直接翻拍爆款：已经1个月没长黑头了。。。（71粉/4478赞/45评）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V3",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "咋整的姐妹（灰豚评论分析实采2026-12-25前3页；词云:词云暂无数据）"
+          ],
+          "search_signal_summary": null,
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-004",
+              "title": "已经1个月没长黑头了。。。",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b1686f2000000002503850d?xsec_token=FBxLUcGdI9ivnvOcTkEOxRGaLFJOYf6sBe2td5O9K0GIU=&xsec_source=app_share",
+              "likes": 4478,
+              "slr": 0.747,
+              "has_real_comments": true,
+              "hot_comment_question": "咋整的姐妹（灰豚评论分析实采2026-12-25前3页；词云:词云暂无数据）",
+              "inferred_template": "T10"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-004"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "如何在过年前1个月把自己爆改成美女？",
+            "maxTitleSim": 0.05,
+            "queryKey": "已经1个月没长黑头了",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 95,
+            "E": 25,
+            "H": 18,
+            "S": 18,
+            "I": 14,
+            "P": 10,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 72,
+            "D": 10,
+            "S": 13,
+            "U": 18,
+            "O": 13,
+            "F": 6,
+            "A": 7,
+            "C": 5
+          },
+          "personalized_rank_score": 100
+        },
+        {
+          "seed_id": "SEED-V-EV-02-020",
+          "source_kind": "viral_clone_7d",
+          "query": "韩国olive随手买的去",
+          "query_key": "韩国olive随手买的去",
+          "label": "🔥直接翻拍爆款：韩国olive随手买的！！去闭口好牛啊！！！！（25059粉/2055赞/56评）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "这款用湿敷后要洗脸吗？ / 哇哦。 适合敏感肌吗 / 真的吗？（灰豚评论分析实采2026-12-25前3页；词云:闭口6/这款4/适合3）"
+          ],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-033",
+            "keyword": "收毛孔去闭口",
+            "search_note_count_30d": 917,
+            "supply_band": "sweet_spot",
+            "top1_likes": 13000,
+            "top1_slr": 0.71,
+            "top5_median_slr": 0.418,
+            "paid_rate_top5": 0.4,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-020",
+              "title": "韩国olive随手买的！！去闭口好牛啊！！！！",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b18ec7400000000150270b1?xsec_token=CBIqD3Ql5ZBky90fOrPqHbrmcoeSnk9kSC4YXZgC2HeWY=&xsec_source=app_share",
+              "likes": 2055,
+              "slr": 0.864,
+              "has_real_comments": true,
+              "hot_comment_question": "这款用湿敷后要洗脸吗？ / 哇哦。 适合敏感肌吗 / 真的吗？（灰豚评论分析实采2026-12-25前3页；词云:闭口6/这款4/适合3）",
+              "inferred_template": "T6"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-020",
+            "EV-01-SEARCH-033"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "REVIVE回春油深扒：为啥能一夜回春？",
+            "maxTitleSim": 0.041,
+            "queryKey": "韩国olive随手买的去",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 94,
+            "E": 25,
+            "H": 16,
+            "S": 20,
+            "I": 14,
+            "P": 9,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 87,
+            "D": 18,
+            "S": 20,
+            "U": 18,
+            "O": 13,
+            "F": 6,
+            "A": 7,
+            "C": 5
+          },
+          "personalized_rank_score": 99
+        },
+        {
+          "seed_id": "SEED-V-EV-02-007",
+          "source_kind": "viral_clone_7d",
+          "query": "身体乳大面积涂抹且驻留",
+          "query_key": "身体乳大面积涂抹且驻留",
+          "label": "🔥直接翻拍爆款：身体乳大面积涂抹且驻留（22粉/3644赞/3188评）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "香港版强生婴儿甜睡润肤露宝宝身体乳BB香500ml有吗 / 欧舒丹乳木果身体乳有吗？ / 适乐肤c乳有吗（灰豚评论分析实采2026-12-25前3页；词云:身体28/成分24/防腐剂17）"
+          ],
+          "search_signal_summary": null,
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-007",
+              "title": "身体乳大面积涂抹且驻留",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b24d896000000000202e7cb?xsec_token=YBwLs9ma6HXHpI7kMDoVmy51zryDcBhiujUeyfCsAnoXM=&xsec_source=app_share",
+              "likes": 3644,
+              "slr": 1.209,
+              "has_real_comments": true,
+              "hot_comment_question": "香港版强生婴儿甜睡润肤露宝宝身体乳BB香500ml有吗 / 欧舒丹乳木果身体乳有吗？ / 适乐肤c乳有吗（灰豚评论分析实采2026-12-25前3页；词云:身体28/成分24/防腐剂17）",
+              "inferred_template": "T10"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-007"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "春敏护肤指南跟练版（直接抄作业！）",
+            "maxTitleSim": 0.024,
+            "queryKey": "身体乳大面积涂抹且驻留",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 92,
+            "E": 25,
+            "H": 14,
+            "S": 18,
+            "I": 15,
+            "P": 10,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 72,
+            "D": 10,
+            "S": 13,
+            "U": 18,
+            "O": 13,
+            "F": 6,
+            "A": 7,
+            "C": 5
+          },
+          "personalized_rank_score": 97
+        },
+        {
+          "seed_id": "SEED-VC-EV-03-024",
+          "source_kind": "viral_clone_7d",
+          "query": "The Ordinary真相",
+          "query_key": "theordinary真相",
+          "label": "🔥大流量爆款洗稿：炸毛贵妃「一篇锐评The Ordinary全线20款（」（赞7126/WCM 18.952）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": "to_glycolic",
+          "primary_sku_name": "The Ordinary 7%甘醇酸爽肤水",
+          "sku_evidence_tier": "generic_pending",
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-031",
+            "keyword": "TO护肤",
+            "search_note_count_30d": 170,
+            "supply_band": "sweet_spot",
+            "top1_likes": 7895,
+            "top1_slr": 1.109,
+            "top5_median_slr": 0.508,
+            "paid_rate_top5": 0.2,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [],
+          "competitor_refs": [
+            {
+              "ev_id": "EV-03-024",
+              "blogger": "炸毛贵妃",
+              "title": "一篇锐评The Ordinary全线20款（从夯到拉",
+              "angle": "B3号T3全线锐评：The Ordinary全线20款从夯到拉，WCM18.952、SLR0.91、PCQI74，优先抄全线分级榜可截图结构",
+              "wcm": 18.952,
+              "slr": 0.9052
+            }
+          ],
+          "evidence_refs": [
+            "EV-03-024",
+            "EV-04-to_glycolic"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "一篇说清The Ordinary哪些值得买！！",
+            "maxTitleSim": 0.208,
+            "queryKey": "theordinary真相",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 92,
+            "E": 24,
+            "H": 16,
+            "S": 20,
+            "I": 14,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 87,
+            "D": 17,
+            "S": 20,
+            "U": 17,
+            "O": 13,
+            "F": 9,
+            "A": 7,
+            "C": 4
+          },
+          "personalized_rank_score": 97
+        },
+        {
+          "seed_id": "SEED-A-EV-01-SEARCH-010",
+          "source_kind": "huitun_sweet_spot",
+          "query": "可复美焦点面霜",
+          "query_key": "可复美焦点面霜",
+          "label": "可复美焦点面霜",
+          "mix_bucket": "常青搜索",
+          "suggested_template": "V3",
+          "primary_sku_id": "comfy_collagen_mask",
+          "primary_sku_name": "可复美 重组胶原蛋白敷料",
+          "sku_evidence_tier": "verified_real",
+          "has_version_controversy": true,
+          "verified_pain_points": "【实采6篇·batch9】贵：单片约20-100元、日常性价比低 / 无星款无效真假疑虑、五星无星区别 / Y型次抛/R型乳膏非贴片样本混入粘腻 / 对痘黑印作用有限",
+          "version_change_or_promo": "五星/无星款区别及Y型/R型非贴片混杂须核（实采batch9）",
+          "real_comment_questions": [
+            "那家买的呀求！ / 混油皮可以吗 / 真的吗宝宝（灰豚评论分析实采2026-12-25前3页；词云:评论9/收到5/面膜5）"
+          ],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-010",
+            "keyword": "可复美焦点面霜",
+            "search_note_count_30d": 76,
+            "supply_band": "sweet_spot",
+            "top1_likes": 1148,
+            "top1_slr": 0.712,
+            "top5_median_slr": 0.567,
+            "paid_rate_top5": null,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-013",
+              "title": "韩国的鬼面膜，要敷1h",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b24c883000000002a00c500?xsec_token=CBKD1qX7_IsBsOR2Ka2ZV93_ma6Av-VIehAq_BYjOWGpc=&xsec_source=app_share",
+              "likes": 2464,
+              "slr": 0.421,
+              "has_real_comments": false,
+              "hot_comment_question": "",
+              "inferred_template": "T10"
+            },
+            {
+              "ev_id": "EV-02-014",
+              "title": "韩国的鬼面膜，一片要敷1个小时",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b2435b400000000130089e4?xsec_token=YBJDGzIqhOTJe90jusSB6lnz-6YrEIw2V0EHJc5ZoE0ps=&xsec_source=app_share",
+              "likes": 2401,
+              "slr": 0.595,
+              "has_real_comments": false,
+              "hot_comment_question": "",
+              "inferred_template": "T10"
+            },
+            {
+              "ev_id": "EV-02-018",
+              "title": "在韩国看到这个面膜一定要买",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b173705000000000901b065?xsec_token=CBBkXkBvzBHvQYvSD-NpS_zwHu6fTUCxqJxmaVqt5TKzs=&xsec_source=app_share",
+              "likes": 2196,
+              "slr": 0.673,
+              "has_real_comments": true,
+              "hot_comment_question": "那家买的呀求！ / 混油皮可以吗 / 真的吗宝宝（灰豚评论分析实采2026-12-25前3页；词云:评论9/收到5/面膜5）",
+              "inferred_template": "T10"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-01-SEARCH-010",
+            "EV-04-comfy_collagen_mask",
+            "EV-02-013",
+            "EV-02-014",
+            "EV-02-018"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "敏宝空瓶无数的两款贵价面霜 到底谁赢了！",
+            "maxTitleSim": 0.045,
+            "queryKey": "可复美焦点面霜",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 94,
+            "E": 22,
+            "H": 19,
+            "S": 20,
+            "I": 15,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 88,
+            "D": 14,
+            "S": 20,
+            "U": 20,
+            "O": 13,
+            "F": 10,
+            "A": 7,
+            "C": 4
+          },
+          "personalized_rank_score": 96
+        },
+        {
+          "seed_id": "SEED-V-EV-02-027",
+          "source_kind": "viral_clone_7d",
+          "query": "强推一个韩国olive的",
+          "query_key": "强推一个韩国olive的",
+          "label": "🔥直接翻拍爆款：强推一个韩国olive的黑头闭口溶解剂（24654粉/1729赞/380评）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "有人有反馈吗 / 洗面奶干搓吗？ / 谁买了？蹲两天了（灰豚评论分析实采2026-12-25前3页；词云:后续14/反馈10/收到7）"
+          ],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-033",
+            "keyword": "收毛孔去闭口",
+            "search_note_count_30d": 917,
+            "supply_band": "sweet_spot",
+            "top1_likes": 13000,
+            "top1_slr": 0.71,
+            "top5_median_slr": 0.418,
+            "paid_rate_top5": 0.4,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-027",
+              "title": "强推一个韩国olive的黑头闭口溶解剂",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b06a070000000002c00f745?xsec_token=CBtSnJcV6ysvNXShEUiie5Fz0cXoD2uEQx6p7n6s-ndwI=&xsec_source=app_share",
+              "likes": 1729,
+              "slr": 0.716,
+              "has_real_comments": true,
+              "hot_comment_question": "有人有反馈吗 / 洗面奶干搓吗？ / 谁买了？蹲两天了（灰豚评论分析实采2026-12-25前3页；词云:后续14/反馈10/收到7）",
+              "inferred_template": "T6"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-027",
+            "EV-01-SEARCH-033"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "REVIVE回春油深扒：为啥能一夜回春？",
+            "maxTitleSim": 0.038,
+            "queryKey": "强推一个韩国olive的",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 90,
+            "E": 22,
+            "H": 14,
+            "S": 20,
+            "I": 15,
+            "P": 9,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 87,
+            "D": 18,
+            "S": 20,
+            "U": 18,
+            "O": 13,
+            "F": 6,
+            "A": 7,
+            "C": 5
+          },
+          "personalized_rank_score": 95
+        },
+        {
+          "seed_id": "SEED-VC-EV-03-005",
+          "source_kind": "viral_clone_7d",
+          "query": "适乐肤真相",
+          "query_key": "适乐肤真相",
+          "label": "🔥大流量爆款洗稿：dee「适乐肤到底该怎么买？一篇讲清楚」（赞11000/WCM 50.228）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": "cerave_lotion",
+          "primary_sku_name": "适乐肤 C乳保湿润肤乳",
+          "sku_evidence_tier": "generic_pending",
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [],
+          "search_signal_summary": null,
+          "benchmark_refs": [],
+          "competitor_refs": [
+            {
+              "ev_id": "EV-03-005",
+              "blogger": "dee",
+              "title": "适乐肤到底该怎么买？一篇讲清楚",
+              "angle": "B1成分号T10选型问句：适乐肤到底怎么买一篇讲清，WCM50.228异常跑赢（赞11000/中位219）优先抄单品牌选型对照；数据缺失待巡检：缺slr，无法判收藏质量、慎防低中位放大",
+              "wcm": 50.228,
+              "slr": null
+            }
+          ],
+          "evidence_refs": [
+            "EV-03-005",
+            "EV-04-cerave_lotion"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "一篇讲清楚为什么垮脸人爱用ZIIP！！",
+            "maxTitleSim": 0.08,
+            "queryKey": "适乐肤真相",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 90,
+            "E": 24,
+            "H": 18,
+            "S": 16,
+            "I": 14,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 80,
+            "D": 17,
+            "S": 13,
+            "U": 17,
+            "O": 13,
+            "F": 9,
+            "A": 7,
+            "C": 4
+          },
+          "personalized_rank_score": 95
+        },
+        {
+          "seed_id": "SEED-A-EV-01-SEARCH-002",
+          "source_kind": "huitun_sweet_spot",
+          "query": "理肤泉B5闷痘",
+          "query_key": "理肤泉b5闷痘",
+          "label": "理肤泉B5闷痘",
+          "mix_bucket": "爆品横评避雷",
+          "suggested_template": "V3",
+          "primary_sku_id": "lrp_duo_plus",
+          "primary_sku_name": "理肤泉 清痘净肤双重修护乳（DUO+M）",
+          "sku_evidence_tier": "verified_real",
+          "has_version_controversy": true,
+          "verified_pain_points": "【实采6篇·batch6】点涂刺痛疼、留黑印 / 旧DUO+厚敷/全脸灼伤爆皮多例 / 不可全脸当面霜、不可厚敷 / 不能同天叠K乳等酸类 / 破口痘慎",
+          "version_change_or_promo": "DUO+M与旧DUO+须区分，旧版全脸/厚敷灼伤反馈多（实采batch6）",
+          "real_comment_questions": [],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-002",
+            "keyword": "理肤泉B5闷痘",
+            "search_note_count_30d": 119,
+            "supply_band": "sweet_spot",
+            "top1_likes": 1522,
+            "top1_slr": 0.299,
+            "top5_median_slr": 0.433,
+            "paid_rate_top5": 1,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-081",
+              "title": "防晒届卷王！！理肤泉3款各有各的厉害！",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b275a2c000000000a03c189?xsec_token=YBXyXqQRf8f6vur_Hj1g3KovnALM6ERYL8Cc92ghLLWnA=&xsec_source=app_share",
+              "likes": 1327,
+              "slr": 0.357,
+              "has_real_comments": false,
+              "hot_comment_question": "",
+              "inferred_template": "T7"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-01-SEARCH-002",
+            "EV-04-lrp_duo_plus",
+            "EV-02-081"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "一篇说清楚理肤泉哪些值得买！！",
+            "maxTitleSim": 0.125,
+            "queryKey": "理肤泉b5闷痘",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 92,
+            "E": 22,
+            "H": 20,
+            "S": 20,
+            "I": 12,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 83.5,
+            "D": 14,
+            "S": 20,
+            "U": 17,
+            "O": 11.5,
+            "F": 10,
+            "A": 7,
+            "C": 4
+          },
+          "personalized_rank_score": 94
+        },
+        {
+          "seed_id": "SEED-A-EV-01-SEARCH-011",
+          "source_kind": "huitun_sweet_spot",
+          "query": "早C晚A不翻车",
+          "query_key": "早c晚a不翻车",
+          "label": "早C晚A不翻车",
+          "mix_bucket": "常青搜索",
+          "suggested_template": "V3",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-011",
+            "keyword": "早C晚A不翻车",
+            "search_note_count_30d": 59,
+            "supply_band": "sweet_spot",
+            "top1_likes": 862,
+            "top1_slr": 0.329,
+            "top5_median_slr": 0.329,
+            "paid_rate_top5": 0.8,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-01-SEARCH-011"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "早c晚a不翻车",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 92,
+            "E": 22,
+            "H": 20,
+            "S": 20,
+            "I": 12,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 84.5,
+            "D": 14,
+            "S": 20,
+            "U": 17,
+            "O": 12.5,
+            "F": 10,
+            "A": 7,
+            "C": 4
+          },
+          "personalized_rank_score": 94
+        },
+        {
+          "seed_id": "SEED-C-EV-02-001",
+          "source_kind": "benchmark_real_comment",
+          "query": "这种闭口到底该怎么办",
+          "query_key": "这种闭口到底该怎么办",
+          "label": "高藏评论问句：这种闭口到底该怎么办呀（赞13106/SLR 0.704）",
+          "mix_bucket": "争议问诊讨论",
+          "suggested_template": "V3",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "毛孔大怎么办呀（灰豚评论分析实采2026-12-25前3页；词云:闭口8/生理盐水5/熬夜5）"
+          ],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-033",
+            "keyword": "收毛孔去闭口",
+            "search_note_count_30d": 917,
+            "supply_band": "sweet_spot",
+            "top1_likes": 13000,
+            "top1_slr": 0.71,
+            "top5_median_slr": 0.418,
+            "paid_rate_top5": 0.4,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-001",
+              "title": "这种闭口到底该怎么办呀",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b17ffbe000000001b028f74?xsec_token=CBLaKTlOy9iwupLzuYy2l7h5oIHXMUmOF3r0sEixQqh6Y=&xsec_source=app_share",
+              "likes": 13106,
+              "slr": 0.704,
+              "has_real_comments": true,
+              "hot_comment_question": "毛孔大怎么办呀（灰豚评论分析实采2026-12-25前3页；词云:闭口8/生理盐水5/熬夜5）",
+              "inferred_template": "T10"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-001",
+            "EV-01-SEARCH-033"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "冬天脚后跟裂开怎么办？",
+            "maxTitleSim": 0.056,
+            "queryKey": "这种闭口到底该怎么办",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 94,
+            "E": 23,
+            "H": 18,
+            "S": 20,
+            "I": 14,
+            "P": 9,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 87,
+            "D": 18,
+            "S": 20,
+            "U": 18,
+            "O": 13,
+            "F": 6,
+            "A": 7,
+            "C": 5
+          },
+          "personalized_rank_score": 94
+        },
+        {
+          "seed_id": "SEED-V-EV-02-028",
+          "source_kind": "viral_clone_7d",
+          "query": "目前买到的最好用面霜To",
+          "query_key": "目前买到的最好用面霜to",
+          "label": "🔥直接翻拍爆款：目前买到的最好用面霜Top.1！求提名（3920粉/1618赞/1381评）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V3",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "有图吗 / 没有贫穷的姐妹推荐丝塔芙大白罐吗？便宜大碗，冬天皮肤干也能用 / 姐妹什么肤质（灰豚评论分析实采2026-12-25前3页；词云:面霜7/雅诗兰黛4）"
+          ],
+          "search_signal_summary": null,
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-028",
+              "title": "目前买到的最好用面霜Top.1！求提名",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b1431550000000028022bbc?xsec_token=CBUwklQbsDfq7mCJOwrYzOXRed1SUZQUwnSR7cOH9wkwU=&xsec_source=app_share",
+              "likes": 1618,
+              "slr": 0.959,
+              "has_real_comments": true,
+              "hot_comment_question": "有图吗 / 没有贫穷的姐妹推荐丝塔芙大白罐吗？便宜大碗，冬天皮肤干也能用 / 姐妹什么肤质（灰豚评论分析实采2026-12-25前3页；词云:面霜7/雅诗兰黛4）",
+              "inferred_template": "T10"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-028"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "超级抗炎的食物清单Top15🧾（附上食用方法）",
+            "maxTitleSim": 0.057,
+            "queryKey": "目前买到的最好用面霜to",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 88,
+            "E": 18,
+            "H": 18,
+            "S": 18,
+            "I": 15,
+            "P": 10,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 79,
+            "D": 14,
+            "S": 13,
+            "U": 18,
+            "O": 13,
+            "F": 10,
+            "A": 7,
+            "C": 4
+          },
+          "personalized_rank_score": 93
+        },
+        {
+          "seed_id": "SEED-A-EV-01-SEARCH-001",
+          "source_kind": "huitun_sweet_spot",
+          "query": "油痘肌精简护肤",
+          "query_key": "油痘肌精简护肤",
+          "label": "油痘肌精简护肤",
+          "mix_bucket": "常青搜索",
+          "suggested_template": "V3",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-001",
+            "keyword": "油痘肌精简护肤",
+            "search_note_count_30d": 682,
+            "supply_band": "sweet_spot",
+            "top1_likes": 2057,
+            "top1_slr": 0.968,
+            "top5_median_slr": 0.599,
+            "paid_rate_top5": null,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-01-SEARCH-001"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "油痘肌为什么要补omega-3？",
+            "maxTitleSim": 0.118,
+            "queryKey": "油痘肌精简护肤",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 88,
+            "E": 22,
+            "H": 14,
+            "S": 20,
+            "I": 14,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 86,
+            "D": 17,
+            "S": 20,
+            "U": 19,
+            "O": 13,
+            "F": 6,
+            "A": 7,
+            "C": 4
+          },
+          "personalized_rank_score": 93
+        },
+        {
+          "seed_id": "SEED-A-EV-01-SEARCH-031",
+          "source_kind": "huitun_sweet_spot",
+          "query": "TO护肤",
+          "query_key": "to护肤",
+          "label": "TO护肤",
+          "mix_bucket": "常青搜索",
+          "suggested_template": "V3",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-031",
+            "keyword": "TO护肤",
+            "search_note_count_30d": 170,
+            "supply_band": "sweet_spot",
+            "top1_likes": 7895,
+            "top1_slr": 1.109,
+            "top5_median_slr": 0.508,
+            "paid_rate_top5": 0.2,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-01-SEARCH-031"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": "女生一定要知道的护肤品成分！！",
+            "maxTitleSim": 0.071,
+            "queryKey": "to护肤",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 91,
+            "E": 23,
+            "H": 16,
+            "S": 20,
+            "I": 14,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 89,
+            "D": 18,
+            "S": 20,
+            "U": 17,
+            "O": 13,
+            "F": 10,
+            "A": 7,
+            "C": 4
+          },
+          "personalized_rank_score": 93
+        }
+      ]
+    },
+    "c-ob-1798027708489-98417ec6": {
+      "blogger_id": "c-ob-1798027708489-98417ec6",
+      "name": "静静",
+      "archetype": "B3",
+      "positioning": "不露脸原相机实拍｜MCN签约博主孵化·真实案例与避坑买手；你在「杭州亚优文化」矩阵里主打【真实案例与避坑买手】，深耕「MCN签约博主孵化」一线视角（聚焦帮粉丝省钱避坑、拆解常见误区与真实对比测评），与同机构伙伴错位互补，把你的「目标驱动型签约博主」放大成高信任账号标签。",
+      "hard_boundaries": [
+        "不露脸拍摄/出镜",
+        "仅居家/桌面场景，不拍门店或外部场地"
+      ],
+      "archived_notes": 0,
+      "top_opportunities": [
+        {
+          "seed_id": "SEED-V-EV-02-001",
+          "source_kind": "viral_clone_7d",
+          "query": "这种闭口到底该怎么办呀",
+          "query_key": "这种闭口到底该怎么办呀",
+          "label": "🔥直接翻拍爆款：这种闭口到底该怎么办呀（92粉/13106赞/1801评）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V3",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "毛孔大怎么办呀（灰豚评论分析实采2026-12-25前3页；词云:闭口8/生理盐水5/熬夜5）"
+          ],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-033",
+            "keyword": "收毛孔去闭口",
+            "search_note_count_30d": 917,
+            "supply_band": "sweet_spot",
+            "top1_likes": 13000,
+            "top1_slr": 0.71,
+            "top5_median_slr": 0.418,
+            "paid_rate_top5": 0.4,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-001",
+              "title": "这种闭口到底该怎么办呀",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b17ffbe000000001b028f74?xsec_token=CBLaKTlOy9iwupLzuYy2l7h5oIHXMUmOF3r0sEixQqh6Y=&xsec_source=app_share",
+              "likes": 13106,
+              "slr": 0.704,
+              "has_real_comments": true,
+              "hot_comment_question": "毛孔大怎么办呀（灰豚评论分析实采2026-12-25前3页；词云:闭口8/生理盐水5/熬夜5）",
+              "inferred_template": "T10"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-001",
+            "EV-01-SEARCH-033"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "这种闭口到底该怎么办呀",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 98,
+            "E": 25,
+            "H": 18,
+            "S": 20,
+            "I": 15,
+            "P": 10,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 89,
+            "D": 18,
+            "S": 20,
+            "U": 18,
+            "O": 13,
+            "F": 6,
+            "A": 9,
+            "C": 5
+          },
+          "personalized_rank_score": 103
+        },
+        {
+          "seed_id": "SEED-V-EV-02-004",
+          "source_kind": "viral_clone_7d",
+          "query": "已经1个月没长黑头了",
+          "query_key": "已经1个月没长黑头了",
+          "label": "🔥直接翻拍爆款：已经1个月没长黑头了。。。（71粉/4478赞/45评）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V3",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "咋整的姐妹（灰豚评论分析实采2026-12-25前3页；词云:词云暂无数据）"
+          ],
+          "search_signal_summary": null,
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-004",
+              "title": "已经1个月没长黑头了。。。",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b1686f2000000002503850d?xsec_token=FBxLUcGdI9ivnvOcTkEOxRGaLFJOYf6sBe2td5O9K0GIU=&xsec_source=app_share",
+              "likes": 4478,
+              "slr": 0.747,
+              "has_real_comments": true,
+              "hot_comment_question": "咋整的姐妹（灰豚评论分析实采2026-12-25前3页；词云:词云暂无数据）",
+              "inferred_template": "T10"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-004"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "已经1个月没长黑头了",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 95,
+            "E": 25,
+            "H": 18,
+            "S": 18,
+            "I": 14,
+            "P": 10,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 74,
+            "D": 10,
+            "S": 13,
+            "U": 18,
+            "O": 13,
+            "F": 6,
+            "A": 9,
+            "C": 5
+          },
+          "personalized_rank_score": 100
+        },
+        {
+          "seed_id": "SEED-V-EV-02-020",
+          "source_kind": "viral_clone_7d",
+          "query": "韩国olive随手买的去",
+          "query_key": "韩国olive随手买的去",
+          "label": "🔥直接翻拍爆款：韩国olive随手买的！！去闭口好牛啊！！！！（25059粉/2055赞/56评）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "这款用湿敷后要洗脸吗？ / 哇哦。 适合敏感肌吗 / 真的吗？（灰豚评论分析实采2026-12-25前3页；词云:闭口6/这款4/适合3）"
+          ],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-033",
+            "keyword": "收毛孔去闭口",
+            "search_note_count_30d": 917,
+            "supply_band": "sweet_spot",
+            "top1_likes": 13000,
+            "top1_slr": 0.71,
+            "top5_median_slr": 0.418,
+            "paid_rate_top5": 0.4,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-020",
+              "title": "韩国olive随手买的！！去闭口好牛啊！！！！",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b18ec7400000000150270b1?xsec_token=CBIqD3Ql5ZBky90fOrPqHbrmcoeSnk9kSC4YXZgC2HeWY=&xsec_source=app_share",
+              "likes": 2055,
+              "slr": 0.864,
+              "has_real_comments": true,
+              "hot_comment_question": "这款用湿敷后要洗脸吗？ / 哇哦。 适合敏感肌吗 / 真的吗？（灰豚评论分析实采2026-12-25前3页；词云:闭口6/这款4/适合3）",
+              "inferred_template": "T6"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-020",
+            "EV-01-SEARCH-033"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "韩国olive随手买的去",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 94,
+            "E": 25,
+            "H": 16,
+            "S": 20,
+            "I": 14,
+            "P": 9,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 89,
+            "D": 18,
+            "S": 20,
+            "U": 18,
+            "O": 13,
+            "F": 6,
+            "A": 9,
+            "C": 5
+          },
+          "personalized_rank_score": 99
+        },
+        {
+          "seed_id": "SEED-V-EV-02-007",
+          "source_kind": "viral_clone_7d",
+          "query": "身体乳大面积涂抹且驻留",
+          "query_key": "身体乳大面积涂抹且驻留",
+          "label": "🔥直接翻拍爆款：身体乳大面积涂抹且驻留（22粉/3644赞/3188评）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "香港版强生婴儿甜睡润肤露宝宝身体乳BB香500ml有吗 / 欧舒丹乳木果身体乳有吗？ / 适乐肤c乳有吗（灰豚评论分析实采2026-12-25前3页；词云:身体28/成分24/防腐剂17）"
+          ],
+          "search_signal_summary": null,
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-007",
+              "title": "身体乳大面积涂抹且驻留",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b24d896000000000202e7cb?xsec_token=YBwLs9ma6HXHpI7kMDoVmy51zryDcBhiujUeyfCsAnoXM=&xsec_source=app_share",
+              "likes": 3644,
+              "slr": 1.209,
+              "has_real_comments": true,
+              "hot_comment_question": "香港版强生婴儿甜睡润肤露宝宝身体乳BB香500ml有吗 / 欧舒丹乳木果身体乳有吗？ / 适乐肤c乳有吗（灰豚评论分析实采2026-12-25前3页；词云:身体28/成分24/防腐剂17）",
+              "inferred_template": "T10"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-007"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "身体乳大面积涂抹且驻留",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 92,
+            "E": 25,
+            "H": 14,
+            "S": 18,
+            "I": 15,
+            "P": 10,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 74,
+            "D": 10,
+            "S": 13,
+            "U": 18,
+            "O": 13,
+            "F": 6,
+            "A": 9,
+            "C": 5
+          },
+          "personalized_rank_score": 97
+        },
+        {
+          "seed_id": "SEED-VC-EV-03-024",
+          "source_kind": "viral_clone_7d",
+          "query": "The Ordinary真相",
+          "query_key": "theordinary真相",
+          "label": "🔥大流量爆款洗稿：炸毛贵妃「一篇锐评The Ordinary全线20款（」（赞7126/WCM 18.952）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": "to_glycolic",
+          "primary_sku_name": "The Ordinary 7%甘醇酸爽肤水",
+          "sku_evidence_tier": "generic_pending",
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-031",
+            "keyword": "TO护肤",
+            "search_note_count_30d": 170,
+            "supply_band": "sweet_spot",
+            "top1_likes": 7895,
+            "top1_slr": 1.109,
+            "top5_median_slr": 0.508,
+            "paid_rate_top5": 0.2,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [],
+          "competitor_refs": [
+            {
+              "ev_id": "EV-03-024",
+              "blogger": "炸毛贵妃",
+              "title": "一篇锐评The Ordinary全线20款（从夯到拉",
+              "angle": "B3号T3全线锐评：The Ordinary全线20款从夯到拉，WCM18.952、SLR0.91、PCQI74，优先抄全线分级榜可截图结构",
+              "wcm": 18.952,
+              "slr": 0.9052
+            }
+          ],
+          "evidence_refs": [
+            "EV-03-024",
+            "EV-04-to_glycolic"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "theordinary真相",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 92,
+            "E": 24,
+            "H": 16,
+            "S": 20,
+            "I": 14,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 89,
+            "D": 17,
+            "S": 20,
+            "U": 17,
+            "O": 13,
+            "F": 9,
+            "A": 9,
+            "C": 4
+          },
+          "personalized_rank_score": 97
+        },
+        {
+          "seed_id": "SEED-A-EV-01-SEARCH-010",
+          "source_kind": "huitun_sweet_spot",
+          "query": "可复美焦点面霜",
+          "query_key": "可复美焦点面霜",
+          "label": "可复美焦点面霜",
+          "mix_bucket": "常青搜索",
+          "suggested_template": "V1",
+          "primary_sku_id": "comfy_collagen_mask",
+          "primary_sku_name": "可复美 重组胶原蛋白敷料",
+          "sku_evidence_tier": "verified_real",
+          "has_version_controversy": true,
+          "verified_pain_points": "【实采6篇·batch9】贵：单片约20-100元、日常性价比低 / 无星款无效真假疑虑、五星无星区别 / Y型次抛/R型乳膏非贴片样本混入粘腻 / 对痘黑印作用有限",
+          "version_change_or_promo": "五星/无星款区别及Y型/R型非贴片混杂须核（实采batch9）",
+          "real_comment_questions": [
+            "那家买的呀求！ / 混油皮可以吗 / 真的吗宝宝（灰豚评论分析实采2026-12-25前3页；词云:评论9/收到5/面膜5）"
+          ],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-010",
+            "keyword": "可复美焦点面霜",
+            "search_note_count_30d": 76,
+            "supply_band": "sweet_spot",
+            "top1_likes": 1148,
+            "top1_slr": 0.712,
+            "top5_median_slr": 0.567,
+            "paid_rate_top5": null,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-013",
+              "title": "韩国的鬼面膜，要敷1h",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b24c883000000002a00c500?xsec_token=CBKD1qX7_IsBsOR2Ka2ZV93_ma6Av-VIehAq_BYjOWGpc=&xsec_source=app_share",
+              "likes": 2464,
+              "slr": 0.421,
+              "has_real_comments": false,
+              "hot_comment_question": "",
+              "inferred_template": "T10"
+            },
+            {
+              "ev_id": "EV-02-014",
+              "title": "韩国的鬼面膜，一片要敷1个小时",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b2435b400000000130089e4?xsec_token=YBJDGzIqhOTJe90jusSB6lnz-6YrEIw2V0EHJc5ZoE0ps=&xsec_source=app_share",
+              "likes": 2401,
+              "slr": 0.595,
+              "has_real_comments": false,
+              "hot_comment_question": "",
+              "inferred_template": "T10"
+            },
+            {
+              "ev_id": "EV-02-018",
+              "title": "在韩国看到这个面膜一定要买",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b173705000000000901b065?xsec_token=CBBkXkBvzBHvQYvSD-NpS_zwHu6fTUCxqJxmaVqt5TKzs=&xsec_source=app_share",
+              "likes": 2196,
+              "slr": 0.673,
+              "has_real_comments": true,
+              "hot_comment_question": "那家买的呀求！ / 混油皮可以吗 / 真的吗宝宝（灰豚评论分析实采2026-12-25前3页；词云:评论9/收到5/面膜5）",
+              "inferred_template": "T10"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-01-SEARCH-010",
+            "EV-04-comfy_collagen_mask",
+            "EV-02-013",
+            "EV-02-014",
+            "EV-02-018"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "可复美焦点面霜",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 94,
+            "E": 22,
+            "H": 19,
+            "S": 20,
+            "I": 15,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 90,
+            "D": 14,
+            "S": 20,
+            "U": 20,
+            "O": 13,
+            "F": 10,
+            "A": 9,
+            "C": 4
+          },
+          "personalized_rank_score": 96
+        },
+        {
+          "seed_id": "SEED-V-EV-02-027",
+          "source_kind": "viral_clone_7d",
+          "query": "强推一个韩国olive的",
+          "query_key": "强推一个韩国olive的",
+          "label": "🔥直接翻拍爆款：强推一个韩国olive的黑头闭口溶解剂（24654粉/1729赞/380评）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "有人有反馈吗 / 洗面奶干搓吗？ / 谁买了？蹲两天了（灰豚评论分析实采2026-12-25前3页；词云:后续14/反馈10/收到7）"
+          ],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-033",
+            "keyword": "收毛孔去闭口",
+            "search_note_count_30d": 917,
+            "supply_band": "sweet_spot",
+            "top1_likes": 13000,
+            "top1_slr": 0.71,
+            "top5_median_slr": 0.418,
+            "paid_rate_top5": 0.4,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-027",
+              "title": "强推一个韩国olive的黑头闭口溶解剂",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b06a070000000002c00f745?xsec_token=CBtSnJcV6ysvNXShEUiie5Fz0cXoD2uEQx6p7n6s-ndwI=&xsec_source=app_share",
+              "likes": 1729,
+              "slr": 0.716,
+              "has_real_comments": true,
+              "hot_comment_question": "有人有反馈吗 / 洗面奶干搓吗？ / 谁买了？蹲两天了（灰豚评论分析实采2026-12-25前3页；词云:后续14/反馈10/收到7）",
+              "inferred_template": "T6"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-027",
+            "EV-01-SEARCH-033"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "强推一个韩国olive的",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 90,
+            "E": 22,
+            "H": 14,
+            "S": 20,
+            "I": 15,
+            "P": 9,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 89,
+            "D": 18,
+            "S": 20,
+            "U": 18,
+            "O": 13,
+            "F": 6,
+            "A": 9,
+            "C": 5
+          },
+          "personalized_rank_score": 95
+        },
+        {
+          "seed_id": "SEED-VC-EV-03-005",
+          "source_kind": "viral_clone_7d",
+          "query": "适乐肤真相",
+          "query_key": "适乐肤真相",
+          "label": "🔥大流量爆款洗稿：dee「适乐肤到底该怎么买？一篇讲清楚」（赞11000/WCM 50.228）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": "cerave_lotion",
+          "primary_sku_name": "适乐肤 C乳保湿润肤乳",
+          "sku_evidence_tier": "generic_pending",
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [],
+          "search_signal_summary": null,
+          "benchmark_refs": [],
+          "competitor_refs": [
+            {
+              "ev_id": "EV-03-005",
+              "blogger": "dee",
+              "title": "适乐肤到底该怎么买？一篇讲清楚",
+              "angle": "B1成分号T10选型问句：适乐肤到底怎么买一篇讲清，WCM50.228异常跑赢（赞11000/中位219）优先抄单品牌选型对照；数据缺失待巡检：缺slr，无法判收藏质量、慎防低中位放大",
+              "wcm": 50.228,
+              "slr": null
+            }
+          ],
+          "evidence_refs": [
+            "EV-03-005",
+            "EV-04-cerave_lotion"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "适乐肤真相",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 90,
+            "E": 24,
+            "H": 18,
+            "S": 16,
+            "I": 14,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 82,
+            "D": 17,
+            "S": 13,
+            "U": 17,
+            "O": 13,
+            "F": 9,
+            "A": 9,
+            "C": 4
+          },
+          "personalized_rank_score": 95
+        },
+        {
+          "seed_id": "SEED-A-EV-01-SEARCH-002",
+          "source_kind": "huitun_sweet_spot",
+          "query": "理肤泉B5闷痘",
+          "query_key": "理肤泉b5闷痘",
+          "label": "理肤泉B5闷痘",
+          "mix_bucket": "爆品横评避雷",
+          "suggested_template": "V1",
+          "primary_sku_id": "lrp_duo_plus",
+          "primary_sku_name": "理肤泉 清痘净肤双重修护乳（DUO+M）",
+          "sku_evidence_tier": "verified_real",
+          "has_version_controversy": true,
+          "verified_pain_points": "【实采6篇·batch6】点涂刺痛疼、留黑印 / 旧DUO+厚敷/全脸灼伤爆皮多例 / 不可全脸当面霜、不可厚敷 / 不能同天叠K乳等酸类 / 破口痘慎",
+          "version_change_or_promo": "DUO+M与旧DUO+须区分，旧版全脸/厚敷灼伤反馈多（实采batch6）",
+          "real_comment_questions": [],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-002",
+            "keyword": "理肤泉B5闷痘",
+            "search_note_count_30d": 119,
+            "supply_band": "sweet_spot",
+            "top1_likes": 1522,
+            "top1_slr": 0.299,
+            "top5_median_slr": 0.433,
+            "paid_rate_top5": 1,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-081",
+              "title": "防晒届卷王！！理肤泉3款各有各的厉害！",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b275a2c000000000a03c189?xsec_token=YBXyXqQRf8f6vur_Hj1g3KovnALM6ERYL8Cc92ghLLWnA=&xsec_source=app_share",
+              "likes": 1327,
+              "slr": 0.357,
+              "has_real_comments": false,
+              "hot_comment_question": "",
+              "inferred_template": "T7"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-01-SEARCH-002",
+            "EV-04-lrp_duo_plus",
+            "EV-02-081"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "理肤泉b5闷痘",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 93,
+            "E": 22,
+            "H": 20,
+            "S": 20,
+            "I": 13,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 85.5,
+            "D": 14,
+            "S": 20,
+            "U": 17,
+            "O": 11.5,
+            "F": 10,
+            "A": 9,
+            "C": 4
+          },
+          "personalized_rank_score": 95
+        },
+        {
+          "seed_id": "SEED-A-EV-01-SEARCH-011",
+          "source_kind": "huitun_sweet_spot",
+          "query": "早C晚A不翻车",
+          "query_key": "早c晚a不翻车",
+          "label": "早C晚A不翻车",
+          "mix_bucket": "常青搜索",
+          "suggested_template": "V1",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-011",
+            "keyword": "早C晚A不翻车",
+            "search_note_count_30d": 59,
+            "supply_band": "sweet_spot",
+            "top1_likes": 862,
+            "top1_slr": 0.329,
+            "top5_median_slr": 0.329,
+            "paid_rate_top5": 0.8,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-01-SEARCH-011"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "早c晚a不翻车",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 93,
+            "E": 22,
+            "H": 20,
+            "S": 20,
+            "I": 13,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 86.5,
+            "D": 14,
+            "S": 20,
+            "U": 17,
+            "O": 12.5,
+            "F": 10,
+            "A": 9,
+            "C": 4
+          },
+          "personalized_rank_score": 95
+        },
+        {
+          "seed_id": "SEED-C-EV-02-001",
+          "source_kind": "benchmark_real_comment",
+          "query": "这种闭口到底该怎么办",
+          "query_key": "这种闭口到底该怎么办",
+          "label": "高藏评论问句：这种闭口到底该怎么办呀（赞13106/SLR 0.704）",
+          "mix_bucket": "争议问诊讨论",
+          "suggested_template": "V1",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "毛孔大怎么办呀（灰豚评论分析实采2026-12-25前3页；词云:闭口8/生理盐水5/熬夜5）"
+          ],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-033",
+            "keyword": "收毛孔去闭口",
+            "search_note_count_30d": 917,
+            "supply_band": "sweet_spot",
+            "top1_likes": 13000,
+            "top1_slr": 0.71,
+            "top5_median_slr": 0.418,
+            "paid_rate_top5": 0.4,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-001",
+              "title": "这种闭口到底该怎么办呀",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b17ffbe000000001b028f74?xsec_token=CBLaKTlOy9iwupLzuYy2l7h5oIHXMUmOF3r0sEixQqh6Y=&xsec_source=app_share",
+              "likes": 13106,
+              "slr": 0.704,
+              "has_real_comments": true,
+              "hot_comment_question": "毛孔大怎么办呀（灰豚评论分析实采2026-12-25前3页；词云:闭口8/生理盐水5/熬夜5）",
+              "inferred_template": "T10"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-001",
+            "EV-01-SEARCH-033"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "这种闭口到底该怎么办",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 95,
+            "E": 23,
+            "H": 18,
+            "S": 20,
+            "I": 15,
+            "P": 9,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 89,
+            "D": 18,
+            "S": 20,
+            "U": 18,
+            "O": 13,
+            "F": 6,
+            "A": 9,
+            "C": 5
+          },
+          "personalized_rank_score": 95
+        },
+        {
+          "seed_id": "SEED-VC-EV-03-007",
+          "source_kind": "viral_clone_7d",
+          "query": "The Ordinary真相",
+          "query_key": "theordinary真相",
+          "label": "🔥大流量爆款洗稿：阿宁（护肤版）「内行刻薄锐评The Ordinary大热单品」（赞1268/WCM 6.308）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": "to_glycolic",
+          "primary_sku_name": "The Ordinary 7%甘醇酸爽肤水",
+          "sku_evidence_tier": "generic_pending",
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-031",
+            "keyword": "TO护肤",
+            "search_note_count_30d": 170,
+            "supply_band": "sweet_spot",
+            "top1_likes": 7895,
+            "top1_slr": 1.109,
+            "top5_median_slr": 0.508,
+            "paid_rate_top5": 0.2,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [],
+          "competitor_refs": [
+            {
+              "ev_id": "EV-03-007",
+              "blogger": "阿宁（护肤版）",
+              "title": "内行刻薄锐评The Ordinary大热单品（无广",
+              "angle": "B1成分号T8锐评：内行刻薄锐评The Ordinary大热单品（无广），WCM6.308但SLR0.37偏低，抄毒舌分级、内页加值得买清单补收藏",
+              "wcm": 6.308,
+              "slr": 0.3712
+            }
+          ],
+          "evidence_refs": [
+            "EV-03-007",
+            "EV-04-to_glycolic"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "theordinary真相",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 89,
+            "E": 21,
+            "H": 20,
+            "S": 20,
+            "I": 10,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 89,
+            "D": 17,
+            "S": 20,
+            "U": 17,
+            "O": 13,
+            "F": 9,
+            "A": 9,
+            "C": 4
+          },
+          "personalized_rank_score": 94
+        },
+        {
+          "seed_id": "SEED-A-EV-01-SEARCH-001",
+          "source_kind": "huitun_sweet_spot",
+          "query": "油痘肌精简护肤",
+          "query_key": "油痘肌精简护肤",
+          "label": "油痘肌精简护肤",
+          "mix_bucket": "常青搜索",
+          "suggested_template": "V1",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-001",
+            "keyword": "油痘肌精简护肤",
+            "search_note_count_30d": 682,
+            "supply_band": "sweet_spot",
+            "top1_likes": 2057,
+            "top1_slr": 0.968,
+            "top5_median_slr": 0.599,
+            "paid_rate_top5": null,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-01-SEARCH-001"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "油痘肌精简护肤",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 89,
+            "E": 22,
+            "H": 14,
+            "S": 20,
+            "I": 15,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 88,
+            "D": 17,
+            "S": 20,
+            "U": 19,
+            "O": 13,
+            "F": 6,
+            "A": 9,
+            "C": 4
+          },
+          "personalized_rank_score": 94
+        },
+        {
+          "seed_id": "SEED-A-EV-01-SEARCH-031",
+          "source_kind": "huitun_sweet_spot",
+          "query": "TO护肤",
+          "query_key": "to护肤",
+          "label": "TO护肤",
+          "mix_bucket": "常青搜索",
+          "suggested_template": "V1",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-031",
+            "keyword": "TO护肤",
+            "search_note_count_30d": 170,
+            "supply_band": "sweet_spot",
+            "top1_likes": 7895,
+            "top1_slr": 1.109,
+            "top5_median_slr": 0.508,
+            "paid_rate_top5": 0.2,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-01-SEARCH-031"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "to护肤",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 92,
+            "E": 23,
+            "H": 16,
+            "S": 20,
+            "I": 15,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 91,
+            "D": 18,
+            "S": 20,
+            "U": 17,
+            "O": 13,
+            "F": 10,
+            "A": 9,
+            "C": 4
+          },
+          "personalized_rank_score": 94
+        }
+      ]
+    },
+    "c-ob-1798111776665-b61ffee2": {
+      "blogger_id": "c-ob-1798111776665-b61ffee2",
+      "name": "陆恒",
+      "archetype": "B3",
+      "positioning": "真人活人感｜MCN签约博主孵化·高频痛点快问快答号；你在「杭州亚优文化」矩阵里主打【高频痛点快问快答号】，深耕「MCN签约博主孵化」一线视角（专答评论区和私信高频困惑，主打高互动与高意向咨询转化），与同机构伙伴错位互补，把你的「目标驱动型签约博主」放大成高信任账号标签。",
+      "hard_boundaries": [
+        "可真人露脸（MVP图文优先不强依赖真人出镜）",
+        "仅居家/桌面场景，不拍门店或外部场地"
+      ],
+      "archived_notes": 0,
+      "top_opportunities": [
+        {
+          "seed_id": "SEED-V-EV-02-001",
+          "source_kind": "viral_clone_7d",
+          "query": "这种闭口到底该怎么办呀",
+          "query_key": "这种闭口到底该怎么办呀",
+          "label": "🔥直接翻拍爆款：这种闭口到底该怎么办呀（92粉/13106赞/1801评）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V3",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "毛孔大怎么办呀（灰豚评论分析实采2026-12-25前3页；词云:闭口8/生理盐水5/熬夜5）"
+          ],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-033",
+            "keyword": "收毛孔去闭口",
+            "search_note_count_30d": 917,
+            "supply_band": "sweet_spot",
+            "top1_likes": 13000,
+            "top1_slr": 0.71,
+            "top5_median_slr": 0.418,
+            "paid_rate_top5": 0.4,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-001",
+              "title": "这种闭口到底该怎么办呀",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b17ffbe000000001b028f74?xsec_token=CBLaKTlOy9iwupLzuYy2l7h5oIHXMUmOF3r0sEixQqh6Y=&xsec_source=app_share",
+              "likes": 13106,
+              "slr": 0.704,
+              "has_real_comments": true,
+              "hot_comment_question": "毛孔大怎么办呀（灰豚评论分析实采2026-12-25前3页；词云:闭口8/生理盐水5/熬夜5）",
+              "inferred_template": "T10"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-001",
+            "EV-01-SEARCH-033"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "这种闭口到底该怎么办呀",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 98,
+            "E": 25,
+            "H": 18,
+            "S": 20,
+            "I": 15,
+            "P": 10,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 89,
+            "D": 18,
+            "S": 20,
+            "U": 18,
+            "O": 13,
+            "F": 6,
+            "A": 9,
+            "C": 5
+          },
+          "personalized_rank_score": 103
+        },
+        {
+          "seed_id": "SEED-V-EV-02-004",
+          "source_kind": "viral_clone_7d",
+          "query": "已经1个月没长黑头了",
+          "query_key": "已经1个月没长黑头了",
+          "label": "🔥直接翻拍爆款：已经1个月没长黑头了。。。（71粉/4478赞/45评）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V3",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "咋整的姐妹（灰豚评论分析实采2026-12-25前3页；词云:词云暂无数据）"
+          ],
+          "search_signal_summary": null,
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-004",
+              "title": "已经1个月没长黑头了。。。",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b1686f2000000002503850d?xsec_token=FBxLUcGdI9ivnvOcTkEOxRGaLFJOYf6sBe2td5O9K0GIU=&xsec_source=app_share",
+              "likes": 4478,
+              "slr": 0.747,
+              "has_real_comments": true,
+              "hot_comment_question": "咋整的姐妹（灰豚评论分析实采2026-12-25前3页；词云:词云暂无数据）",
+              "inferred_template": "T10"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-004"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "已经1个月没长黑头了",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 95,
+            "E": 25,
+            "H": 18,
+            "S": 18,
+            "I": 14,
+            "P": 10,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 74,
+            "D": 10,
+            "S": 13,
+            "U": 18,
+            "O": 13,
+            "F": 6,
+            "A": 9,
+            "C": 5
+          },
+          "personalized_rank_score": 100
+        },
+        {
+          "seed_id": "SEED-V-EV-02-020",
+          "source_kind": "viral_clone_7d",
+          "query": "韩国olive随手买的去",
+          "query_key": "韩国olive随手买的去",
+          "label": "🔥直接翻拍爆款：韩国olive随手买的！！去闭口好牛啊！！！！（25059粉/2055赞/56评）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "这款用湿敷后要洗脸吗？ / 哇哦。 适合敏感肌吗 / 真的吗？（灰豚评论分析实采2026-12-25前3页；词云:闭口6/这款4/适合3）"
+          ],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-033",
+            "keyword": "收毛孔去闭口",
+            "search_note_count_30d": 917,
+            "supply_band": "sweet_spot",
+            "top1_likes": 13000,
+            "top1_slr": 0.71,
+            "top5_median_slr": 0.418,
+            "paid_rate_top5": 0.4,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-020",
+              "title": "韩国olive随手买的！！去闭口好牛啊！！！！",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b18ec7400000000150270b1?xsec_token=CBIqD3Ql5ZBky90fOrPqHbrmcoeSnk9kSC4YXZgC2HeWY=&xsec_source=app_share",
+              "likes": 2055,
+              "slr": 0.864,
+              "has_real_comments": true,
+              "hot_comment_question": "这款用湿敷后要洗脸吗？ / 哇哦。 适合敏感肌吗 / 真的吗？（灰豚评论分析实采2026-12-25前3页；词云:闭口6/这款4/适合3）",
+              "inferred_template": "T6"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-020",
+            "EV-01-SEARCH-033"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "韩国olive随手买的去",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 94,
+            "E": 25,
+            "H": 16,
+            "S": 20,
+            "I": 14,
+            "P": 9,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 89,
+            "D": 18,
+            "S": 20,
+            "U": 18,
+            "O": 13,
+            "F": 6,
+            "A": 9,
+            "C": 5
+          },
+          "personalized_rank_score": 99
+        },
+        {
+          "seed_id": "SEED-V-EV-02-007",
+          "source_kind": "viral_clone_7d",
+          "query": "身体乳大面积涂抹且驻留",
+          "query_key": "身体乳大面积涂抹且驻留",
+          "label": "🔥直接翻拍爆款：身体乳大面积涂抹且驻留（22粉/3644赞/3188评）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "香港版强生婴儿甜睡润肤露宝宝身体乳BB香500ml有吗 / 欧舒丹乳木果身体乳有吗？ / 适乐肤c乳有吗（灰豚评论分析实采2026-12-25前3页；词云:身体28/成分24/防腐剂17）"
+          ],
+          "search_signal_summary": null,
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-007",
+              "title": "身体乳大面积涂抹且驻留",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b24d896000000000202e7cb?xsec_token=YBwLs9ma6HXHpI7kMDoVmy51zryDcBhiujUeyfCsAnoXM=&xsec_source=app_share",
+              "likes": 3644,
+              "slr": 1.209,
+              "has_real_comments": true,
+              "hot_comment_question": "香港版强生婴儿甜睡润肤露宝宝身体乳BB香500ml有吗 / 欧舒丹乳木果身体乳有吗？ / 适乐肤c乳有吗（灰豚评论分析实采2026-12-25前3页；词云:身体28/成分24/防腐剂17）",
+              "inferred_template": "T10"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-007"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "身体乳大面积涂抹且驻留",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 92,
+            "E": 25,
+            "H": 14,
+            "S": 18,
+            "I": 15,
+            "P": 10,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 74,
+            "D": 10,
+            "S": 13,
+            "U": 18,
+            "O": 13,
+            "F": 6,
+            "A": 9,
+            "C": 5
+          },
+          "personalized_rank_score": 97
+        },
+        {
+          "seed_id": "SEED-VC-EV-03-024",
+          "source_kind": "viral_clone_7d",
+          "query": "The Ordinary真相",
+          "query_key": "theordinary真相",
+          "label": "🔥大流量爆款洗稿：炸毛贵妃「一篇锐评The Ordinary全线20款（」（赞7126/WCM 18.952）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": "to_glycolic",
+          "primary_sku_name": "The Ordinary 7%甘醇酸爽肤水",
+          "sku_evidence_tier": "generic_pending",
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-031",
+            "keyword": "TO护肤",
+            "search_note_count_30d": 170,
+            "supply_band": "sweet_spot",
+            "top1_likes": 7895,
+            "top1_slr": 1.109,
+            "top5_median_slr": 0.508,
+            "paid_rate_top5": 0.2,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [],
+          "competitor_refs": [
+            {
+              "ev_id": "EV-03-024",
+              "blogger": "炸毛贵妃",
+              "title": "一篇锐评The Ordinary全线20款（从夯到拉",
+              "angle": "B3号T3全线锐评：The Ordinary全线20款从夯到拉，WCM18.952、SLR0.91、PCQI74，优先抄全线分级榜可截图结构",
+              "wcm": 18.952,
+              "slr": 0.9052
+            }
+          ],
+          "evidence_refs": [
+            "EV-03-024",
+            "EV-04-to_glycolic"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "theordinary真相",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 92,
+            "E": 24,
+            "H": 16,
+            "S": 20,
+            "I": 14,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 89,
+            "D": 17,
+            "S": 20,
+            "U": 17,
+            "O": 13,
+            "F": 9,
+            "A": 9,
+            "C": 4
+          },
+          "personalized_rank_score": 97
+        },
+        {
+          "seed_id": "SEED-A-EV-01-SEARCH-010",
+          "source_kind": "huitun_sweet_spot",
+          "query": "可复美焦点面霜",
+          "query_key": "可复美焦点面霜",
+          "label": "可复美焦点面霜",
+          "mix_bucket": "常青搜索",
+          "suggested_template": "V1",
+          "primary_sku_id": "comfy_collagen_mask",
+          "primary_sku_name": "可复美 重组胶原蛋白敷料",
+          "sku_evidence_tier": "verified_real",
+          "has_version_controversy": true,
+          "verified_pain_points": "【实采6篇·batch9】贵：单片约20-100元、日常性价比低 / 无星款无效真假疑虑、五星无星区别 / Y型次抛/R型乳膏非贴片样本混入粘腻 / 对痘黑印作用有限",
+          "version_change_or_promo": "五星/无星款区别及Y型/R型非贴片混杂须核（实采batch9）",
+          "real_comment_questions": [
+            "那家买的呀求！ / 混油皮可以吗 / 真的吗宝宝（灰豚评论分析实采2026-12-25前3页；词云:评论9/收到5/面膜5）"
+          ],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-010",
+            "keyword": "可复美焦点面霜",
+            "search_note_count_30d": 76,
+            "supply_band": "sweet_spot",
+            "top1_likes": 1148,
+            "top1_slr": 0.712,
+            "top5_median_slr": 0.567,
+            "paid_rate_top5": null,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-013",
+              "title": "韩国的鬼面膜，要敷1h",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b24c883000000002a00c500?xsec_token=CBKD1qX7_IsBsOR2Ka2ZV93_ma6Av-VIehAq_BYjOWGpc=&xsec_source=app_share",
+              "likes": 2464,
+              "slr": 0.421,
+              "has_real_comments": false,
+              "hot_comment_question": "",
+              "inferred_template": "T10"
+            },
+            {
+              "ev_id": "EV-02-014",
+              "title": "韩国的鬼面膜，一片要敷1个小时",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b2435b400000000130089e4?xsec_token=YBJDGzIqhOTJe90jusSB6lnz-6YrEIw2V0EHJc5ZoE0ps=&xsec_source=app_share",
+              "likes": 2401,
+              "slr": 0.595,
+              "has_real_comments": false,
+              "hot_comment_question": "",
+              "inferred_template": "T10"
+            },
+            {
+              "ev_id": "EV-02-018",
+              "title": "在韩国看到这个面膜一定要买",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b173705000000000901b065?xsec_token=CBBkXkBvzBHvQYvSD-NpS_zwHu6fTUCxqJxmaVqt5TKzs=&xsec_source=app_share",
+              "likes": 2196,
+              "slr": 0.673,
+              "has_real_comments": true,
+              "hot_comment_question": "那家买的呀求！ / 混油皮可以吗 / 真的吗宝宝（灰豚评论分析实采2026-12-25前3页；词云:评论9/收到5/面膜5）",
+              "inferred_template": "T10"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-01-SEARCH-010",
+            "EV-04-comfy_collagen_mask",
+            "EV-02-013",
+            "EV-02-014",
+            "EV-02-018"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "可复美焦点面霜",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 94,
+            "E": 22,
+            "H": 19,
+            "S": 20,
+            "I": 15,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 90,
+            "D": 14,
+            "S": 20,
+            "U": 20,
+            "O": 13,
+            "F": 10,
+            "A": 9,
+            "C": 4
+          },
+          "personalized_rank_score": 96
+        },
+        {
+          "seed_id": "SEED-V-EV-02-027",
+          "source_kind": "viral_clone_7d",
+          "query": "强推一个韩国olive的",
+          "query_key": "强推一个韩国olive的",
+          "label": "🔥直接翻拍爆款：强推一个韩国olive的黑头闭口溶解剂（24654粉/1729赞/380评）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "有人有反馈吗 / 洗面奶干搓吗？ / 谁买了？蹲两天了（灰豚评论分析实采2026-12-25前3页；词云:后续14/反馈10/收到7）"
+          ],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-033",
+            "keyword": "收毛孔去闭口",
+            "search_note_count_30d": 917,
+            "supply_band": "sweet_spot",
+            "top1_likes": 13000,
+            "top1_slr": 0.71,
+            "top5_median_slr": 0.418,
+            "paid_rate_top5": 0.4,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-027",
+              "title": "强推一个韩国olive的黑头闭口溶解剂",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b06a070000000002c00f745?xsec_token=CBtSnJcV6ysvNXShEUiie5Fz0cXoD2uEQx6p7n6s-ndwI=&xsec_source=app_share",
+              "likes": 1729,
+              "slr": 0.716,
+              "has_real_comments": true,
+              "hot_comment_question": "有人有反馈吗 / 洗面奶干搓吗？ / 谁买了？蹲两天了（灰豚评论分析实采2026-12-25前3页；词云:后续14/反馈10/收到7）",
+              "inferred_template": "T6"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-027",
+            "EV-01-SEARCH-033"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "强推一个韩国olive的",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 90,
+            "E": 22,
+            "H": 14,
+            "S": 20,
+            "I": 15,
+            "P": 9,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 89,
+            "D": 18,
+            "S": 20,
+            "U": 18,
+            "O": 13,
+            "F": 6,
+            "A": 9,
+            "C": 5
+          },
+          "personalized_rank_score": 95
+        },
+        {
+          "seed_id": "SEED-VC-EV-03-005",
+          "source_kind": "viral_clone_7d",
+          "query": "适乐肤真相",
+          "query_key": "适乐肤真相",
+          "label": "🔥大流量爆款洗稿：dee「适乐肤到底该怎么买？一篇讲清楚」（赞11000/WCM 50.228）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": "cerave_lotion",
+          "primary_sku_name": "适乐肤 C乳保湿润肤乳",
+          "sku_evidence_tier": "generic_pending",
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [],
+          "search_signal_summary": null,
+          "benchmark_refs": [],
+          "competitor_refs": [
+            {
+              "ev_id": "EV-03-005",
+              "blogger": "dee",
+              "title": "适乐肤到底该怎么买？一篇讲清楚",
+              "angle": "B1成分号T10选型问句：适乐肤到底怎么买一篇讲清，WCM50.228异常跑赢（赞11000/中位219）优先抄单品牌选型对照；数据缺失待巡检：缺slr，无法判收藏质量、慎防低中位放大",
+              "wcm": 50.228,
+              "slr": null
+            }
+          ],
+          "evidence_refs": [
+            "EV-03-005",
+            "EV-04-cerave_lotion"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "适乐肤真相",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 90,
+            "E": 24,
+            "H": 18,
+            "S": 16,
+            "I": 14,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 82,
+            "D": 17,
+            "S": 13,
+            "U": 17,
+            "O": 13,
+            "F": 9,
+            "A": 9,
+            "C": 4
+          },
+          "personalized_rank_score": 95
+        },
+        {
+          "seed_id": "SEED-A-EV-01-SEARCH-002",
+          "source_kind": "huitun_sweet_spot",
+          "query": "理肤泉B5闷痘",
+          "query_key": "理肤泉b5闷痘",
+          "label": "理肤泉B5闷痘",
+          "mix_bucket": "爆品横评避雷",
+          "suggested_template": "V1",
+          "primary_sku_id": "lrp_duo_plus",
+          "primary_sku_name": "理肤泉 清痘净肤双重修护乳（DUO+M）",
+          "sku_evidence_tier": "verified_real",
+          "has_version_controversy": true,
+          "verified_pain_points": "【实采6篇·batch6】点涂刺痛疼、留黑印 / 旧DUO+厚敷/全脸灼伤爆皮多例 / 不可全脸当面霜、不可厚敷 / 不能同天叠K乳等酸类 / 破口痘慎",
+          "version_change_or_promo": "DUO+M与旧DUO+须区分，旧版全脸/厚敷灼伤反馈多（实采batch6）",
+          "real_comment_questions": [],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-002",
+            "keyword": "理肤泉B5闷痘",
+            "search_note_count_30d": 119,
+            "supply_band": "sweet_spot",
+            "top1_likes": 1522,
+            "top1_slr": 0.299,
+            "top5_median_slr": 0.433,
+            "paid_rate_top5": 1,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-081",
+              "title": "防晒届卷王！！理肤泉3款各有各的厉害！",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b275a2c000000000a03c189?xsec_token=YBXyXqQRf8f6vur_Hj1g3KovnALM6ERYL8Cc92ghLLWnA=&xsec_source=app_share",
+              "likes": 1327,
+              "slr": 0.357,
+              "has_real_comments": false,
+              "hot_comment_question": "",
+              "inferred_template": "T7"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-01-SEARCH-002",
+            "EV-04-lrp_duo_plus",
+            "EV-02-081"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "理肤泉b5闷痘",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 93,
+            "E": 22,
+            "H": 20,
+            "S": 20,
+            "I": 13,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 85.5,
+            "D": 14,
+            "S": 20,
+            "U": 17,
+            "O": 11.5,
+            "F": 10,
+            "A": 9,
+            "C": 4
+          },
+          "personalized_rank_score": 95
+        },
+        {
+          "seed_id": "SEED-A-EV-01-SEARCH-011",
+          "source_kind": "huitun_sweet_spot",
+          "query": "早C晚A不翻车",
+          "query_key": "早c晚a不翻车",
+          "label": "早C晚A不翻车",
+          "mix_bucket": "常青搜索",
+          "suggested_template": "V1",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-011",
+            "keyword": "早C晚A不翻车",
+            "search_note_count_30d": 59,
+            "supply_band": "sweet_spot",
+            "top1_likes": 862,
+            "top1_slr": 0.329,
+            "top5_median_slr": 0.329,
+            "paid_rate_top5": 0.8,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-01-SEARCH-011"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "早c晚a不翻车",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 93,
+            "E": 22,
+            "H": 20,
+            "S": 20,
+            "I": 13,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 86.5,
+            "D": 14,
+            "S": 20,
+            "U": 17,
+            "O": 12.5,
+            "F": 10,
+            "A": 9,
+            "C": 4
+          },
+          "personalized_rank_score": 95
+        },
+        {
+          "seed_id": "SEED-C-EV-02-001",
+          "source_kind": "benchmark_real_comment",
+          "query": "这种闭口到底该怎么办",
+          "query_key": "这种闭口到底该怎么办",
+          "label": "高藏评论问句：这种闭口到底该怎么办呀（赞13106/SLR 0.704）",
+          "mix_bucket": "争议问诊讨论",
+          "suggested_template": "V1",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [
+            "毛孔大怎么办呀（灰豚评论分析实采2026-12-25前3页；词云:闭口8/生理盐水5/熬夜5）"
+          ],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-033",
+            "keyword": "收毛孔去闭口",
+            "search_note_count_30d": 917,
+            "supply_band": "sweet_spot",
+            "top1_likes": 13000,
+            "top1_slr": 0.71,
+            "top5_median_slr": 0.418,
+            "paid_rate_top5": 0.4,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [
+            {
+              "ev_id": "EV-02-001",
+              "title": "这种闭口到底该怎么办呀",
+              "note_url": "https://www.xiaohongshu.com/discovery/item/6b17ffbe000000001b028f74?xsec_token=CBLaKTlOy9iwupLzuYy2l7h5oIHXMUmOF3r0sEixQqh6Y=&xsec_source=app_share",
+              "likes": 13106,
+              "slr": 0.704,
+              "has_real_comments": true,
+              "hot_comment_question": "毛孔大怎么办呀（灰豚评论分析实采2026-12-25前3页；词云:闭口8/生理盐水5/熬夜5）",
+              "inferred_template": "T10"
+            }
+          ],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-02-001",
+            "EV-01-SEARCH-033"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "这种闭口到底该怎么办",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 95,
+            "E": 23,
+            "H": 18,
+            "S": 20,
+            "I": 15,
+            "P": 9,
+            "M": 10
+          },
+          "tps_v2_1": {
+            "total": 89,
+            "D": 18,
+            "S": 20,
+            "U": 18,
+            "O": 13,
+            "F": 6,
+            "A": 9,
+            "C": 5
+          },
+          "personalized_rank_score": 95
+        },
+        {
+          "seed_id": "SEED-VC-EV-03-007",
+          "source_kind": "viral_clone_7d",
+          "query": "The Ordinary真相",
+          "query_key": "theordinary真相",
+          "label": "🔥大流量爆款洗稿：阿宁（护肤版）「内行刻薄锐评The Ordinary大热单品」（赞1268/WCM 6.308）",
+          "mix_bucket": "爆款翻拍洗稿",
+          "suggested_template": "V1",
+          "primary_sku_id": "to_glycolic",
+          "primary_sku_name": "The Ordinary 7%甘醇酸爽肤水",
+          "sku_evidence_tier": "generic_pending",
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-031",
+            "keyword": "TO护肤",
+            "search_note_count_30d": 170,
+            "supply_band": "sweet_spot",
+            "top1_likes": 7895,
+            "top1_slr": 1.109,
+            "top5_median_slr": 0.508,
+            "paid_rate_top5": 0.2,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [],
+          "competitor_refs": [
+            {
+              "ev_id": "EV-03-007",
+              "blogger": "阿宁（护肤版）",
+              "title": "内行刻薄锐评The Ordinary大热单品（无广",
+              "angle": "B1成分号T8锐评：内行刻薄锐评The Ordinary大热单品（无广），WCM6.308但SLR0.37偏低，抄毒舌分级、内页加值得买清单补收藏",
+              "wcm": 6.308,
+              "slr": 0.3712
+            }
+          ],
+          "evidence_refs": [
+            "EV-03-007",
+            "EV-04-to_glycolic"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "theordinary真相",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 89,
+            "E": 21,
+            "H": 20,
+            "S": 20,
+            "I": 10,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 89,
+            "D": 17,
+            "S": 20,
+            "U": 17,
+            "O": 13,
+            "F": 9,
+            "A": 9,
+            "C": 4
+          },
+          "personalized_rank_score": 94
+        },
+        {
+          "seed_id": "SEED-A-EV-01-SEARCH-031",
+          "source_kind": "huitun_sweet_spot",
+          "query": "TO护肤",
+          "query_key": "to护肤",
+          "label": "TO护肤",
+          "mix_bucket": "常青搜索",
+          "suggested_template": "V1",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-031",
+            "keyword": "TO护肤",
+            "search_note_count_30d": 170,
+            "supply_band": "sweet_spot",
+            "top1_likes": 7895,
+            "top1_slr": 1.109,
+            "top5_median_slr": 0.508,
+            "paid_rate_top5": 0.2,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-01-SEARCH-031"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "to护肤",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 92,
+            "E": 23,
+            "H": 16,
+            "S": 20,
+            "I": 15,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 91,
+            "D": 18,
+            "S": 20,
+            "U": 17,
+            "O": 13,
+            "F": 10,
+            "A": 9,
+            "C": 4
+          },
+          "personalized_rank_score": 94
+        },
+        {
+          "seed_id": "SEED-A-EV-01-SEARCH-035",
+          "source_kind": "huitun_sweet_spot",
+          "query": "可丽金胶原大膜",
+          "query_key": "可丽金胶原大膜",
+          "label": "可丽金胶原大膜",
+          "mix_bucket": "常青搜索",
+          "suggested_template": "V1",
+          "primary_sku_id": null,
+          "primary_sku_name": null,
+          "sku_evidence_tier": null,
+          "has_version_controversy": false,
+          "verified_pain_points": "",
+          "version_change_or_promo": "",
+          "real_comment_questions": [],
+          "search_signal_summary": {
+            "ev_id": "EV-01-SEARCH-035",
+            "keyword": "可丽金胶原大膜",
+            "search_note_count_30d": 29,
+            "supply_band": "sweet_spot",
+            "top1_likes": 1584,
+            "top1_slr": 0.257,
+            "top5_median_slr": 0.527,
+            "paid_rate_top5": 1,
+            "lowfan_hit_500": true
+          },
+          "benchmark_refs": [],
+          "competitor_refs": [],
+          "evidence_refs": [
+            "EV-01-SEARCH-035"
+          ],
+          "history_collision": {
+            "collided": false,
+            "reason": null,
+            "matchedTitle": null,
+            "maxTitleSim": 0,
+            "queryKey": "可丽金胶原大膜",
+            "primarySkuName": ""
+          },
+          "vbs_v3": {
+            "total": 92,
+            "E": 23,
+            "H": 16,
+            "S": 20,
+            "I": 15,
+            "P": 9,
+            "M": 9
+          },
+          "tps_v2_1": {
+            "total": 89.5,
+            "D": 18,
+            "S": 20,
+            "U": 17,
+            "O": 11.5,
+            "F": 10,
+            "A": 9,
+            "C": 4
+          },
+          "personalized_rank_score": 94
+        }
+      ]
+    }
+  }
+}

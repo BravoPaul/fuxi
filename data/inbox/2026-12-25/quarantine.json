@@ -1,0 +1,1085 @@
+{
+  "01_hotwords_and_sweetspot": [
+    {
+      "keyword": "变美",
+      "source_board": "热词总量榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "天猫双",
+      "source_board": "热词总量榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "天猫双11",
+      "source_board": "热词总量榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "修复",
+      "source_board": "热词总量榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "冷门",
+      "source_board": "热词总量榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "万物皆可淘",
+      "source_board": "热词总量榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "变美小",
+      "source_board": "热词总量榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "变美小技巧",
+      "source_board": "热词总量榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "发黄",
+      "source_board": "热词总量榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "小众好物",
+      "source_board": "热词总量榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "发现小众好物",
+      "source_board": "热词总量榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "howto发现小众好物",
+      "source_board": "热词总量榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "李佳",
+      "source_board": "热词总量榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "好用的",
+      "source_board": "热词总量榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "李佳琦",
+      "source_board": "热词总量榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "秋冬好物",
+      "source_board": "热词总量榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "天猫双十一攻略",
+      "source_board": "热词总量榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "185大帅哥",
+      "source_board": "热词总量榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "高端局",
+      "source_board": "热词总量榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "逆袭变美",
+      "source_board": "热词总量榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "佳琦直播间",
+      "source_board": "热词总量榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "李佳琦直播间",
+      "source_board": "热词总量榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "回购",
+      "source_board": "热词总量榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "天猫双",
+      "source_board": "热词飙升榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "发黄",
+      "source_board": "热词飙升榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "互联网的意义",
+      "source_board": "热词飙升榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "拉宏徒步计划",
+      "source_board": "热词飙升榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "howto10分钟",
+      "source_board": "热词飙升榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "Jeff",
+      "source_board": "热词飙升榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "和NANA一起好好生活",
+      "source_board": "热词飙升榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "howto变美逆袭",
+      "source_board": "热词飙升榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "倒计时礼盒",
+      "source_board": "热词飙升榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "ALS",
+      "source_board": "热词飙升榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "田栩宁韩束",
+      "source_board": "热词飙升榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "韩束品牌面膜全球代言人",
+      "source_board": "热词飙升榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "田栩宁韩束品牌面膜全球代言人",
+      "source_board": "热词飙升榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "特价全能猫",
+      "source_board": "热词飙升榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "韩束田栩宁",
+      "source_board": "热词飙升榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "自来水分享",
+      "source_board": "热词飙升榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "狮心向光一往无前",
+      "source_board": "热词飙升榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "拿货",
+      "source_board": "热词飙升榜_2026-11",
+      "reason": "flagged_yes",
+      "original_noise_flag": "yes"
+    },
+    {
+      "keyword": "白纱布4.0",
+      "source_board": "笔记搜索实测_T09",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "CAVEAT: 灰豚顶部汇总与筛选后列表口径不一致：2次重搜均显示汇总99篇/1.4w赞（且totalSaves 5706→6633、totalComments 540→2333漂移），但列表两次均仅返回1篇0赞笔记并提示“搜索结果太少”。"
+    },
+    {
+      "keyword": "护肤品红黑榜",
+      "source_board": "笔记搜索实测_T17",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "CAVEAT: 灰豚顶部汇总与筛选后列表口径不一致：2次重搜确认排序为点赞降序，列表共10条（Top5为29/13/12/11/7，合86赞），但顶部汇总报12篇/1,572赞/1,928藏。"
+    },
+    {
+      "keyword": "MISTINE素颜小粉帽",
+      "source_board": "笔记搜索实测_sim30",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sim30实测2026-12-25 11:54-12:00; 过窄<20建议放宽;口径异常汇总禁用; 前5赞合计2304>汇总1161,藏1263>422,汇总禁用"
+    }
+  ],
+  "02_lowfan_high_slr_bench": [
+    {
+      "note_id": "lowfan36_1",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "家人们秋冬嘴巴这样是为啥呀？毫无征兆🥹",
+      "author_name": "红星鱼",
+      "slr": 0.457,
+      "reasons": [
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_2",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "澳洲丨防晒放一年 致癌物翻倍",
+      "author_name": "澳洲护肤品判官",
+      "slr": 1.03,
+      "reasons": [
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_3",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "油性皮肤",
+      "author_name": "穗禾",
+      "slr": 0.776,
+      "reasons": [
+        "non_skincare_domain",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_4",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "4",
+      "author_name": "当daddy总是因为自己颜色太深而感到自卑",
+      "slr": 0.096,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "non_skincare_domain",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_5",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "5",
+      "author_name": "40岁身体真的变了，总结下今年的身体变化",
+      "slr": 0.379,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "non_skincare_domain",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_6",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "6",
+      "author_name": "欧洲大陆的颌面",
+      "slr": 0.012,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "non_skincare_domain",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_7",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "7",
+      "author_name": "谁懂我笑点。",
+      "slr": 0.082,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "non_skincare_domain",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_8",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "8",
+      "author_name": "500份限时惊喜｜睿珂自序面霜",
+      "slr": 0.277,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_9",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "9",
+      "author_name": "请问这种痘印要怎么消？",
+      "slr": 0.697,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "non_skincare_domain",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_10",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "10",
+      "author_name": "黑眼圈个人分享记录",
+      "slr": 1.097,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "non_skincare_domain",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_11",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "11",
+      "author_name": "沈阳保洁大叔代言大宝了！叔真的在用～",
+      "slr": 0.055,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "celeb_or_promo_impurity",
+        "non_skincare_domain",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_12",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "12",
+      "author_name": "冬至一过痘痘全消",
+      "slr": 0.029,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "non_skincare_domain",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_13",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "13",
+      "author_name": "SK-II神仙水精华体验礼",
+      "slr": 0.325,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "celeb_or_promo_impurity",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_14",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "14",
+      "author_name": "我已经累了",
+      "slr": 0.01,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "non_skincare_domain",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_15",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "15",
+      "author_name": "冬天让哥帮忙擦身体乳，哥会好好擦吗？",
+      "slr": 0.002,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_16",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "16",
+      "author_name": "该笔记暂未设置标题",
+      "slr": 0.074,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "non_skincare_domain",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_17",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "17",
+      "author_name": "优时颜你怎么什么都不说",
+      "slr": 0.014,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_18",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "18",
+      "author_name": "三问瑷尔博士",
+      "slr": 0.073,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_19",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "19",
+      "author_name": "男生冬天最无法接受的事情之一",
+      "slr": 0.152,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "non_skincare_domain",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_20",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "20",
+      "author_name": "依旧硬广哈哈，都来买优时颜套盒呀",
+      "slr": 0.013,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "celeb_or_promo_impurity",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_21",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "21",
+      "author_name": "3天2夜小鼻嘎旅行化妆包（快速出片版）",
+      "slr": 0.472,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "non_skincare_domain",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_22",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "22",
+      "author_name": "全球代言人的新海报太帅了啊❤️❤️❤️",
+      "slr": 0.017,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "celeb_or_promo_impurity",
+        "non_skincare_domain",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_23",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "23",
+      "author_name": "不是冻的手紫了 是整个人都在发抖",
+      "slr": 0.06,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "non_skincare_domain",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_24",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "24",
+      "author_name": "好运来：Olay中奖了",
+      "slr": 0.007,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "celeb_or_promo_impurity",
+        "non_skincare_domain",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_25",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "25",
+      "author_name": "白小纯的人格魅力，真的越品越有！",
+      "slr": 0.046,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "celeb_or_promo_impurity",
+        "non_skincare_domain",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_26",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "26",
+      "author_name": "12月的第一个惊喜盒子",
+      "slr": 0.211,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "celeb_or_promo_impurity",
+        "non_skincare_domain",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_27",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "27",
+      "author_name": "该笔记暂未设置标题",
+      "slr": 0.02,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "non_skincare_domain",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_28",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "28",
+      "author_name": "C霜在我家真没闲过！（一罐多用太值了",
+      "slr": 0.25,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_29",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "29",
+      "author_name": "刚刚掉的盒子！！",
+      "slr": 0.067,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "non_skincare_domain",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_30",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "30",
+      "author_name": "韩国买的，太吓人了。。。。",
+      "slr": 0.242,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "non_skincare_domain",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_31",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "31",
+      "author_name": "P人但",
+      "slr": 0.119,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "non_skincare_domain",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_32",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "32",
+      "author_name": "冬天把自己养得香香软软的功臣",
+      "slr": 0.228,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "non_skincare_domain",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_33",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "33",
+      "author_name": "到底要怎么才消气？",
+      "slr": 0.013,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "non_skincare_domain",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_34",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "34",
+      "author_name": "馒头K是一个崇洋媚外的小女♂孩",
+      "slr": 0.05,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "non_skincare_domain",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_35",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "35",
+      "author_name": "成毅的权威，我真的后知后觉",
+      "slr": 0.041,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "celeb_or_promo_impurity",
+        "non_skincare_domain",
+        "unverified_lowfan_missing_meta"
+      ]
+    },
+    {
+      "note_id": "lowfan36_36",
+      "source_board": "实时-低粉爆文榜_近7天",
+      "title": "36",
+      "author_name": "人一年到底能用掉多少东西？",
+      "slr": 0.003,
+      "reasons": [
+        "numeric_or_shifted_title",
+        "non_skincare_domain",
+        "unverified_lowfan_missing_meta"
+      ]
+    }
+  ],
+  "03_competitor_matrix_radar": [
+    {
+      "blogger_nickname": "美妆圈陆恒",
+      "title": "宠粉抽奖!抽大牌正装或中样!",
+      "wcm": 6.458,
+      "slr": 0.7609,
+      "reasons": [
+        "lottery_or_promo_post"
+      ]
+    },
+    {
+      "blogger_nickname": "安娜anna",
+      "title": "",
+      "wcm": null,
+      "slr": null,
+      "reasons": [
+        "missing_breakout_title"
+      ]
+    },
+    {
+      "blogger_nickname": "阿泥捏Ani",
+      "title": "",
+      "wcm": null,
+      "slr": null,
+      "reasons": [
+        "missing_breakout_title"
+      ]
+    },
+    {
+      "blogger_nickname": "粉粉佩奇",
+      "title": "",
+      "wcm": null,
+      "slr": null,
+      "reasons": [
+        "missing_breakout_title"
+      ]
+    }
+  ],
+  "04_sku_heat_and_painpoints": [
+    {
+      "sku_id": "bioderma_sensibio_h2o",
+      "brand": "贝德玛",
+      "product_name": "舒妍多效洁肤液（粉水）",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "rellet_ha_spray",
+      "brand": "颐莲",
+      "product_name": "玻尿酸补水喷雾 2.0",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "vaseline_jelly",
+      "brand": "凡士林",
+      "product_name": "经典修护晶冻",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "vaseline_niacinamide_lotion",
+      "brand": "凡士林",
+      "product_name": "烟酰胺修护身体乳",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "roopy_hand_cream",
+      "brand": "润培",
+      "product_name": "馥奇香氛护手霜",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "loccitane_shea_hand",
+      "brand": "欧舒丹",
+      "product_name": "乳木果经典护手霜",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "kans_377_ampoule",
+      "brand": "韩束",
+      "product_name": "377亮白棒美白次抛精华",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "guyu_glow_toner",
+      "brand": "谷雨",
+      "product_name": "光感修护爽肤水（光感水）",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "uniskin_smile_eye",
+      "brand": "优时颜",
+      "product_name": "第2代微笑眼霜",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "pibao_repair_cream",
+      "brand": "皮宝",
+      "product_name": "舒缓修护霜",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "johnjeff_olive_serum",
+      "brand": "John Jeff",
+      "product_name": "油橄榄精华液",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "anua_heartleaf_toner",
+      "brand": "ANUA",
+      "product_name": "鱼腥草77%舒缓爽肤水",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "torriden_dive_in_serum",
+      "brand": "Torriden",
+      "product_name": "低分子玻尿酸保湿精华",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "abib_heartleaf_mask",
+      "brand": "Abib",
+      "product_name": "鱼腥草弱酸性贴片面膜",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "roundlab_dokdo_toner",
+      "brand": "Round Lab",
+      "product_name": "独岛白桦树保湿爽肤水",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "comfy_focus_light",
+      "brand": "可复美",
+      "product_name": "焦点面霜（清爽版乳霜）",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "comfy_focus_rich",
+      "brand": "可复美",
+      "product_name": "焦点面霜（滋润版蜜霜）",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "skinceuticals_ce",
+      "brand": "修丽可",
+      "product_name": "CE经典抗氧精华",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "skinceuticals_phyto",
+      "brand": "修丽可",
+      "product_name": "色修精华",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "skinceuticals_ha",
+      "brand": "修丽可",
+      "product_name": "紫米精华",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "lrp_b5_plus",
+      "brand": "理肤泉",
+      "product_name": "B5+多效修复霜",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "winona_cream",
+      "brand": "薇诺娜",
+      "product_name": "舒敏保湿特护霜",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "chuyin_azelaic",
+      "brand": "初尹",
+      "product_name": "15%壬二酸精华乳",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "biohyalux_gauze",
+      "brand": "润百颜",
+      "product_name": "白纱布次抛 4.0",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "hbn_glow_toner",
+      "brand": "HBN",
+      "product_name": "α-熊果苷发光水",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "hbn_arbutin_serum",
+      "brand": "HBN",
+      "product_name": "α-熊果苷发光乳",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "hbn_retinol_cream",
+      "brand": "HBN",
+      "product_name": "双A醇晚霜",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "drwu_mandelic_6",
+      "brand": "DR.WU达尔肤",
+      "product_name": "6%杏仁酸精华",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "drwu_mandelic_8",
+      "brand": "DR.WU达尔肤",
+      "product_name": "8%杏仁酸精华",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "drwu_mandelic_18",
+      "brand": "DR.WU达尔肤",
+      "product_name": "18%杏仁酸精华",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "to_glycolic",
+      "brand": "The Ordinary",
+      "product_name": "7%甘醇酸爽肤水",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "to_niacinamide",
+      "brand": "The Ordinary",
+      "product_name": "10%烟酰胺+1%锌精华",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "to_aha_bha",
+      "brand": "The Ordinary",
+      "product_name": "30%果酸+2%水杨酸面膜（血面膜）",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "to_caffeine",
+      "brand": "The Ordinary",
+      "product_name": "5%咖啡因眼精华",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "to_azelaic",
+      "brand": "The Ordinary",
+      "product_name": "10%壬二酸悬浮乳",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "to_arbutin",
+      "brand": "The Ordinary",
+      "product_name": "2%熊果苷+透明质酸精华",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "to_salicylic",
+      "brand": "The Ordinary",
+      "product_name": "2%水杨酸精华",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "to_b5_ha",
+      "brand": "The Ordinary",
+      "product_name": "2%玻尿酸+B5精华",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "cerave_lotion",
+      "brand": "适乐肤",
+      "product_name": "C乳保湿润肤乳",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "cerave_cream",
+      "brand": "适乐肤",
+      "product_name": "C霜修护润肤霜",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "cerave_pm",
+      "brand": "适乐肤",
+      "product_name": "PM夜间修护乳",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "cerave_sa_cleanser",
+      "brand": "适乐肤",
+      "product_name": "水杨酸焕肤净颜洁面啫喱",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "cerave_hydrating",
+      "brand": "适乐肤",
+      "product_name": "温和保湿洁面乳",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "cerave_resurfacing",
+      "brand": "适乐肤",
+      "product_name": "A醇蓝瓶焕肤精华",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "neutrogena_blue_tube",
+      "brand": "露得清",
+      "product_name": "小蓝管A醇晚霜",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "neutrogena_purple_tube",
+      "brand": "露得清",
+      "product_name": "小紫管焕采晚霜",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "neutrogena_jar",
+      "brand": "露得清",
+      "product_name": "超A面霜",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "neutrogena_night",
+      "brand": "露得清",
+      "product_name": "银瓶按压A醇晚霜",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "skinceuticals_age",
+      "brand": "修丽可",
+      "product_name": "AGE紧致抗糖面霜",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "origins_mushroom_toner",
+      "brand": "悦木之源",
+      "product_name": "灵芝焕能好底子精华水（菌菇水）",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "cpb_uv_cream",
+      "brand": "CPB肌肤之钥",
+      "product_name": "御龄防晒乳霜 SPF50+",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "shiseido_vital_lotion",
+      "brand": "资生堂",
+      "product_name": "悦薇珀翡紧颜亮肤乳",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "bufang_caffeine_eye",
+      "brand": "毕生之研",
+      "product_name": "早安咖啡因眼霜",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "biohyalux_gauze_3",
+      "brand": "润百颜",
+      "product_name": "白纱布次抛 3.0",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "haa_lip_balm",
+      "brand": "Haa",
+      "product_name": "神经酰胺润唇膏",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    }
+  ],
+  "05_post_publish_feedback_qa": [
+    {
+      "topic_id": "TP-EXAMPLE-S",
+      "blogger": "[EXAMPLE_ROW_NOT_LIVE] 示例备忘录号",
+      "reason": "example_row_not_live"
+    },
+    {
+      "topic_id": "TP-EXAMPLE-B",
+      "blogger": "[EXAMPLE_ROW_NOT_LIVE] 示例锐评号",
+      "reason": "example_row_not_live"
+    },
+    {
+      "topic_id": "TP-EXAMPLE-D",
+      "blogger": "[EXAMPLE_ROW_NOT_LIVE] 示例日记号",
+      "reason": "example_row_not_live"
+    }
+  ]
+}

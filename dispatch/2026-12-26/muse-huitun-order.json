@@ -1,0 +1,161 @@
+{
+  "dispatchDate": "2026-12-26",
+  "mode": "C-Plan Supervisor (0-token Cloud Huitun + <=10 residential XHS P0 supplement)",
+  "channel": "Muse Agent",
+  "budgetRule": "严禁 Muse 自己用 GUI 大模型逐条点击灰豚！所有灰豚采集统一走火山云 /root/apps/fuxi/scripts/fuxi-ops.sh（0 Token）。",
+  "sla": "当日早班 07:40 后巡检云端状态，仅对 P0 入围 ≤8–10 条原帖在住宅网轻补小红书细节",
+  "cloudOpsCommands": {
+    "status": "/root/apps/fuxi/scripts/fuxi-ops.sh status",
+    "health": "/root/apps/fuxi/scripts/fuxi-ops.sh health",
+    "harvestMorning": "/root/apps/fuxi/scripts/fuxi-ops.sh harvest morning --date 2026-12-26",
+    "harvestNight": "/root/apps/fuxi/scripts/fuxi-ops.sh harvest night --date 2026-12-26",
+    "ingest": "/root/apps/fuxi/scripts/fuxi-ops.sh ingest --date 2026-12-26",
+    "runDaily": "/root/apps/fuxi/scripts/fuxi-ops.sh run-daily --date 2026-12-26",
+    "publish": "/root/apps/fuxi/scripts/fuxi-ops.sh publish --date 2026-12-26"
+  },
+  "bloggerHomepageChecks": [
+    {
+      "blogger_id": "c-ob-1798010707533-733921f1",
+      "name": "梨的护肤日常",
+      "xhs_account_id": "https://xhslink.com/o/4volsnwrrk5",
+      "archived_notes": 68,
+      "fans": 3656,
+      "needs": [
+        "核验xhsUserId与昵称(防同名误配)"
+      ]
+    },
+    {
+      "blogger_id": "c-ob-1798027708489-98417ec6",
+      "name": "静静",
+      "xhs_account_id": "https://xhslink.com/o/6wJbSYElu58",
+      "archived_notes": 0,
+      "fans": null,
+      "needs": [
+        "全量历史笔记+赞藏评",
+        "实时粉丝数",
+        "核验xhsUserId与昵称(防同名误配)"
+      ]
+    },
+    {
+      "blogger_id": "c-ob-1798111776665-b61ffee2",
+      "name": "陆恒",
+      "xhs_account_id": "https://xhslink.com/o/8yeEv07aHnX",
+      "archived_notes": 0,
+      "fans": null,
+      "needs": [
+        "全量历史笔记+赞藏评",
+        "实时粉丝数",
+        "核验xhsUserId与昵称(防同名误配)"
+      ]
+    }
+  ],
+  "huitunDualWordProbesSample": [
+    "次抛精华出差怎么带",
+    "韩国oliveyoung护肤",
+    "护肤智商税拔草",
+    "贵妇面霜真心话",
+    "过年急救护肤清单",
+    "早春换季泛红修护",
+    "水杨酸壬二酸搭配",
+    "果酸水去黑头",
+    "油橄榄精华退红",
+    "传明酸精华怎么选",
+    "玻色因面霜对比",
+    "烟酰胺搓泥怎么办",
+    "宝拉水杨酸湿敷",
+    "博乐达水杨酸翻车",
+    "修丽可CE搭配",
+    "修丽可色修退红",
+    "TO烟酰胺搓泥",
+    "TO甘醇酸用法",
+    "杏仁酸刷酸脱皮",
+    "壬二酸爆痘耐受",
+    "A醇和酸怎么叠",
+    "VC精华氧化发黄",
+    "依克多因修护精华",
+    "蓝铜胜肽搭配禁忌"
+  ],
+  "residentialXhsP0Queue": [
+    {
+      "ev_id": "EV-02-003",
+      "note_id": "6b17c4ac000000000a03c592",
+      "title": "痘印严重的都去oliveyoung买这个！！！",
+      "likes": 7690,
+      "slr": 0.603,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b17c4ac000000000a03c592?xsec_token=CB5N_W8z8YklVsTCMHmTYndOufGrJSW3S8ZNUltY80fy8=&xsec_source=app_share"
+    },
+    {
+      "ev_id": "EV-02-005",
+      "note_id": "6b12675d0000000014019905",
+      "title": "Oliveyoung这个护手霜好闻到颠覆认知了",
+      "likes": 3786,
+      "slr": 0.428,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b12675d0000000014019905?xsec_token=YB08CkNsVERgpT5ZOzQNmmoD4Cuh67vhpqaDejU3FjUds=&xsec_source=app_share"
+    },
+    {
+      "ev_id": "EV-02-006",
+      "note_id": "68883874000000002501fa4c",
+      "title": "面霜圈5大巨头，我替你们挨个试完了",
+      "likes": 3670,
+      "slr": 0.463,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/68883874000000002501fa4c?xsec_token=CBVFLEy7-5mysaXLyI5WXveZbqwSe2VPvQEnvJd_CNVKQ=&xsec_source=app_share"
+    },
+    {
+      "ev_id": "EV-02-008",
+      "note_id": "6b20deab000000000d005256",
+      "title": "普通人不医美如何达到自身提亮上限",
+      "likes": 3361,
+      "slr": 0.552,
+      "note_url": "https://www.xiaohongshu.com/explore/6b20deab000000000d005256?xhsshare=CopyLink"
+    },
+    {
+      "ev_id": "EV-02-009",
+      "note_id": "6b066c230000000024033ff1",
+      "title": "手糙的可以试试韩国olive这个护手霜",
+      "likes": 2903,
+      "slr": 0.426,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b066c230000000024033ff1?xsec_token=CBJ7fVSNPjj3m-k-8JUcyjXxsRgyVdk_8yL4kW8AYyAhE=&xsec_source=app_share"
+    },
+    {
+      "ev_id": "EV-02-011",
+      "note_id": "6b1f6d540000000013005260",
+      "title": "韩国这个黑头溶解剂好用到颠覆认知！！！",
+      "likes": 2601,
+      "slr": 0.498,
+      "note_url": "https://www.xiaohongshu.com/explore/6b1f6d540000000013005260?xhsshare=CopyLink"
+    },
+    {
+      "ev_id": "EV-02-012",
+      "note_id": "6b1407bf0000000028011ffd",
+      "title": "无广锐评姐的34支护手霜合集。。。（千手观音版",
+      "likes": 2522,
+      "slr": 0.529,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b1407bf0000000028011ffd?xsec_token=FB1SMN96y9HPsqfm_tlqTLkKtPEBPjAyOWEdtmAdLki7U=&xsec_source=app_share"
+    },
+    {
+      "ev_id": "EV-02-013",
+      "note_id": "6b24c883000000002a00c500",
+      "title": "韩国的鬼面膜，要敷1h",
+      "likes": 2464,
+      "slr": 0.421,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b24c883000000002a00c500?xsec_token=CBKD1qX7_IsBsOR2Ka2ZV93_ma6Av-VIehAq_BYjOWGpc=&xsec_source=app_share"
+    }
+  ],
+  "competitorRadarTasks": {
+    "captureNegativeControls": true,
+    "rule": "每个对标号除近期跑赢帖外，同步补录 1 条近期低位帖（WCM <= 0.7 或近10篇最低），标 post_polarity=negative_control",
+    "priorityBloggers": [
+      "dee",
+      "梨的护肤日常",
+      "炸毛贵妃",
+      "欣鸽不鸽（成分勤更版",
+      "阿宝读博中",
+      "比格是个成分党（护肤版）",
+      "安娜anna",
+      "阿泥捏Ani",
+      "粉粉佩奇"
+    ]
+  },
+  "paidVendorEnabled": false,
+  "outputTarget": "data/inbox/2026-12-26/01..04_*.csv"
+}

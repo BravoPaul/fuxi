@@ -1,0 +1,27 @@
+{
+  "version": "v3.0",
+  "updatedAt": "2026-12-25",
+  "note": "Viral Breakthrough Score (唯爆论): E(25)+H(20)+S(20)+I(15)+P(10)+M(10)=100. Zero originality penalty; zero low-SLR penalty on high-like/high-comment organic explosions.",
+  "ceilings": {
+    "E": 25,
+    "H": 20,
+    "S": 20,
+    "I": 15,
+    "P": 10,
+    "M": 10
+  },
+  "params": {
+    "sweetSpotScore": 20,
+    "redOceanDarkHorseScore": 14,
+    "redOceanMidScore": 12,
+    "redOceanHighScore": 7,
+    "narrowScore": 3,
+    "mismatchSupplyScore": 4,
+    "mismatchPurityPenalty": 5,
+    "paidOnlyNoLowfanPenalty": 3,
+    "controlRefPenalty": 3,
+    "multiHitBonus": 3,
+    "viralHookBonus": 4,
+    "versionControversyBonus": 3
+  }
+}

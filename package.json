@@ -1,0 +1,36 @@
+{
+  "name": "fuxi-topic-brain",
+  "version": "0.1.0",
+  "description": "伏羲（fuxi）— Headless, protocol-driven Xiaohongshu Topic Brain & Commander system",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "fuxi": "./bin/fuxi.mjs"
+  },
+  "scripts": {
+    "fuxi:import-baseline": "node bin/fuxi.mjs import-baseline",
+    "fuxi:init-showme": "node bin/fuxi.mjs init-showme",
+    "fuxi:sync-shared-profiles": "node bin/fuxi.mjs sync-shared-profiles",
+    "fuxi:audit-inbox": "node bin/fuxi.mjs audit-inbox",
+    "fuxi:plan-pool": "node bin/fuxi.mjs plan-pool",
+    "fuxi:synthesize": "node bin/fuxi.mjs synthesize",
+    "fuxi:validate-outbox": "node bin/fuxi.mjs validate-outbox",
+    "fuxi:dispatch": "node bin/fuxi.mjs dispatch",
+    "fuxi:feedback": "node bin/fuxi.mjs feedback",
+    "fuxi:evolve": "node bin/fuxi.mjs evolve",
+    "huitun:auth-export": "node bin/fuxi.mjs huitun-auth-export",
+    "huitun:auth-push": "node bin/fuxi.mjs huitun-auth-push",
+    "huitun:health": "node bin/fuxi.mjs huitun-health",
+    "huitun:probe-xhr": "node bin/fuxi.mjs huitun-probe-xhr",
+    "huitun:run": "node bin/fuxi.mjs huitun-run",
+    "huitun:ingest": "node bin/fuxi.mjs huitun-ingest",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "playwright-core": "^1.66.1"
+  }
+}

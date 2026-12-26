@@ -1,0 +1,4 @@
+﻿publish_date,operator_id,topic_id,persona_code,blogger_account,fans,template_code,search_core_query,primary_sku_id,reads_24h,likes_24h,saves_24h,slr_24h,likes_7d,saves_7d,comments_7d,shares_7d,slr_7d,shr_7d,author_med_likes,wcm_7d,pcqi_7d,verdict,next_action
+2026-12-25,OP-S5-01,TP-EXAMPLE-S,M3,[EXAMPLE_ROW_NOT_LIVE] 示例备忘录号,10000,T1,油痘肌精简护肤,winona_cream,8500,420,360,0.857,1000,850,80,200,0.85,0.2,300,3.33,93.2,S_PROMOTE,入选母版库并隔14天复刻变体
+2026-12-25,OP-S5-02,TP-EXAMPLE-B,M2,[EXAMPLE_ROW_NOT_LIVE] 示例锐评号,10000,T8,适乐肤怎么选,cerave_pm,6200,380,170,0.447,900,405,36,72,0.45,0.08,900,1,59,B_HOLD,维持观察，优化首图留白与标题SKU锚点
+2026-12-25,OP-S5-03,TP-EXAMPLE-D,M4,[EXAMPLE_ROW_NOT_LIVE] 示例日记号,10000,T9,过度清洁烂脸,zhiben_cleanser,1800,40,6,0.15,95,14,5,2,0.147,0.021,320,0.3,31.5,D_STOP,连3篇WCM<0.7x下周配比减半并查续集疲劳

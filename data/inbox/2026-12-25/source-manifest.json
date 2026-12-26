@@ -1,0 +1,76 @@
+{
+  "importedAt": "2026-12-25T08:09:35.967Z",
+  "date": "2026-12-25",
+  "sourceRoot": "/Users/kun/antigravity/xiujian",
+  "sourceInboxVariant": "2026-12-25-sim30-run2",
+  "readOnlySourceGuaranteed": true,
+  "baselineFiles": [
+    {
+      "src": "/Users/kun/antigravity/xiujian/data/topic-system/live-backtest-summary.json",
+      "dest": "/Users/kun/antigravity/fuxi/verticals/skincare-image-text/baseline/live-backtest-30.json",
+      "bytes": 54460,
+      "sha256": "7046e528ef40807a711fbfe214447d6945412e76ddbed8b9fc0102d3037b2d61"
+    },
+    {
+      "src": "/Users/kun/antigravity/xiujian/data/methodology/bloggers-50.json",
+      "dest": "/Users/kun/antigravity/fuxi/verticals/skincare-image-text/baseline/bloggers-50.json",
+      "bytes": 101642,
+      "sha256": "2d78aef1ec81c309116449e404b0016cd3079e827682394a3b7e12076ddf55c6"
+    },
+    {
+      "src": "/Users/kun/antigravity/xiujian/data/skincare-100/procurement-100-skus.json",
+      "dest": "/Users/kun/antigravity/fuxi/verticals/skincare-image-text/baseline/procurement-100-skus.json",
+      "bytes": 93671,
+      "sha256": "00837f00a0fe9de6dd5da8cb549384c6ecf23a5b03d66eed76e97d1c0b9451b5"
+    }
+  ],
+  "inboxFiles": [
+    {
+      "src": "/Users/kun/antigravity/xiujian/data/ops-topic-engine/daily-inbox/2026-12-25-sim30-run2/01_hotwords_and_sweetspot.csv",
+      "dest": "/Users/kun/antigravity/fuxi/data/inbox/2026-12-25/01_hotwords_and_sweetspot.csv",
+      "bytes": 42298,
+      "sha256": "5994df9d12ece7c452addc34f21173e93792e5e970fc664ec5db2f348e9d7d09",
+      "rows": 260,
+      "cols": 18
+    },
+    {
+      "src": "/Users/kun/antigravity/xiujian/data/ops-topic-engine/daily-inbox/2026-12-25-sim30-run2/02_lowfan_high_slr_bench.csv",
+      "dest": "/Users/kun/antigravity/fuxi/data/inbox/2026-12-25/02_lowfan_high_slr_bench.csv",
+      "bytes": 66771,
+      "sha256": "b461b3a14671a34c7cc8eae87c6d2f73aac2d489e79c29f62188dc02864a8608",
+      "rows": 156,
+      "cols": 18
+    },
+    {
+      "src": "/Users/kun/antigravity/xiujian/data/ops-topic-engine/daily-inbox/2026-12-25-sim30-run2/03_competitor_matrix_radar.csv",
+      "dest": "/Users/kun/antigravity/fuxi/data/inbox/2026-12-25/03_competitor_matrix_radar.csv",
+      "bytes": 14176,
+      "sha256": "0205a446e018b84f3ce177c2f9ac4e02522b810d55071754858d049dac961bd3",
+      "rows": 49,
+      "cols": 14
+    },
+    {
+      "src": "/Users/kun/antigravity/xiujian/data/ops-topic-engine/daily-inbox/2026-12-25-sim30-run2/04_sku_heat_and_painpoints.csv",
+      "dest": "/Users/kun/antigravity/fuxi/data/inbox/2026-12-25/04_sku_heat_and_painpoints.csv",
+      "bytes": 44424,
+      "sha256": "dbd3fa772a900b12a451df05bda851ce4c70ca10ad2fc8309292b8aca817b380",
+      "rows": 100,
+      "cols": 14
+    },
+    {
+      "src": "/Users/kun/antigravity/xiujian/data/ops-topic-engine/daily-inbox/2026-12-25-sim30-run2/05_post_publish_feedback_qa.csv",
+      "dest": "/Users/kun/antigravity/fuxi/data/inbox/2026-12-25/05_post_publish_feedback_qa.csv",
+      "bytes": 943,
+      "sha256": "9cf3a87f288d319a22baab3aa41fe31a5985849bc5ee161767701070d912c32d",
+      "rows": 3,
+      "cols": 24
+    }
+  ],
+  "rowCounts": {
+    "01_hotwords_and_sweetspot.csv": 260,
+    "02_lowfan_high_slr_bench.csv": 156,
+    "03_competitor_matrix_radar.csv": 49,
+    "04_sku_heat_and_painpoints.csv": 100,
+    "05_post_publish_feedback_qa.csv": 3
+  }
+}

@@ -1,0 +1,11 @@
+.env
+.env.*
+data/logs/*.jsonl
+.DS_Store
+node_modules/
+*.tmp
+.secrets/
+logs/
+data/harvester/raw/
+data/harvester/screenshots/
+*.lock

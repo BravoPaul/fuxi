@@ -1,0 +1,13 @@
+{
+  "generatedAt": "2026-12-25T08:21:31.398Z",
+  "date": "2026-12-25",
+  "northStar": "viral_hit_rate (WCM>=2.0x / likes>=500 / likes>=1000)",
+  "liveMetricCount": 0,
+  "minimumSampleForWeightMutation": 15,
+  "weightsMutated": false,
+  "currentWeightsVersion": "v3.0",
+  "openHypothesesCount": 0,
+  "byTemplate": {},
+  "byBucket": {},
+  "recommendation": "当前真实闭环样本 0/15 篇，严禁因主观意见或极小样本盲改全局权重，保持 v3.0 稳定运行并继续累积 T+7d 数据。"
+}
