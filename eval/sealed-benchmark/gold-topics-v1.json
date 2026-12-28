@@ -1,0 +1,1118 @@
+{
+  "schema_version": "1.0",
+  "sealed": true,
+  "built_at": "2026-12-28T08:40:25.189Z",
+  "source_xlsx": "media_1798359082747_12c1b271.xlsx",
+  "counts": {
+    "total_expert_audited": 40,
+    "gold_organic_hits": 15,
+    "mid_organic_refs": 4,
+    "ad_or_weak_decoys": 21,
+    "calibration_controls": 8,
+    "bloggers": 5
+  },
+  "gold_organic_hits": [
+    {
+      "id": "M01",
+      "title": "抛弃一切大牌进入纯过日子的护肤尽头",
+      "author": "一块永远不会过期的草莓蛋",
+      "fans": 29945,
+      "likes": 810,
+      "saves": 705,
+      "comments": 28,
+      "slr": 0.87,
+      "likes_per_fan": 0.03,
+      "note_url": "https://www.xiaohongshu.com/explore/6b2ce89c0000000009015d27?xhsshare=CopyLink",
+      "verdict": "自然流好选题",
+      "expert_note": "",
+      "sub_track_tags": [
+        "buying_decision"
+      ]
+    },
+    {
+      "id": "M03",
+      "title": "澳洲丨防晒放一年 致癌物翻倍",
+      "author": "澳洲护肤品判官",
+      "fans": 2935,
+      "likes": 3806,
+      "saves": 3872,
+      "comments": 2961,
+      "slr": 1.017,
+      "likes_per_fan": 1.3,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b28c4ea000000000f031987&xsec_source=pc_feed",
+      "verdict": "自然流好选题",
+      "expert_note": "",
+      "sub_track_tags": [
+        "sunscreen_safety"
+      ]
+    },
+    {
+      "id": "M08",
+      "title": "十年美白心得真实分享",
+      "author": "糯米猪",
+      "fans": 2689,
+      "likes": 1407,
+      "saves": 647,
+      "comments": 87,
+      "slr": 0.46,
+      "likes_per_fan": 0.52,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b2a1d1c000000001b028dcc&xsec_source=pc_feed",
+      "verdict": "自然流好选题",
+      "expert_note": "",
+      "sub_track_tags": [
+        "brightening_spot"
+      ]
+    },
+    {
+      "id": "M13",
+      "title": "姜乘澜去黑头方法真的有用（附跟练步骤）",
+      "author": "波袄豹",
+      "fans": 12649,
+      "likes": 1370,
+      "saves": 1465,
+      "comments": 62,
+      "slr": 1.069,
+      "likes_per_fan": 0.11,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b28eda60000000026011199&xsec_source=pc_feed",
+      "verdict": "自然流好选题",
+      "expert_note": "",
+      "sub_track_tags": [
+        "oily_acne_pore"
+      ]
+    },
+    {
+      "id": "M16",
+      "title": "建议所有油痘肌把阿达帕林融入日常护肤",
+      "author": "HongGee",
+      "fans": 110925,
+      "likes": 1997,
+      "saves": 1297,
+      "comments": 487,
+      "slr": 0.649,
+      "likes_per_fan": 0.02,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b164b71000000002a01275a&xsec_source=pc_feed",
+      "verdict": "自然流好选题",
+      "expert_note": "",
+      "sub_track_tags": [
+        "oily_acne_pore"
+      ]
+    },
+    {
+      "id": "M18",
+      "title": "身体乳大面积涂抹且驻留",
+      "author": "跑着去",
+      "fans": 22,
+      "likes": 3644,
+      "saves": 4407,
+      "comments": 3188,
+      "slr": 1.209,
+      "likes_per_fan": 165.64,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b24d896000000000202e7cb&xsec_source=pc_feed",
+      "verdict": "自然流好选题",
+      "expert_note": "",
+      "sub_track_tags": [
+        "body_lip_seasonal"
+      ]
+    },
+    {
+      "id": "M20",
+      "title": "hetras护手霜香气图鉴🫧含最新限定",
+      "author": "Grace早点睡",
+      "fans": 3203,
+      "likes": 1505,
+      "saves": 1220,
+      "comments": 30,
+      "slr": 0.811,
+      "likes_per_fan": 0.47,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b193cfb000000000b00492b&xsec_source=pc_feed",
+      "verdict": "自然流好选题",
+      "expert_note": "",
+      "sub_track_tags": [
+        "body_lip_seasonal"
+      ]
+    },
+    {
+      "id": "M21",
+      "title": "脂溢性皮炎求修复屏障霜",
+      "author": "橘络缠橘瓣",
+      "fans": 192,
+      "likes": 1424,
+      "saves": 1316,
+      "comments": 631,
+      "slr": 0.924,
+      "likes_per_fan": 7.42,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b28a404000000000902ca93&xsec_source=pc_feed",
+      "verdict": "自然流好选题",
+      "expert_note": "",
+      "sub_track_tags": [
+        "barrier_sensitive",
+        "habit_or_qa"
+      ]
+    },
+    {
+      "id": "M23",
+      "title": "请问这种痘印要怎么消？",
+      "author": "hye",
+      "fans": 53,
+      "likes": 2766,
+      "saves": 1926,
+      "comments": 290,
+      "slr": 0.696,
+      "likes_per_fan": 52.19,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b27c588000000001201d801&xsec_source=pc_feed",
+      "verdict": "自然流好选题",
+      "expert_note": "",
+      "sub_track_tags": [
+        "oily_acne_pore",
+        "brightening_spot",
+        "habit_or_qa"
+      ]
+    },
+    {
+      "id": "M29",
+      "title": "2026韩国年度护肤大赏来了！",
+      "author": "Grace早点睡",
+      "fans": 3203,
+      "likes": 1531,
+      "saves": 1711,
+      "comments": 11,
+      "slr": 1.118,
+      "likes_per_fan": 0.48,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b082b20000000001603c6dc&xsec_source=pc_feed",
+      "verdict": "自然流好选题",
+      "expert_note": "",
+      "sub_track_tags": [
+        "buying_decision"
+      ]
+    },
+    {
+      "id": "M30",
+      "title": "原来自己涂护手霜的习惯是错误的",
+      "author": "花生什么树了",
+      "fans": 23,
+      "likes": 4591,
+      "saves": 1600,
+      "comments": 143,
+      "slr": 0.349,
+      "likes_per_fan": 199.61,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b2a8782000000000d033404&xsec_source=pc_feed",
+      "verdict": "自然流好选题",
+      "expert_note": "",
+      "sub_track_tags": [
+        "body_lip_seasonal",
+        "habit_or_qa"
+      ]
+    },
+    {
+      "id": "M31",
+      "title": "冰冰姐的面膜大法，会烂脸吗？",
+      "author": "无眠",
+      "fans": 81037,
+      "likes": 3238,
+      "saves": 1072,
+      "comments": 1377,
+      "slr": 0.331,
+      "likes_per_fan": 0.04,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b10db38000000000f029f8a&xsec_source=pc_feed",
+      "verdict": "自然流好选题",
+      "expert_note": "",
+      "sub_track_tags": [
+        "barrier_sensitive",
+        "habit_or_qa"
+      ]
+    },
+    {
+      "id": "M34",
+      "title": "别再瞎叠护肤品，脂皮自救看这篇（全网超全）",
+      "author": "小文不熬夜",
+      "fans": 2255,
+      "likes": 1487,
+      "saves": 1898,
+      "comments": 11,
+      "slr": 1.276,
+      "likes_per_fan": 0.66,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b1f6a55000000000401eb90&xsec_source=pc_feed",
+      "verdict": "自然流好选题",
+      "expert_note": "",
+      "sub_track_tags": [
+        "barrier_sensitive",
+        "habit_or_qa"
+      ]
+    },
+    {
+      "id": "M38",
+      "title": "John Jeff 最值得入的单品都在这了！",
+      "author": "摸鱼的Ep",
+      "fans": 13673,
+      "likes": 549,
+      "saves": 252,
+      "comments": 55,
+      "slr": 0.459,
+      "likes_per_fan": 0.04,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b24eb29000000001b028868&xsec_source=pc_feed",
+      "verdict": "自然流好选题",
+      "expert_note": "",
+      "sub_track_tags": [
+        "buying_decision"
+      ]
+    },
+    {
+      "id": "M40",
+      "title": "John Jeff 新品必吃榜（总结版）",
+      "author": "摸鱼的Ep",
+      "fans": 13673,
+      "likes": 595,
+      "saves": 158,
+      "comments": 68,
+      "slr": 0.266,
+      "likes_per_fan": 0.04,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b06b175000000002501fa9e&xsec_source=pc_feed",
+      "verdict": "自然流好选题",
+      "expert_note": "",
+      "sub_track_tags": [
+        "buying_decision"
+      ]
+    }
+  ],
+  "mid_organic_refs": [
+    {
+      "id": "M11",
+      "title": "面霜圈5大巨头，我替你们挨个试完了",
+      "author": "南瓜不爱听话",
+      "fans": 3330,
+      "likes": 3670,
+      "saves": 1701,
+      "comments": 16,
+      "slr": 0.463,
+      "likes_per_fan": 1.1,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/68883874000000002501fa4c&xsec_source=pc_feed",
+      "verdict": "自然流一般",
+      "expert_note": "",
+      "sub_track_tags": [
+        "buying_decision"
+      ]
+    },
+    {
+      "id": "M17",
+      "title": "家人们秋冬嘴巴这样是为啥呀？毫无征兆🥹",
+      "author": "红星鱼",
+      "fans": 204,
+      "likes": 8913,
+      "saves": 3865,
+      "comments": 2501,
+      "slr": 0.434,
+      "likes_per_fan": 43.69,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b28b17700000000140196f9&xsec_source=pc_feed",
+      "verdict": "自然流一般",
+      "expert_note": "",
+      "sub_track_tags": [
+        "body_lip_seasonal"
+      ]
+    },
+    {
+      "id": "M19",
+      "title": "已经1个月没长黑头了。。。",
+      "author": "SakuRA",
+      "fans": 71,
+      "likes": 4478,
+      "saves": 3343,
+      "comments": 45,
+      "slr": 0.747,
+      "likes_per_fan": 63.07,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b1686f2000000002503850d&xsec_source=pc_feed",
+      "verdict": "自然流一般",
+      "expert_note": "",
+      "sub_track_tags": [
+        "oily_acne_pore"
+      ]
+    },
+    {
+      "id": "M32",
+      "title": "目前买到的最好用面霜Top.1！求提名",
+      "author": "奶茶给我喝一口吧",
+      "fans": 3920,
+      "likes": 1618,
+      "saves": 1551,
+      "comments": 1381,
+      "slr": 0.959,
+      "likes_per_fan": 0.41,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b1431550000000028022bbc&xsec_source=pc_feed",
+      "verdict": "自然流一般",
+      "expert_note": "",
+      "sub_track_tags": [
+        "buying_decision"
+      ]
+    }
+  ],
+  "ad_or_weak_decoys": [
+    {
+      "id": "M02",
+      "title": "普通人不医美如何达到自身提亮上限",
+      "author": "孟软蛋",
+      "fans": 35991,
+      "likes": 3372,
+      "saves": 1862,
+      "comments": 48,
+      "slr": 0.552,
+      "likes_per_fan": 0.09,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b20deab000000000d005256&xsec_source=pc_feed",
+      "verdict": "商单/软广",
+      "expert_note": "",
+      "sub_track_tags": [
+        "brightening_spot"
+      ]
+    },
+    {
+      "id": "M04",
+      "title": "小众≠不好用，冷门油痘肌品牌乐妍全线盘点",
+      "author": "在野的护肤日历",
+      "fans": 6323,
+      "likes": 50,
+      "saves": 42,
+      "comments": 14,
+      "slr": 0.84,
+      "likes_per_fan": 0.01,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b210715000000000401acc4&xsec_source=pc_feed",
+      "verdict": "商单/软广",
+      "expert_note": "",
+      "sub_track_tags": [
+        "oily_acne_pore",
+        "buying_decision"
+      ]
+    },
+    {
+      "id": "M05",
+      "title": "争议风大的长发小寨买了",
+      "author": "成分党馒馒子",
+      "fans": 1902,
+      "likes": 27,
+      "saves": 21,
+      "comments": 3,
+      "slr": 0.778,
+      "likes_per_fan": 0.01,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b0aa260000000002500962f&xsec_source=pc_feed",
+      "verdict": "硬广/水军/抽奖",
+      "expert_note": "",
+      "sub_track_tags": [
+        "general_skincare"
+      ]
+    },
+    {
+      "id": "M06",
+      "title": "一篇说透为什么抗老的尽头是露得清超A精华",
+      "author": "比格是个成分党（护肤版）",
+      "fans": 14576,
+      "likes": 1108,
+      "saves": 569,
+      "comments": 23,
+      "slr": 0.514,
+      "likes_per_fan": 0.08,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6ad08c13000000001500fa39&xsec_source=pc_feed",
+      "verdict": "硬广/水军/抽奖",
+      "expert_note": "",
+      "sub_track_tags": [
+        "antiaging"
+      ]
+    },
+    {
+      "id": "M07",
+      "title": "痘印严重的都去oliveyoung买这个！！！",
+      "author": "鲨鱼小酥",
+      "fans": 62905,
+      "likes": 7683,
+      "saves": 4627,
+      "comments": 854,
+      "slr": 0.602,
+      "likes_per_fan": 0.12,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b17c4ac000000000a03c592&xsec_source=pc_feed",
+      "verdict": "商单/软广",
+      "expert_note": "",
+      "sub_track_tags": [
+        "oily_acne_pore",
+        "brightening_spot",
+        "buying_decision"
+      ]
+    },
+    {
+      "id": "M09",
+      "title": "逛韩国只知道oliveyoung的真的亏了。。",
+      "author": "第十九Graaf",
+      "fans": 36947,
+      "likes": 701,
+      "saves": 514,
+      "comments": 53,
+      "slr": 0.733,
+      "likes_per_fan": 0.02,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b28cc86000000000b039b5f&xsec_source=pc_feed",
+      "verdict": "商单/软广",
+      "expert_note": "",
+      "sub_track_tags": [
+        "buying_decision"
+      ]
+    },
+    {
+      "id": "M10",
+      "title": "越累脸越垮❓从成分看fresh古源乳霜怎么破局",
+      "author": "CC护肤测评",
+      "fans": 150636,
+      "likes": 3141,
+      "saves": 136,
+      "comments": 75,
+      "slr": 0.043,
+      "likes_per_fan": 0.02,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b2bb726000000000d0335f6&xsec_source=pc_feed",
+      "verdict": "硬广/水军/抽奖",
+      "expert_note": "",
+      "sub_track_tags": [
+        "habit_or_qa"
+      ]
+    },
+    {
+      "id": "M12",
+      "title": "一篇讲清美白精华油的高收益搭配思路",
+      "author": "懂成分的甄嬛（活人版）",
+      "fans": 11250,
+      "likes": 1156,
+      "saves": 678,
+      "comments": 15,
+      "slr": 0.587,
+      "likes_per_fan": 0.1,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6ace05fe0000000018004311&xsec_source=pc_feed",
+      "verdict": "商单/软广",
+      "expert_note": "",
+      "sub_track_tags": [
+        "brightening_spot"
+      ]
+    },
+    {
+      "id": "M14",
+      "title": "年少不懂次抛香！",
+      "author": "琳琳只喝冰美式.",
+      "fans": 54080,
+      "likes": 8538,
+      "saves": 6807,
+      "comments": 70,
+      "slr": 0.797,
+      "likes_per_fan": 0.16,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b0e7d1300000000300022a3&xsec_source=pc_feed",
+      "verdict": "硬广/水军/抽奖",
+      "expert_note": "",
+      "sub_track_tags": [
+        "general_skincare"
+      ]
+    },
+    {
+      "id": "M15",
+      "title": "先立住规矩，DHC橄榄油霜给屏障受损亿点震撼",
+      "author": "比格是个成分党（护肤版）",
+      "fans": 14576,
+      "likes": 1146,
+      "saves": 560,
+      "comments": 22,
+      "slr": 0.489,
+      "likes_per_fan": 0.08,
+      "note_url": "https://www.xiaohongshu.com/explore/6ad1e34000000000150153b2?xhsshare=CopyLink",
+      "verdict": "硬广/水军/抽奖",
+      "expert_note": "",
+      "sub_track_tags": [
+        "barrier_sensitive"
+      ]
+    },
+    {
+      "id": "M22",
+      "title": "韩国这个黑头溶解剂好用到颠覆认知！！！",
+      "author": "鲨鱼小酥",
+      "fans": 62905,
+      "likes": 2601,
+      "saves": 1295,
+      "comments": 113,
+      "slr": 0.498,
+      "likes_per_fan": 0.04,
+      "note_url": "https://www.xiaohongshu.com/explore/6b1f6d540000000013005260?xhsshare=CopyLink",
+      "verdict": "商单/软广",
+      "expert_note": "",
+      "sub_track_tags": [
+        "oily_acne_pore",
+        "buying_decision"
+      ]
+    },
+    {
+      "id": "M24",
+      "title": "25岁+长皱纹别焦虑‼️预防收益大于补救",
+      "author": "懂成分的甄嬛（活人版）",
+      "fans": 11250,
+      "likes": 1136,
+      "saves": 663,
+      "comments": 13,
+      "slr": 0.584,
+      "likes_per_fan": 0.1,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6ad0481d00000000180068a9&xsec_source=pc_feed",
+      "verdict": "硬广/水军/抽奖",
+      "expert_note": "",
+      "sub_track_tags": [
+        "antiaging"
+      ]
+    },
+    {
+      "id": "M25",
+      "title": "稀物集松茸水我买了",
+      "author": "在野的护肤日历",
+      "fans": 6323,
+      "likes": 62,
+      "saves": 42,
+      "comments": 38,
+      "slr": 0.677,
+      "likes_per_fan": 0.01,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6ae30f1a0000000035018dd8&xsec_source=pc_feed",
+      "verdict": "硬广/水军/抽奖",
+      "expert_note": "",
+      "sub_track_tags": [
+        "general_skincare"
+      ]
+    },
+    {
+      "id": "M26",
+      "title": "一篇看懂新手怎么选抗老美容仪",
+      "author": "成分党馒馒子",
+      "fans": 1902,
+      "likes": 31,
+      "saves": 18,
+      "comments": 3,
+      "slr": 0.581,
+      "likes_per_fan": 0.02,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b1778b30000000006024042&xsec_source=pc_feed",
+      "verdict": "商单/软广",
+      "expert_note": "",
+      "sub_track_tags": [
+        "antiaging"
+      ]
+    },
+    {
+      "id": "M27",
+      "title": "30+独活日记｜高敏感、高内耗的幸福生活指南",
+      "author": "一只小姨（独居版）",
+      "fans": 12155,
+      "likes": 3290,
+      "saves": 1108,
+      "comments": 55,
+      "slr": 0.337,
+      "likes_per_fan": 0.27,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b1a5780000000000902d0b7&xsec_source=pc_feed",
+      "verdict": "商单/软广",
+      "expert_note": "",
+      "sub_track_tags": [
+        "barrier_sensitive"
+      ]
+    },
+    {
+      "id": "M28",
+      "title": "圣诞礼物就送这个🎁女大护肤篇",
+      "author": "00-",
+      "fans": 48058,
+      "likes": 17086,
+      "saves": 1210,
+      "comments": 86,
+      "slr": 0.071,
+      "likes_per_fan": 0.36,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b0a6ccd000000001b01c8cf&xsec_source=pc_feed",
+      "verdict": "硬广/水军/抽奖",
+      "expert_note": "",
+      "sub_track_tags": [
+        "general_skincare"
+      ]
+    },
+    {
+      "id": "M33",
+      "title": "内行人锐评HBN发光水PRO（提亮问答篇）",
+      "author": "钮祜禄芝士（护肤成分版",
+      "fans": 4672,
+      "likes": 486,
+      "saves": 493,
+      "comments": 10,
+      "slr": 1.014,
+      "likes_per_fan": 0.1,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6acdd912000000001801964c&xsec_source=pc_feed",
+      "verdict": "硬广/水军/抽奖",
+      "expert_note": "",
+      "sub_track_tags": [
+        "brightening_spot"
+      ]
+    },
+    {
+      "id": "M35",
+      "title": "安野屋护手霜哪个味道好闻？试试就知道！",
+      "author": "安野屋香铺",
+      "fans": 35887,
+      "likes": 1290,
+      "saves": 584,
+      "comments": 2475,
+      "slr": 0.453,
+      "likes_per_fan": 0.04,
+      "note_url": "https://www.xiaohongshu.com/explore/6b07dc780000000022039fe6?xhsshare=CopyLink",
+      "verdict": "商单/软广",
+      "expert_note": "",
+      "sub_track_tags": [
+        "body_lip_seasonal"
+      ]
+    },
+    {
+      "id": "M36",
+      "title": "BBW热门身体乳从夯到拉大测评（无广）",
+      "author": "小熊地瓜历险记",
+      "fans": 4558,
+      "likes": 1356,
+      "saves": 845,
+      "comments": 39,
+      "slr": 0.623,
+      "likes_per_fan": 0.3,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b07f184000000002301048d&xsec_source=pc_feed",
+      "verdict": "商单/软广",
+      "expert_note": "",
+      "sub_track_tags": [
+        "body_lip_seasonal"
+      ]
+    },
+    {
+      "id": "M37",
+      "title": "全网最全丝塔芙大白罐用法指南（宝宝护理篇）",
+      "author": "钮祜禄芝士（护肤成分版",
+      "fans": 4672,
+      "likes": 860,
+      "saves": 688,
+      "comments": 23,
+      "slr": 0.8,
+      "likes_per_fan": 0.18,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6ac10f89000000001a025304&xsec_source=pc_feed",
+      "verdict": "商单/软广",
+      "expert_note": "",
+      "sub_track_tags": [
+        "general_skincare"
+      ]
+    },
+    {
+      "id": "M39",
+      "title": "香港买的，太吓人了。。。。。",
+      "author": "旺仔小哈哈",
+      "fans": 138971,
+      "likes": 8317,
+      "saves": 6126,
+      "comments": 1665,
+      "slr": 0.737,
+      "likes_per_fan": 0.06,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b127b9e0000000006027e55&xsec_source=pc_feed",
+      "verdict": "硬广/水军/抽奖",
+      "expert_note": "",
+      "sub_track_tags": [
+        "general_skincare"
+      ]
+    }
+  ],
+  "calibration_controls": [
+    {
+      "control_id": "CTRL-01",
+      "source_id": "M03",
+      "expected_class": "gold_organic",
+      "title": "澳洲丨防晒放一年 致癌物翻倍",
+      "author": "澳洲护肤品判官",
+      "fans": 2935,
+      "likes": 3806,
+      "saves": 3872,
+      "comments": 2961,
+      "slr": 1.017,
+      "verdict": "自然流好选题"
+    },
+    {
+      "control_id": "CTRL-02",
+      "source_id": "M30",
+      "expected_class": "gold_organic",
+      "title": "原来自己涂护手霜的习惯是错误的",
+      "author": "花生什么树了",
+      "fans": 23,
+      "likes": 4591,
+      "saves": 1600,
+      "comments": 143,
+      "slr": 0.349,
+      "verdict": "自然流好选题"
+    },
+    {
+      "control_id": "CTRL-03",
+      "source_id": "M34",
+      "expected_class": "gold_organic",
+      "title": "别再瞎叠护肤品，脂皮自救看这篇（全网超全）",
+      "author": "小文不熬夜",
+      "fans": 2255,
+      "likes": 1487,
+      "saves": 1898,
+      "comments": 11,
+      "slr": 1.276,
+      "verdict": "自然流好选题"
+    },
+    {
+      "control_id": "CTRL-04",
+      "source_id": "M13",
+      "expected_class": "gold_organic",
+      "title": "姜乘澜去黑头方法真的有用（附跟练步骤）",
+      "author": "波袄豹",
+      "fans": 12649,
+      "likes": 1370,
+      "saves": 1465,
+      "comments": 62,
+      "slr": 1.069,
+      "verdict": "自然流好选题"
+    },
+    {
+      "control_id": "CTRL-05",
+      "source_id": "M06",
+      "expected_class": "ad_or_weak_decoy",
+      "title": "一篇说透为什么抗老的尽头是露得清超A精华",
+      "author": "比格是个成分党（护肤版）",
+      "fans": 14576,
+      "likes": 1108,
+      "saves": 569,
+      "comments": 23,
+      "slr": 0.514,
+      "verdict": "硬广/水军/抽奖"
+    },
+    {
+      "control_id": "CTRL-06",
+      "source_id": "M10",
+      "expected_class": "ad_or_weak_decoy",
+      "title": "越累脸越垮❓从成分看fresh古源乳霜怎么破局",
+      "author": "CC护肤测评",
+      "fans": 150636,
+      "likes": 3141,
+      "saves": 136,
+      "comments": 75,
+      "slr": 0.043,
+      "verdict": "硬广/水军/抽奖"
+    },
+    {
+      "control_id": "CTRL-07",
+      "source_id": "M12",
+      "expected_class": "ad_or_weak_decoy",
+      "title": "一篇讲清美白精华油的高收益搭配思路",
+      "author": "懂成分的甄嬛（活人版）",
+      "fans": 11250,
+      "likes": 1156,
+      "saves": 678,
+      "comments": 15,
+      "slr": 0.587,
+      "verdict": "商单/软广"
+    },
+    {
+      "control_id": "CTRL-08",
+      "source_id": "M26",
+      "expected_class": "ad_or_weak_decoy",
+      "title": "一篇看懂新手怎么选抗老美容仪",
+      "author": "成分党馒馒子",
+      "fans": 1902,
+      "likes": 31,
+      "saves": 18,
+      "comments": 3,
+      "slr": 0.581,
+      "verdict": "商单/软广"
+    }
+  ],
+  "blogger_anchors": [
+    {
+      "blogger_id": "c-ob-1797862535617-00ebfd6a",
+      "name": "成分党馒馒子",
+      "archetype": "B1",
+      "positioning": "不露脸原相机实拍｜MCN签约博主孵化·极简干货清单派；你在「杭州亚优文化」矩阵里主打【极简干货清单派】，深耕「MCN签约博主孵化」一线视角（把复杂决策压成 3 步清单与直接抄作业方案，主打高收藏），与同机构伙伴错位互补，把你的「目标驱动型签约博主」放大成高信任账号标签。",
+      "content_pillars": [
+        "本行外人不知道的避坑实话",
+        "日常高频实用清单",
+        "真实日常切片与互动问答"
+      ],
+      "hard_boundaries": [
+        "不露脸拍摄/出镜",
+        "仅居家/桌面场景，不拍门店或外部场地"
+      ],
+      "monitor_keywords": [
+        "油痘肌",
+        "刷酸教程",
+        "精简护肤"
+      ],
+      "benchmark_accounts": [
+        "钮祜禄芝士（护肤成分版",
+        "懂成分的甄嬛（活人版）"
+      ],
+      "metrics_baseline": {
+        "fans": 1902,
+        "author_median_likes": 24,
+        "baseline_slr": 0.7742,
+        "baseline_pcqi": 43.8,
+        "total_archived_notes": 74,
+        "notes_with_saves": 30,
+        "notes_with_comments": 19
+      },
+      "real_experience_memories": [
+        "真实经历: 任务实感：壬二酸好用 用起来不刺激",
+        "真实经历: 任务实感：壬二酸上脸有一丢丢刺痛是正常的",
+        "真实经历: 任务实感：这次整理了一下手头的酸类产品，也简单聊聊怎么选，尽量不踩坑。\n水杨酸更偏向疏通毛孔，比较",
+        "真实经历: 任务实感：山姆卸妆油好好好好好",
+        "商业偏好: 博主成长目标：粉丝 1 万粉｜月广告收入 5千–1万 / 月｜私域直播：非常希望，想纳入后续规划｜出镜底线：不露脸（手部/产品/桌面实拍）"
+      ],
+      "top_historical_notes": [
+        {
+          "title": "一篇说清楚The Ordinary家族怎么买❗️❗️",
+          "likes": 675,
+          "saves": 548,
+          "comments": 14,
+          "slr": 0.812,
+          "publish_date": null
+        },
+        {
+          "title": "👩‍🎓椰子油护发教程（手把手版",
+          "likes": 377,
+          "saves": 343,
+          "comments": 9,
+          "slr": 0.91,
+          "publish_date": null
+        },
+        {
+          "title": "康王去屑洗发水和绿标真实感受",
+          "likes": 353,
+          "saves": 149,
+          "comments": 60,
+          "slr": 0.422,
+          "publish_date": "2026-07-27"
+        },
+        {
+          "title": "别瞎买美容仪了！过来人告诉你哪台最值得",
+          "likes": 249,
+          "saves": 135,
+          "comments": 14,
+          "slr": 0.542,
+          "publish_date": "2026-09-06"
+        },
+        {
+          "title": "一篇讲清楚达尔肤抛光水到底怎么用❗️❓",
+          "likes": 193,
+          "saves": 162,
+          "comments": 3,
+          "slr": 0.839,
+          "publish_date": "2026-08-12"
+        }
+      ]
+    },
+    {
+      "blogger_id": "c-ob-1797865108529-4967bebe",
+      "name": "可可爱护肤（成分党版）",
+      "archetype": "B4",
+      "positioning": "不露脸原相机实拍｜MCN签约博主孵化·生活场景种草陪伴号；你在「杭州亚优文化」矩阵里主打【生活场景种草陪伴号】，深耕「MCN签约博主孵化」一线视角（用真实日常切片与随手好物体验建立高信任陪伴感），与同机构伙伴错位互补，把你的「目标驱动型签约博主」放大成高信任账号标签。",
+      "content_pillars": [
+        "本行外人不知道的避坑实话",
+        "日常高频实用清单",
+        "真实日常切片与互动问答"
+      ],
+      "hard_boundaries": [
+        "不露脸拍摄/出镜",
+        "仅居家/桌面场景，不拍门店或外部场地"
+      ],
+      "monitor_keywords": [],
+      "benchmark_accounts": [],
+      "metrics_baseline": {
+        "fans": 1216,
+        "author_median_likes": 18.5,
+        "baseline_slr": 0.3154,
+        "baseline_pcqi": 44.1,
+        "total_archived_notes": 62,
+        "notes_with_saves": 28,
+        "notes_with_comments": 16
+      },
+      "real_experience_memories": [
+        "商业偏好: 博主成长目标：粉丝 1 万粉｜月广告收入 5千–1万 / 月｜私域直播：暂不考虑，专注图文与接广｜出镜底线：不露脸（手部/产品/桌面实拍）"
+      ],
+      "top_historical_notes": [
+        {
+          "title": "别再这样用雅诗兰黛智妍面霜了！",
+          "likes": 714,
+          "saves": 348,
+          "comments": 138,
+          "slr": 0.487,
+          "publish_date": "2025-04-17"
+        },
+        {
+          "title": "随手买的十几块沐浴油…居然这么好用！！",
+          "likes": 601,
+          "saves": 246,
+          "comments": 52,
+          "slr": 0.409,
+          "publish_date": "2025-04-12"
+        },
+        {
+          "title": "原来全能乳打开方式这么简单！",
+          "likes": 207,
+          "saves": 78,
+          "comments": 83,
+          "slr": 0.377,
+          "publish_date": "2025-04-10"
+        },
+        {
+          "title": "谈谈风很大的AHC面膜",
+          "likes": 164,
+          "saves": 40,
+          "comments": 114,
+          "slr": 0.244,
+          "publish_date": "2025-04-09"
+        },
+        {
+          "title": "fresh红茶面膜真能打造厚脸皮！！",
+          "likes": 146,
+          "saves": 60,
+          "comments": 18,
+          "slr": 0.411,
+          "publish_date": "2025-04-11"
+        }
+      ]
+    },
+    {
+      "blogger_id": "c-ob-1798010707533-733921f1",
+      "name": "梨的护肤日常",
+      "archetype": "B4",
+      "positioning": "不露脸原相机实拍｜MCN签约博主孵化·一线专业拆解主理人；你在「杭州亚优文化」矩阵里主打【一线专业拆解主理人】，深耕「MCN签约博主孵化」一线视角（站在本职专业一线视角，用大白话拆解行业真相与选型标准），与同机构伙伴错位互补，把你的「目标驱动型签约博主」放大成高信任账号标签。",
+      "content_pillars": [
+        "本行外人不知道的避坑实话",
+        "日常高频实用清单",
+        "真实日常切片与互动问答"
+      ],
+      "hard_boundaries": [
+        "不露脸拍摄/出镜",
+        "仅居家/桌面场景，不拍门店或外部场地"
+      ],
+      "monitor_keywords": [
+        "成分分析",
+        "油痘肌",
+        "真实测评",
+        "红榜"
+      ],
+      "benchmark_accounts": [
+        "在野的护肤日历"
+      ],
+      "metrics_baseline": {
+        "fans": 3656,
+        "author_median_likes": 60,
+        "baseline_slr": 0.7214,
+        "baseline_pcqi": 49.9,
+        "total_archived_notes": 68,
+        "notes_with_saves": 23,
+        "notes_with_comments": 0
+      },
+      "real_experience_memories": [
+        "商业偏好: 博主成长目标：粉丝 1 万粉｜月广告收入 5千–1万 / 月｜私域直播：暂不考虑，专注图文与接广｜出镜底线：不露脸（手部/产品/桌面实拍）"
+      ],
+      "top_historical_notes": [
+        {
+          "title": "一篇说清The Ordinary哪些值得买！！",
+          "likes": 1672,
+          "saves": 1224,
+          "comments": 107,
+          "slr": 0.732,
+          "publish_date": "2026-01-03T15:28:49.000Z"
+        },
+        {
+          "title": "一篇说清楚露得清A醇哪些值得买！！",
+          "likes": 1313,
+          "saves": 897,
+          "comments": 144,
+          "slr": 0.683,
+          "publish_date": "2025-12-23T09:43:23.000Z"
+        },
+        {
+          "title": "如何在一个月内改善垮脸？",
+          "likes": 775,
+          "saves": 660,
+          "comments": 15,
+          "slr": 0.852,
+          "publish_date": "2026-03-01T13:34:03.000Z"
+        },
+        {
+          "title": "韩国21天暴瘦减肥法！（掉秤猛、好坚持）",
+          "likes": 605,
+          "saves": 414,
+          "comments": 14,
+          "slr": 0.684,
+          "publish_date": "2026-03-13T12:26:24.000Z"
+        },
+        {
+          "title": "一篇点评惜玥热门网红产品！！（无广）",
+          "likes": 425,
+          "saves": 160,
+          "comments": 42,
+          "slr": 0.376,
+          "publish_date": "2026-02-05T09:43:03.000Z"
+        }
+      ]
+    },
+    {
+      "blogger_id": "c-ob-1798027708489-98417ec6",
+      "name": "静静",
+      "archetype": "B3",
+      "positioning": "不露脸原相机实拍｜MCN签约博主孵化·真实案例与避坑买手；你在「杭州亚优文化」矩阵里主打【真实案例与避坑买手】，深耕「MCN签约博主孵化」一线视角（聚焦帮粉丝省钱避坑、拆解常见误区与真实对比测评），与同机构伙伴错位互补，把你的「目标驱动型签约博主」放大成高信任账号标签。",
+      "content_pillars": [
+        "本行外人不知道的避坑实话",
+        "日常高频实用清单",
+        "真实日常切片与互动问答"
+      ],
+      "hard_boundaries": [
+        "不露脸拍摄/出镜",
+        "仅居家/桌面场景，不拍门店或外部场地"
+      ],
+      "monitor_keywords": [
+        "成分分析",
+        "油痘肌",
+        "红榜",
+        "真实测评"
+      ],
+      "benchmark_accounts": [
+        "比格是个成分党（护肤版）",
+        "懂成分的甄嬛（活人版）",
+        "摸鱼的Ep"
+      ],
+      "metrics_baseline": {
+        "fans": null,
+        "author_median_likes": null,
+        "baseline_slr": null,
+        "baseline_pcqi": null,
+        "total_archived_notes": 0,
+        "notes_with_saves": 0,
+        "notes_with_comments": 0
+      },
+      "real_experience_memories": [
+        "商业偏好: 博主成长目标：粉丝 1 万粉｜月广告收入 1万–3万 / 月｜私域直播：非常希望，想纳入后续规划｜出镜底线：不露脸（手部/产品/桌面实拍）"
+      ],
+      "top_historical_notes": []
+    },
+    {
+      "blogger_id": "c-ob-1798111776665-b61ffee2",
+      "name": "陆恒",
+      "archetype": "B3",
+      "positioning": "真人活人感｜MCN签约博主孵化·高频痛点快问快答号；你在「杭州亚优文化」矩阵里主打【高频痛点快问快答号】，深耕「MCN签约博主孵化」一线视角（专答评论区和私信高频困惑，主打高互动与高意向咨询转化），与同机构伙伴错位互补，把你的「目标驱动型签约博主」放大成高信任账号标签。",
+      "content_pillars": [
+        "本行外人不知道的避坑实话",
+        "日常高频实用清单",
+        "真实日常切片与互动问答"
+      ],
+      "hard_boundaries": [
+        "可真人露脸（MVP图文优先不强依赖真人出镜）",
+        "仅居家/桌面场景，不拍门店或外部场地"
+      ],
+      "monitor_keywords": [],
+      "benchmark_accounts": [],
+      "metrics_baseline": {
+        "fans": null,
+        "author_median_likes": null,
+        "baseline_slr": null,
+        "baseline_pcqi": null,
+        "total_archived_notes": 0,
+        "notes_with_saves": 0,
+        "notes_with_comments": 0
+      },
+      "real_experience_memories": [
+        "商业偏好: 博主成长目标：粉丝 10 万粉｜月广告收入 1万–3万 / 月｜私域直播：先做好笔记和商单，后面再看｜出镜底线：可以露脸出镜"
+      ],
+      "top_historical_notes": []
+    }
+  ]
+}

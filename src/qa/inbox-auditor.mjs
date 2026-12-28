@@ -1,9 +1,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { parseCSV, parseNum, writeJson } from '../lib/csv.mjs';
+import { parseCSV, parseNum, readJson, writeJson } from '../lib/csv.mjs';
 import { computeSLR, computeWCM, round } from '../lib/stats.mjs';
 import { normalizeZhText } from '../lib/text-similarity.mjs';
 import { annotateSignalsWithAdRisk } from './ad-fraud-detector.mjs';
+import { classifyHookTransferability } from '../engine/hook-taxonomy.mjs';
 
 function classifySupplyBand(noteCount, cfg) {
   if (noteCount === null || !Number.isFinite(noteCount)) return 'unknown';
@@ -201,6 +202,12 @@ export function auditInbox({ fuxiRoot, date, verticalConfig, inboxDirOverride = 
       reasons.push('low_traction_low_slr');
     }
 
+    const qText = String(r.hot_comment_question || '').trim();
+    const hookMeta = classifyHookTransferability({ title, hot_comment_question: qText });
+    if (hookMeta.is_noise) {
+      reasons.push(hookMeta.noise_reason || 'L0_NOISE');
+    }
+
     if (reasons.length > 0) {
       quarantine['02_lowfan_high_slr_bench'].push({
         note_id: r.note_id,
@@ -218,7 +225,6 @@ export function auditInbox({ fuxiRoot, date, verticalConfig, inboxDirOverride = 
         ? 'viral_explosion'
         : 'high_save_evergreen';
 
-    const qText = String(r.hot_comment_question || '').trim();
     const hasRealComments =
       Boolean(qText) &&
       (
@@ -236,6 +242,12 @@ export function auditInbox({ fuxiRoot, date, verticalConfig, inboxDirOverride = 
       ...(fakeNumericUrlStripped ? { fake_numeric_url_stripped: true } : {}),
       source_board: r.source_board,
       traffic_track: trafficTrack,
+      hook_meta: {
+        tier: hookMeta.tier,
+        pattern_family: hookMeta.pattern_family,
+        mechanism_domains: hookMeta.mechanism_domains,
+        mentioned_brands: hookMeta.mentioned_brands,
+      },
       title,
       author_name: author,
       follower_count: fans,
@@ -245,6 +257,19 @@ export function auditInbox({ fuxiRoot, date, verticalConfig, inboxDirOverride = 
       shares,
       slr,
       is_paid_promo: String(r.is_paid_promo || '').toLowerCase() === 'yes',
+      ...(r.business_note !== undefined && String(r.business_note).trim() !== ''
+        ? { business_note: ['true', 'yes', '1'].includes(String(r.business_note).trim().toLowerCase()) }
+        : {}),
+      ...(r.cooperate_bind ? { cooperate_bind: String(r.cooperate_bind).trim() } : {}),
+      ...(r.user_type !== undefined && String(r.user_type).trim() !== ''
+        ? { user_type: parseNum(r.user_type) }
+        : {}),
+      ...(r.author_biz_rate !== undefined && String(r.author_biz_rate).trim() !== ''
+        ? { author_biz_rate: parseNum(r.author_biz_rate) }
+        : {}),
+      ...(r.note_desc || r.desc ? { note_desc: String(r.note_desc || r.desc).trim() } : {}),
+      ...(r.cover_image_url ? { cover_image_url: String(r.cover_image_url).trim() } : {}),
+      ...(r.brand_names ? { brand_names: String(r.brand_names).trim() } : {}),
       inferred_template: r.inferred_template || 'T10',
       sku_anchor: skuAnchor,
       cover_hook_pattern: r.cover_hook_pattern || '',
@@ -310,7 +335,18 @@ export function auditInbox({ fuxiRoot, date, verticalConfig, inboxDirOverride = 
     if (!title) reasons.push('missing_breakout_title');
     if (verticalConfig.RE_CELEB_OR_PROMO.test(title)) reasons.push('lottery_or_promo_post');
     // Under 唯爆论, DO NOT drop high-traffic low-SLR explosions like 金三米 (57,000 likes, SLR 0.0909)!
-    if (slr !== null && slr < 0.25 && (likes ?? 0) < 1000) reasons.push('hollow_low_traffic_slr_lt_0_25');
+    // Also exempt legitimate negative_control rows (WCM <= 0.7) so anti-survivorship baselines stay intact.
+    const isNegControl = r.post_polarity === 'negative_control' || (wcm !== null && wcm <= 0.7);
+    if (slr !== null && slr < 0.25 && (likes ?? 0) < 1000 && !isNegControl) reasons.push('hollow_low_traffic_slr_lt_0_25');
+
+    const compHookMeta = classifyHookTransferability({
+      title,
+      hot_comment_question: r.hot_comment_question || '',
+      replicable_angle: r.replicable_angle || '',
+    });
+    if (compHookMeta.is_noise && !isNegControl) {
+      reasons.push(compHookMeta.noise_reason || 'L0_NOISE');
+    }
 
     if (reasons.length > 0) {
       quarantine['03_competitor_matrix_radar'].push({
@@ -334,6 +370,12 @@ export function auditInbox({ fuxiRoot, date, verticalConfig, inboxDirOverride = 
       archetype: r.archetype,
       fans: parseNum(r.fans),
       traffic_track: trafficTrack,
+      hook_meta: {
+        tier: compHookMeta.tier,
+        pattern_family: compHookMeta.pattern_family,
+        mechanism_domains: compHookMeta.mechanism_domains,
+        mentioned_brands: compHookMeta.mentioned_brands,
+      },
       post_polarity: r.post_polarity || (wcm !== null ? (wcm >= 2 ? 'breakout' : wcm <= 0.7 ? 'negative_control' : 'baseline') : 'unknown'),
       recent_breakout_title: title,
       recent_breakout_likes: likes,
@@ -345,6 +387,21 @@ export function auditInbox({ fuxiRoot, date, verticalConfig, inboxDirOverride = 
       dominant_template: r.dominant_template || 'T10',
       sequel_fatigue_warning: r.sequel_fatigue_warning || 'low',
       replicable_angle: r.replicable_angle || '',
+      ...(r.is_paid_promo ? { is_paid_promo: String(r.is_paid_promo).toLowerCase() === 'yes' } : {}),
+      ...(r.business_note !== undefined && String(r.business_note).trim() !== ''
+        ? { business_note: ['true', 'yes', '1'].includes(String(r.business_note).trim().toLowerCase()) }
+        : {}),
+      ...(r.cooperate_bind ? { cooperate_bind: String(r.cooperate_bind).trim() } : {}),
+      ...(r.brand_names ? { brand_names: String(r.brand_names).trim() } : {}),
+      ...(r.user_type !== undefined && String(r.user_type).trim() !== ''
+        ? { user_type: parseNum(r.user_type) }
+        : {}),
+      ...(r.author_biz_rate !== undefined && String(r.author_biz_rate).trim() !== ''
+        ? { author_biz_rate: parseNum(r.author_biz_rate) }
+        : {}),
+      ...(r.cover_image_url ? { cover_image_url: String(r.cover_image_url).trim() } : {}),
+      ...(r.hot_comment_question ? { hot_comment_question: String(r.hot_comment_question).trim() } : {}),
+      ...(r.note_desc || r.desc ? { note_desc: String(r.note_desc || r.desc).trim() } : {}),
     });
   }
 
@@ -394,6 +451,10 @@ export function auditInbox({ fuxiRoot, date, verticalConfig, inboxDirOverride = 
       local_asset_status: r.local_asset_status || 'missing',
     });
   }
+
+  // ---------- 04b Eligible Skincare Actions (projected from Library 1B) ----------
+  const actions04bPath = path.join(inboxDir, '04b_eligible_actions.json');
+  const eligibleActions = fs.existsSync(actions04bPath) ? readJson(actions04bPath, []) : [];
 
   // ---------- 05 Post-Publish Feedback ----------
   const t05 = readCsv('05_post_publish_feedback_qa.csv');
@@ -468,6 +529,7 @@ export function auditInbox({ fuxiRoot, date, verticalConfig, inboxDirOverride = 
         verifiedRealSkuCount: verifiedSkuCount,
         versionControversyCount,
         genericPendingSkuCount: skus.filter((s) => s.evidence_tier === 'generic_pending').length,
+        eligibleActionsCount: Array.isArray(eligibleActions) ? eligibleActions.length : 0,
       },
       '05_post_publish_feedback_qa': {
         light: liveFeedback.length === 0 ? 'GREEN_EXAMPLE_ONLY' : 'GREEN',
@@ -488,6 +550,7 @@ export function auditInbox({ fuxiRoot, date, verticalConfig, inboxDirOverride = 
     benchmarks,
     competitors,
     skus,
+    ...(Array.isArray(eligibleActions) && eligibleActions.length > 0 ? { eligibleActions } : {}),
     liveFeedback,
   };
 

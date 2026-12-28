@@ -430,13 +430,16 @@ describe('Stage 0: track pooling, automatic synthesis & 12-gate QA self-repair',
     for (const brief of synth.briefs) {
       const shape = validateTopicBriefShape(brief, { requireStage0Fields: true });
       assert.equal(shape.ok, true, shape.errors.join('; '));
-      assert.ok(['P0', 'P1', 'P2'].includes(brief.priority));
-      assert.ok(['complete', 'partial', 'missing'].includes(brief.asset_completeness));
-      assert.equal(brief.effective_keywords.length, 6);
-      assert.notEqual(brief.ad_risk_level, 'hard_ad_rejected');
+      assert.equal(brief.schema_version, '3.0');
+      assert.ok(['P0', 'P1', 'P2'].includes(brief.production.priority));
+      assert.equal(brief.production.effective_keywords.length, 6);
+      assert.notEqual(brief.audit_meta.ad_risk.level, 'hard_ad_rejected');
+      assert.equal('asset_completeness' in brief, false);
+      assert.equal('recommended_skin_id' in brief, false);
+      assert.equal('recommended_template' in brief, false);
     }
 
-    // Verify outbox rendering preserves Stage 0 fields cleanly
+    // Verify outbox rendering outputs pure v3.0 5-block fields cleanly
     const rendered = await renderOutbox({
       fuxiRoot: tmp,
       date: '2026-12-26',
@@ -448,12 +451,18 @@ describe('Stage 0: track pooling, automatic synthesis & 12-gate QA self-repair',
       verticalConfig: VERTICAL_CONFIG,
     });
     const outJson = JSON.parse(fs.readFileSync(path.join(rendered.outDir, 'topics-briefs.json'), 'utf8'));
-    assert.equal(outJson.briefs[0].track_id, 'oily_acne');
-    assert.ok(outJson.briefs[0].priority);
+    assert.equal(outJson.schema_version, '3.0');
+    assert.equal(outJson.briefs[0].production.track_id, 'oily_acne');
+    assert.ok(outJson.briefs[0].production.priority);
     const outCsv = parseCSV(fs.readFileSync(path.join(rendered.outDir, 'topics-briefs.csv'), 'utf8'));
     assert.ok(outCsv.headers.includes('track_id'));
-    assert.ok(outCsv.headers.includes('asset_completeness'));
+    assert.ok(outCsv.headers.includes('content_archetype'));
+    assert.ok(outCsv.headers.includes('interaction_goal'));
+    assert.ok(outCsv.headers.includes('must_show_entities'));
     assert.ok(outCsv.headers.includes('ad_risk_level'));
+    assert.equal(outCsv.headers.includes('asset_completeness'), false);
+    assert.equal(outCsv.headers.includes('recommended_skin_id'), false);
+    assert.equal(outCsv.headers.includes('recommended_template'), false);
     fs.rmSync(tmp, { recursive: true, force: true });
   });
 
@@ -480,7 +489,7 @@ describe('Stage 0: track pooling, automatic synthesis & 12-gate QA self-repair',
       mode: 'deterministic',
     });
 
-    // Case A: LLM fails attempt 0 (T10 + medical ban word + slide script) and fixes on attempt 1
+    // Case A: LLM fails attempt 0 (layout leak + medical ban word + slide script) and fixes on attempt 1
     let seenFeedbackOnRetry = false;
     const retryRes = await synthesizeWithLlm({
       opportunityPack: oppPack,
@@ -493,8 +502,8 @@ describe('Stage 0: track pooling, automatic synthesis & 12-gate QA self-repair',
       llmFetcher: async (reqBody, attempt) => {
         if (attempt === 0) {
           const broken = JSON.parse(JSON.stringify(cleanSynth.briefs));
-          broken[0].recommended_template = 'T10';
-          broken[0].core_thesis = 'P1→P2先写痛点再三天祛斑彻底根治';
+          broken[0].topic_and_hook.ctr_hook.core_hook = '芝士黑底横幅';
+          broken[0].topic_and_hook.core_thesis = 'P1→P2先写痛点再三天祛斑彻底根治';
           return { choices: [{ message: { content: JSON.stringify({ briefs: broken }) } }] };
         }
         const userPayload = JSON.parse(reqBody.messages[1].content);
@@ -518,11 +527,11 @@ describe('Stage 0: track pooling, automatic synthesis & 12-gate QA self-repair',
       autoRepairFallback: true,
       llmFetcher: async () => {
         const broken = JSON.parse(JSON.stringify(cleanSynth.briefs));
-        broken[0].recommended_template = 'T10';
-        broken[0].ad_risk_level = 'hard_ad_rejected';
-        broken[1].primary_sku_id = broken[2].primary_sku_id;
-        broken[1].core_thesis = 'P1→P2写死文案且彻底根治';
-        broken[1].ammo_pack.verified_pain_points = ['【品类通用·待SKU巡检】无效'];
+        broken[0].topic_and_hook.ctr_hook.core_hook = '芝士黑底横幅';
+        broken[0].audit_meta.ad_risk.level = 'hard_ad_rejected';
+        broken[1].product_and_ammo.primary_sku.sku_id = broken[2].product_and_ammo.primary_sku.sku_id;
+        broken[1].topic_and_hook.core_thesis = 'P1→P2写死文案且彻底根治';
+        broken[1].product_and_ammo.ammo_pack.verified_pain_points = ['【品类通用·待SKU巡检】无效'];
         return { choices: [{ message: { content: JSON.stringify({ briefs: broken }) } }] };
       },
     });
@@ -539,6 +548,7 @@ describe('Stage 0: track pooling, automatic synthesis & 12-gate QA self-repair',
       cleanedSignals: sig,
       verticalConfig: VERTICAL_CONFIG,
       date: '2026-12-25',
+      allowLegacyV2: true,
     });
     assert.equal(report.allPassed, true);
     assert.equal(report.passedGates, 12);
@@ -638,8 +648,8 @@ describe('Stage 0: track pooling, automatic synthesis & 12-gate QA self-repair',
     assert.equal(synth.report.allPassed, true, JSON.stringify(synth.report.gates.filter((g) => !g.pass)));
     assert.equal(synth.briefs.length, 6);
     for (const brief of synth.briefs) {
-      assert.equal(brief.track_id, 'ingredient_nerd');
-      assert.deepEqual(brief.effective_keywords, []);
+      assert.equal(brief.production.track_id, 'ingredient_nerd');
+      assert.deepEqual(brief.production.effective_keywords, []);
       assert.equal(validateTopicBriefShape(brief, { requireStage0Fields: true }).ok, true);
     }
   });

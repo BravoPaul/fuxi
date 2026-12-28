@@ -1,0 +1,354 @@
+{
+  "01_hotwords_and_sweetspot": [
+    {
+      "keyword": "变美",
+      "source_board": "hotwords_board",
+      "reason": "missed_noise_semantic_rule",
+      "original_noise_flag": ""
+    },
+    {
+      "keyword": "变美小",
+      "source_board": "hotwords_board",
+      "reason": "missed_noise_semantic_rule",
+      "original_noise_flag": ""
+    },
+    {
+      "keyword": "逆袭变美",
+      "source_board": "hotwords_board",
+      "reason": "missed_noise_semantic_rule",
+      "original_noise_flag": ""
+    },
+    {
+      "keyword": "冷门",
+      "source_board": "hotwords_board",
+      "reason": "missed_noise_semantic_rule",
+      "original_noise_flag": ""
+    },
+    {
+      "keyword": "变美小技巧",
+      "source_board": "hotwords_board",
+      "reason": "missed_noise_semantic_rule",
+      "original_noise_flag": ""
+    },
+    {
+      "keyword": "田栩宁",
+      "source_board": "hotwords_board",
+      "reason": "missed_noise_semantic_rule",
+      "original_noise_flag": ""
+    },
+    {
+      "keyword": "清晰",
+      "source_board": "hotwords_board",
+      "reason": "low_skincare_share_lt20",
+      "original_noise_flag": ""
+    },
+    {
+      "keyword": "护肤智商税拔草",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=1;sv_total=2;top5_likes=7;lowfan_cnt=0"
+    },
+    {
+      "keyword": "贵妇面霜真心话",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=3;sv_total=6;top5_likes=254;lowfan_cnt=0"
+    },
+    {
+      "keyword": "TO烟酰胺搓泥",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=7;sv_total=49;top5_likes=4388;lowfan_cnt=0"
+    },
+    {
+      "keyword": "杏仁酸刷酸脱皮",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=19;sv_total=21;top5_likes=2057;lowfan_cnt=0"
+    },
+    {
+      "keyword": "A醇和酸怎么叠",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=2;sv_total=4;top5_likes=649;lowfan_cnt=0"
+    },
+    {
+      "keyword": "脂皮面霜推荐",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=100;sv_total=311;top5_likes=7036;lowfan_cnt=3"
+    },
+    {
+      "keyword": "智妍面霜用法",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=22;sv_total=59;top5_likes=254;lowfan_cnt=0"
+    },
+    {
+      "keyword": "小棕瓶干皮实测",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=0;sv_total=3;top5_likes=1050;lowfan_cnt=0"
+    },
+    {
+      "keyword": "源力2.0和3.0",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=672;sv_total=3;top5_likes=1006;lowfan_cnt=0"
+    },
+    {
+      "keyword": "可复美敷料怎么选",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=2;sv_total=3;top5_likes=143;lowfan_cnt=0"
+    },
+    {
+      "keyword": "珂润面霜闷痘",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=26;sv_total=25;top5_likes=3939;lowfan_cnt=0"
+    },
+    {
+      "keyword": "至本面霜油敏皮",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=11;sv_total=16;top5_likes=2662;lowfan_cnt=1"
+    },
+    {
+      "keyword": "双抗3.0和4代",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=29;sv_total=1;top5_likes=17;lowfan_cnt=0"
+    },
+    {
+      "keyword": "珀莱雅早C晚A套组",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=4;sv_total=7;top5_likes=176;lowfan_cnt=0"
+    },
+    {
+      "keyword": "露得清A醇爆皮",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=12;sv_total=17;top5_likes=3544;lowfan_cnt=0"
+    },
+    {
+      "keyword": "珀莱雅红宝石3.0",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=498;sv_total=28;top5_likes=2024;lowfan_cnt=0"
+    },
+    {
+      "keyword": "OLAY超红瓶搓泥",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=11;sv_total=19;top5_likes=5271;lowfan_cnt=0"
+    },
+    {
+      "keyword": "理肤泉B5厚敷闷痘",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=46;sv_total=48;top5_likes=5614;lowfan_cnt=1"
+    },
+    {
+      "keyword": "开春去黄美白提亮",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=14;sv_total=19;top5_likes=1958;lowfan_cnt=0"
+    }
+  ],
+  "02_lowfan_high_slr_bench": [
+    {
+      "note_id": "6b2a413f000000001401a7c0",
+      "source_board": "searchV2_COMMENTS_7D",
+      "title": "求助 瑷尔博士总部要怎么联系",
+      "author_name": "✨朴尔白✨",
+      "slr": 0.045,
+      "reasons": [
+        "low_traction_low_slr"
+      ]
+    },
+    {
+      "note_id": "6b2ca135000000000401af14",
+      "source_board": "searchV2_COMMENTS_7D",
+      "title": "瑷尔博士见面会 现场和言论都要兜底",
+      "author_name": "毒舌老文",
+      "slr": 0.032,
+      "reasons": [
+        "low_traction_low_slr"
+      ]
+    }
+  ],
+  "03_competitor_matrix_radar": [],
+  "04_sku_heat_and_painpoints": [
+    {
+      "sku_id": "bioderma_sensibio_h2o",
+      "brand": "贝德玛",
+      "product_name": "舒妍多效洁肤液（粉水）",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "vaseline_jelly",
+      "brand": "凡士林",
+      "product_name": "经典修护晶冻",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "kans_377_ampoule",
+      "brand": "韩束",
+      "product_name": "377亮白棒美白次抛精华",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "guyu_glow_toner",
+      "brand": "谷雨",
+      "product_name": "光感修护爽肤水（光感水）",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "uniskin_smile_eye",
+      "brand": "优时颜",
+      "product_name": "第2代微笑眼霜",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "anua_heartleaf_toner",
+      "brand": "ANUA",
+      "product_name": "鱼腥草77%舒缓爽肤水",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "abib_heartleaf_mask",
+      "brand": "Abib",
+      "product_name": "鱼腥草弱酸性贴片面膜",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "roundlab_dokdo_toner",
+      "brand": "Round Lab",
+      "product_name": "独岛白桦树保湿爽肤水",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "skinceuticals_ce",
+      "brand": "修丽可",
+      "product_name": "CE经典抗氧精华",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "skinceuticals_ha",
+      "brand": "修丽可",
+      "product_name": "紫米精华",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "lrp_b5_plus",
+      "brand": "理肤泉",
+      "product_name": "B5+多效修复霜",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "winona_cream",
+      "brand": "薇诺娜",
+      "product_name": "舒敏保湿特护霜",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "biohyalux_gauze",
+      "brand": "润百颜",
+      "product_name": "白纱布次抛 4.0",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "to_aha_bha",
+      "brand": "The Ordinary",
+      "product_name": "30%果酸+2%水杨酸面膜（血面膜）",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "to_caffeine",
+      "brand": "The Ordinary",
+      "product_name": "5%咖啡因眼精华",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "to_b5_ha",
+      "brand": "The Ordinary",
+      "product_name": "2%玻尿酸+B5精华",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "cerave_cream",
+      "brand": "适乐肤",
+      "product_name": "C霜修护润肤霜",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "cerave_pm",
+      "brand": "适乐肤",
+      "product_name": "PM夜间修护乳",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "cerave_sa_cleanser",
+      "brand": "适乐肤",
+      "product_name": "水杨酸焕肤净颜洁面啫喱",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "cerave_hydrating",
+      "brand": "适乐肤",
+      "product_name": "温和保湿洁面乳",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "cerave_resurfacing",
+      "brand": "适乐肤",
+      "product_name": "A醇蓝瓶焕肤精华",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "neutrogena_purple_tube",
+      "brand": "露得清",
+      "product_name": "小紫管焕采晚霜",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "neutrogena_night",
+      "brand": "露得清",
+      "product_name": "银瓶按压A醇晚霜",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "origins_mushroom_toner",
+      "brand": "悦木之源",
+      "product_name": "灵芝焕能好底子精华水（菌菇水）",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "cpb_uv_cream",
+      "brand": "CPB肌肤之钥",
+      "product_name": "御龄防晒乳霜 SPF50+",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "shiseido_vital_lotion",
+      "brand": "资生堂",
+      "product_name": "悦薇珀翡紧颜亮肤乳",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "bufang_caffeine_eye",
+      "brand": "毕生之研",
+      "product_name": "早安咖啡因眼霜",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "biohyalux_gauze_3",
+      "brand": "润百颜",
+      "product_name": "白纱布次抛 3.0",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    }
+  ],
+  "05_post_publish_feedback_qa": []
+}

@@ -1,0 +1,105 @@
+{
+  "dispatchDate": "2026-12-28",
+  "mode": "C-Plan Supervisor (0-token Cloud Huitun + <=10 residential XHS P0 supplement)",
+  "channel": "Muse Agent",
+  "budgetRule": "严禁 Muse 自己用 GUI 大模型逐条点击灰豚！所有灰豚采集统一走火山云 /root/apps/fuxi/scripts/fuxi-ops.sh（0 Token）。",
+  "sla": "当日早班 07:40 后巡检云端状态，仅对 P0 入围 ≤8–10 条原帖在住宅网轻补小红书细节",
+  "cloudOpsCommands": {
+    "status": "/root/apps/fuxi/scripts/fuxi-ops.sh status",
+    "health": "/root/apps/fuxi/scripts/fuxi-ops.sh health",
+    "harvestMorning": "/root/apps/fuxi/scripts/fuxi-ops.sh harvest morning --date 2026-12-28",
+    "harvestNight": "/root/apps/fuxi/scripts/fuxi-ops.sh harvest night --date 2026-12-28",
+    "ingest": "/root/apps/fuxi/scripts/fuxi-ops.sh ingest --date 2026-12-28",
+    "runDaily": "/root/apps/fuxi/scripts/fuxi-ops.sh run-daily --date 2026-12-28",
+    "publish": "/root/apps/fuxi/scripts/fuxi-ops.sh publish --date 2026-12-28"
+  },
+  "bloggerHomepageChecks": [
+    {
+      "blogger_id": "c-ob-1798010707533-733921f1",
+      "name": "梨的护肤日常",
+      "xhs_account_id": "https://xhslink.com/o/4volsnwrrk5",
+      "archived_notes": 68,
+      "fans": 3656,
+      "needs": [
+        "核验xhsUserId与昵称(防同名误配)"
+      ]
+    },
+    {
+      "blogger_id": "c-ob-1798027708489-98417ec6",
+      "name": "静静",
+      "xhs_account_id": "https://xhslink.com/o/6wJbSYElu58",
+      "archived_notes": 0,
+      "fans": null,
+      "needs": [
+        "全量历史笔记+赞藏评",
+        "实时粉丝数",
+        "核验xhsUserId与昵称(防同名误配)"
+      ]
+    },
+    {
+      "blogger_id": "c-ob-1798111776665-b61ffee2",
+      "name": "陆恒",
+      "xhs_account_id": "https://xhslink.com/o/8yeEv07aHnX",
+      "archived_notes": 0,
+      "fans": null,
+      "needs": [
+        "全量历史笔记+赞藏评",
+        "实时粉丝数",
+        "核验xhsUserId与昵称(防同名误配)"
+      ]
+    }
+  ],
+  "huitunDualWordProbesSample": [
+    "达尔肤杏仁酸浓度",
+    "修丽可色修退红",
+    "韩国oliveyoung护肤",
+    "逐本卸妆油乳化",
+    "果酸水去黑头",
+    "油橄榄精华退红",
+    "百元成分替代",
+    "敏肌温和刷酸",
+    "平价精华红黑榜",
+    "水杨酸壬二酸搭配",
+    "干敏皮精简护肤",
+    "林清轩山茶花油",
+    "油皮控油水乳",
+    "闭口粉刺清理",
+    "油痘肌护肤",
+    "控油去闭口",
+    "刷酸不翻车",
+    "依克多因修护精华",
+    "修丽可CE搭配",
+    "玻色因面霜对比",
+    "传明酸精华怎么选",
+    "脂溢性皮炎日常",
+    "脸颊退红维稳",
+    "精简洗护避坑"
+  ],
+  "residentialXhsP0Queue": [
+    {
+      "ev_id": "EV-02-002",
+      "note_id": "6b2a8782000000000d033404",
+      "title": "原来自己涂护手霜的习惯是错误的",
+      "likes": 4591,
+      "slr": 0.349,
+      "note_url": "https://www.xiaohongshu.com/discovery/item/6b2a8782000000000d033404?xsec_token=FB_TcK-a-8lcFjQycd8fxOdQbNyMXiilBKXfwgVG3G190=&xsec_source=pc_feed"
+    }
+  ],
+  "competitorRadarTasks": {
+    "captureNegativeControls": false,
+    "rule": "每个对标号除近期跑赢帖外，同步补录 1 条近期低位帖（WCM <= 0.7 或近10篇最低），标 post_polarity=negative_control",
+    "priorityBloggers": [
+      "dee",
+      "梨的护肤日常",
+      "炸毛贵妃",
+      "欣鸽不鸽（成分勤更版",
+      "阿宝读博中",
+      "比格是个成分党（护肤版）",
+      "安娜anna",
+      "阿泥捏Ani",
+      "粉粉佩奇"
+    ]
+  },
+  "paidVendorEnabled": false,
+  "outputTarget": "data/inbox/2026-12-28/01..04_*.csv"
+}

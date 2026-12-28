@@ -1,0 +1,222 @@
+{
+  "schema_version": "1.0.0",
+  "exported_at": "2026-12-26T11:36:09.866Z",
+  "source": "showme",
+  "org_id": "org-1797766884220-98aa582b",
+  "track_groups": [
+    {
+      "track_id": "ingredient_nerd",
+      "name": "成分党",
+      "group_public_keywords": [],
+      "compliance_profile": "skincare_ingredient_rational",
+      "status": "active"
+    },
+    {
+      "track_id": "oily_acne",
+      "name": "油痘肌",
+      "group_public_keywords": [
+        "油痘肌护肤",
+        "控油去闭口",
+        "刷酸不翻车"
+      ],
+      "compliance_profile": "skincare_active_acid",
+      "status": "active"
+    },
+    {
+      "track_id": "dry_skin",
+      "name": "干皮",
+      "group_public_keywords": [
+        "干皮保湿面霜",
+        "秋冬起皮卡粉",
+        "以油养肤"
+      ],
+      "compliance_profile": "skincare_dry_moisturize",
+      "status": "active"
+    },
+    {
+      "track_id": "antiaging",
+      "name": "抗衰",
+      "group_public_keywords": [
+        "25岁初抗老",
+        "早C晚A进阶",
+        "淡纹紧致面霜"
+      ],
+      "compliance_profile": "skincare_antiaging",
+      "status": "active"
+    },
+    {
+      "track_id": "luxury_skincare",
+      "name": "贵妇",
+      "group_public_keywords": [
+        "贵妇面霜实测",
+        "大牌抗老空瓶",
+        "高端护肤避坑"
+      ],
+      "compliance_profile": "skincare_luxury_review",
+      "status": "active"
+    },
+    {
+      "track_id": "fat_loss",
+      "name": "减脂",
+      "group_public_keywords": [
+        "健康减脂期饮食",
+        "掉秤不掉肌肉",
+        "大基数减脂避坑"
+      ],
+      "compliance_profile": "wellness_fat_loss",
+      "status": "active"
+    },
+    {
+      "track_id": "wellness_internal",
+      "name": "大健康内调",
+      "group_public_keywords": [
+        "内调抗氧补剂",
+        "鱼油怎么选不踩雷",
+        "熬夜内调攻略"
+      ],
+      "compliance_profile": "wellness_internal_supplement",
+      "status": "reserved"
+    }
+  ],
+  "account_profiles": [
+    {
+      "account_id": "c-ob-1797862535617-00ebfd6a",
+      "blogger_id": "c-ob-1797862535617-00ebfd6a",
+      "name": "成分党馒馒子",
+      "xhs_handle": "@成分党馒馒子",
+      "org_id": "org-1797766884220-98aa582b",
+      "operator_id": "op_manmanzi",
+      "account_tier": "L1_REAL_OLD_ACCOUNT",
+      "track_id": "ingredient_nerd",
+      "group_public_keywords": [],
+      "account_unique_keywords": [],
+      "effective_keywords": [],
+      "benchmark_accounts": [
+        {
+          "id": "bm-mxxd0mig",
+          "nickname": "钮祜禄芝士（护肤成分版",
+          "handle": "@钮祜禄芝士（护肤成分版",
+          "xhs_user_id": "64d4c1e7000000000102cf14",
+          "weight": 0.5,
+          "style_note": ""
+        },
+        {
+          "id": "bm_1797991342350_afwg",
+          "nickname": "懂成分的甄嬛（活人版）",
+          "handle": "@懂成分的甄嬛（活人版）",
+          "xhs_user_id": "633e364600000000180289e0",
+          "weight": 0.5,
+          "style_note": ""
+        }
+      ],
+      "locked_skins": [
+        {
+          "skin_id": "skin_ingredient_nerd_real_photo",
+          "native_skin_type": "real_photo_minimal",
+          "name": "纯实拍极简封面",
+          "learned_from": "@钮祜禄芝士（护肤成分版",
+          "cover_mode": "real_photo_zero_text",
+          "font_family": "none",
+          "max_cover_elements": 0
+        },
+        {
+          "skin_id": "skin_ingredient_nerd_bottle_hero",
+          "native_skin_type": "light_bottle_hero",
+          "name": "浅底大瓶主视觉",
+          "learned_from": "@懂成分的甄嬛（活人版）",
+          "cover_mode": "light_solid_large_bottles",
+          "font_family": "PingFang-SC-Semibold",
+          "max_cover_elements": 3
+        },
+        {
+          "skin_id": "skin_ingredient_nerd_white_table",
+          "native_skin_type": "minimal_white_table",
+          "name": "极简白底表格清单",
+          "learned_from": "@钮祜禄芝士（护肤成分版",
+          "cover_mode": "minimal_white_table",
+          "font_family": "NotoSansSC-Medium",
+          "max_cover_elements": 3
+        }
+      ],
+      "hard_boundaries": [
+        "不露脸出镜",
+        "仅居家桌面/手背实拍",
+        "禁用黑底红条"
+      ],
+      "monthly_review_due": "2027-01-25"
+    },
+    {
+      "account_id": "c-ob-1798027708489-98417ec6",
+      "blogger_id": "c-ob-1798027708489-98417ec6",
+      "name": "静静",
+      "xhs_handle": "@静静",
+      "org_id": "org-1797766884220-98aa582b",
+      "operator_id": "op_manmanzi",
+      "account_tier": "L1_REAL_OLD_ACCOUNT",
+      "track_id": "ingredient_nerd",
+      "group_public_keywords": [],
+      "account_unique_keywords": [],
+      "effective_keywords": [],
+      "benchmark_accounts": [
+        {
+          "id": "bm_1798027747832_70qc",
+          "nickname": "比格是个成分党（护肤版）",
+          "handle": "@比格是个成分党（护肤版）",
+          "xhs_user_id": "68973dda000000002800cdaf",
+          "weight": 0.33,
+          "style_note": ""
+        },
+        {
+          "id": "bm_1798027751536_w1ut",
+          "nickname": "懂成分的甄嬛（活人版）",
+          "handle": "@懂成分的甄嬛（活人版）",
+          "xhs_user_id": "633e364600000000180289e0",
+          "weight": 0.33,
+          "style_note": ""
+        },
+        {
+          "id": "bm_1798027752746_yp0v",
+          "nickname": "摸鱼的Ep",
+          "handle": "@摸鱼的Ep",
+          "xhs_user_id": "64b792c6000000001403d31d",
+          "weight": 0.33,
+          "style_note": ""
+        }
+      ],
+      "locked_skins": [
+        {
+          "skin_id": "skin_ingredient_nerd_real_photo",
+          "native_skin_type": "real_photo_minimal",
+          "name": "纯实拍极简封面",
+          "learned_from": "@比格是个成分党（护肤版）",
+          "cover_mode": "real_photo_zero_text",
+          "font_family": "none",
+          "max_cover_elements": 0
+        },
+        {
+          "skin_id": "skin_ingredient_nerd_bottle_hero",
+          "native_skin_type": "light_bottle_hero",
+          "name": "浅底大瓶主视觉",
+          "learned_from": "@懂成分的甄嬛（活人版）",
+          "cover_mode": "light_solid_large_bottles",
+          "font_family": "PingFang-SC-Semibold",
+          "max_cover_elements": 3
+        },
+        {
+          "skin_id": "skin_ingredient_nerd_white_table",
+          "native_skin_type": "minimal_white_table",
+          "name": "极简白底表格清单",
+          "learned_from": "@摸鱼的Ep",
+          "cover_mode": "minimal_white_table",
+          "font_family": "NotoSansSC-Medium",
+          "max_cover_elements": 3
+        }
+      ],
+      "hard_boundaries": [
+        "不露脸拍摄/出镜",
+        "仅居家/桌面场景，不拍门店或外部场地"
+      ],
+      "monthly_review_due": "2027-01-25"
+    }
+  ]
+}

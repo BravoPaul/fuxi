@@ -1,0 +1,91 @@
+{
+  "auditedAt": "2026-12-28T04:08:27.205Z",
+  "date": "2026-12-28",
+  "schema01Detected": "v2.1_split_counts",
+  "tables": {
+    "01_hotwords_and_sweetspot": {
+      "light": "YELLOW",
+      "rawRows": 168,
+      "cleanHotwords": 97,
+      "treatmentProbes": 68,
+      "controlProbes": 0,
+      "sweetSpotValidCount": 19,
+      "sweetSpotRateOnValidTreatment": 0.38,
+      "mismatchQuarantinedCount": 18,
+      "missedNoiseAutoFlagged": 2,
+      "correctedFalsePositives": 0,
+      "quarantinedTotal": 21
+    },
+    "02_lowfan_high_slr_bench": {
+      "light": "YELLOW",
+      "rawRows": 23,
+      "cleanVerifiedBenchmarks": 18,
+      "viralExplosionTrackCount": 7,
+      "highSaveEvergreenTrackCount": 11,
+      "realHuitunCommentCount": 16,
+      "pendingCommentCount": 2,
+      "quarantinedTotal": 5
+    },
+    "03_competitor_matrix_radar": {
+      "light": "GREEN",
+      "rawRows": 28,
+      "cleanCompetitors": 25,
+      "pureTrafficExplosionCount": 0,
+      "wcmDerivedCount": 0,
+      "negativeControlsCount": 8,
+      "survivorshipBiasWarning": false,
+      "quarantinedTotal": 3
+    },
+    "04_sku_heat_and_painpoints": {
+      "light": "YELLOW",
+      "rawRows": 100,
+      "verifiedRealSkuCount": 97,
+      "versionControversyCount": 40,
+      "genericPendingSkuCount": 3
+    },
+    "05_post_publish_feedback_qa": {
+      "light": "GREEN_EXAMPLE_ONLY",
+      "rawRows": 0,
+      "liveFeedbackRows": 0,
+      "exampleRowsQuarantined": 0
+    }
+  },
+  "adRiskSummary": {
+    "evaluatedAt": "2026-12-28T04:08:27.261Z",
+    "benchmarks": {
+      "total": 18,
+      "clean": 8,
+      "gray_zone": 9,
+      "hard_ad_rejected": 1
+    },
+    "competitors": {
+      "total": 25,
+      "clean": 25,
+      "gray_zone": 0,
+      "hard_ad_rejected": 0
+    },
+    "searchProbes": {
+      "total": 68,
+      "clean": 37,
+      "gray_zone": 19,
+      "hard_ad_rejected": 12
+    },
+    "bucketSummary": {
+      "benchmarks": {
+        "organic_replicable": 7,
+        "amateur_pain_mine": 1,
+        "commercial_shell_borrow": 9,
+        "hard_ad_rejected": 1,
+        "self_boosted_organic": 0
+      },
+      "competitors": {
+        "organic_replicable": 25,
+        "amateur_pain_mine": 0,
+        "commercial_shell_borrow": 0,
+        "hard_ad_rejected": 0,
+        "self_boosted_organic": 0
+      }
+    },
+    "sponsorBudgetRadarCount": 8
+  }
+}

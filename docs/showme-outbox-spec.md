@@ -14,6 +14,7 @@
 | **QA 门禁验收报告** | `/Users/kun/antigravity/fuxi/outbox/<YYYY-MM-DD>/qa-gate-report.json` |
 | **平铺导出 CSV（UTF-8 BOM）** | `/Users/kun/antigravity/fuxi/outbox/<YYYY-MM-DD>/topics-briefs.csv` |
 | **双 Sheet 审阅 Excel** | `/Users/kun/antigravity/fuxi/outbox/<YYYY-MM-DD>/00-全部选题一屏总矩阵-<YYYY-MM-DD>.xlsx` |
+| **AI 动态卡位词提案** | `/Users/kun/antigravity/fuxi/outbox/<YYYY-MM-DD>/dynamic-keywords-proposal.json` |
 | **当日审核总览 Markdown** | `/Users/kun/antigravity/fuxi/outbox/<YYYY-MM-DD>/00-组长审核总览.md` |
 | **分博主选题卡目录** | `/Users/kun/antigravity/fuxi/outbox/<YYYY-MM-DD>/bloggers/` |
 | **博主名册（可选只读）** | `/Users/kun/antigravity/fuxi/data/bloggers/roster.json` |
@@ -228,8 +229,38 @@
 
 ---
 
-## 5. 向后兼容约定
+## 5. V2 向后兼容新增字段（2026-12-27 升级）
+
+以下字段全部为**向后兼容增量追加**，不影响既有 `showme` 或 `hermes` 消费端读取：
+
+| 字段 | 类型 | 说明 |
+| :--- | :--- | :--- |
+| `track_id` | `string` | 赛道组 ID（如 `ingredient_nerd`、`oily_acne`） |
+| `priority` | `"P0" \| "P1" \| "P2"` | 排产优先级（供 `hermes` 切换正式态排产） |
+| `topic_slot_role` | `"positioning_anchor" \| "wild_viral_breakout" \| "commercial_shell_borrow"` | 7:3 槽位角色（主阵地卡位 / 野生追爆 / 高互动商单借壳） |
+| `ctr_trigger_type` | `string` | 封面点击触发型：`bottle_single_hero` / `bottle_pk_or_grid` / `qa_or_myth_bust` / `real_step_or_pain_demo` / `pure_text_debate` |
+| `recommended_skin_id` | `string \| null` | 从该博主 `locked_skins` 中点选的最配皮肤 ID |
+| `recommended_cover_mode` | `string` | 对应皮肤的 `cover_mode` / `native_skin_type` |
+| `cover_ctr_hook` | `object` | `{ headline (6–12字), sub_hook, hero_visual_subject, translation_applied, source_cover_pattern }` |
+| `dynamic_keywords_used` | `string[]` | 本题吃到的 AI + 灰豚动态卡位词 |
+| `asset_completeness` | `"complete" \| "partial" \| "missing"` | 主 SKU 本地素材完备度 |
+| `ad_risk_level` | `"clean" \| "gray_zone"` | 反广风控等级（`hard_ad_rejected` 永不落入 `outbox`） |
+
+### 配套新文件 `dynamic-keywords-proposal.json`
+- 路径：`/Users/kun/antigravity/fuxi/outbox/<YYYY-MM-DD>/dynamic-keywords-proposal.json`
+- 用途：按月/按季给每位博主推荐 `4–6` 个基于灰豚实测甜区/热词/爆文痛点生成的动态卡位词（同时列出自动淘汰的过季词与定位冲突词），供运营在 `showme` 后台只做勾选留/删，无需人工空写关键词；**不会篡改** ShowMe 原始 `effective_keywords`。
+
+## 6. 向后兼容约定
 
 - `/Users/kun/antigravity/fuxi/outbox/<YYYY-MM-DD>/` 目录命名规则与核心文件名保持固定不变。
 - `topics-briefs.json` 后续如需扩展字段（例如新增 `priority` 等），只做增量追加，不改名、不删除以上已有字段。
+- Excel `00-全部选题一屏总矩阵-<YYYY-MM-DD>.xlsx` 保持 Sheet 1（10 列）与 Sheet 2（21 列）位置不变，并新增 Sheet 3 **`V2排班与封面钩子`**（12 列）。
 - `fuxi` 与下游 `showme` 仅通过文件系统只读扫描解耦，`showme` 无需修改 `fuxi` 目录内的任何文件。
+
+---
+
+## 7. v3.0 五区块双脑解耦契约（2026-12-27 起新批次生效）
+
+自 `v3.0` 起，`fuxi` 与 `hermes` 正式解耦为「纯内容与流量语义」五区块工单，彻底移除 `recommended_skin_id`、`recommended_cover_mode`、`recommended_template`、`asset_completeness`、`cover_ctr_hook` / `hero_visual_subject`。完整 TypeScript 类型、枚举与可空字段说明请见 [topic-brief-contract-v3.md](./topic-brief-contract-v3.md)。
+
+> 说明：`showme` 仓库本次暂不改动，未来启用时请直接按 `v3.0` 五区块契约接入。

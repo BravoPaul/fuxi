@@ -1,0 +1,233 @@
+{
+  "01_hotwords_and_sweetspot": [
+    {
+      "keyword": "NA",
+      "source_board": "hotwords_board",
+      "reason": "low_skincare_share_lt20",
+      "original_noise_flag": ""
+    },
+    {
+      "keyword": "Jeff",
+      "source_board": "hotwords_board",
+      "reason": "missed_noise_semantic_rule",
+      "original_noise_flag": ""
+    },
+    {
+      "keyword": "好用的",
+      "source_board": "hotwords_board",
+      "reason": "missed_noise_semantic_rule",
+      "original_noise_flag": ""
+    },
+    {
+      "keyword": "护肤智商税拔草",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=1;sv_total=2;top5_likes=7;lowfan_cnt=0"
+    },
+    {
+      "keyword": "贵妇面霜真心话",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=3;sv_total=5;top5_likes=243;lowfan_cnt=0"
+    },
+    {
+      "keyword": "TO烟酰胺搓泥",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=9;sv_total=51;top5_likes=4407;lowfan_cnt=0"
+    },
+    {
+      "keyword": "杏仁酸刷酸脱皮",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=16;sv_total=17;top5_likes=814;lowfan_cnt=0"
+    },
+    {
+      "keyword": "A醇和酸怎么叠",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=2;sv_total=4;top5_likes=649;lowfan_cnt=0"
+    },
+    {
+      "keyword": "脂皮面霜推荐",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=100;sv_total=314;top5_likes=13956;lowfan_cnt=2"
+    },
+    {
+      "keyword": "智妍面霜用法",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=21;sv_total=58;top5_likes=194;lowfan_cnt=0"
+    },
+    {
+      "keyword": "小棕瓶干皮实测",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=0;sv_total=3;top5_likes=1050;lowfan_cnt=0"
+    },
+    {
+      "keyword": "源力2.0和3.0",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=649;sv_total=3;top5_likes=1006;lowfan_cnt=0"
+    },
+    {
+      "keyword": "可复美敷料怎么选",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=2;sv_total=3;top5_likes=143;lowfan_cnt=0"
+    },
+    {
+      "keyword": "至本面霜油敏皮",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=11;sv_total=16;top5_likes=2675;lowfan_cnt=1"
+    },
+    {
+      "keyword": "双抗3.0和4代",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=28;sv_total=1;top5_likes=17;lowfan_cnt=0"
+    },
+    {
+      "keyword": "珀莱雅早C晚A套组",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=5;sv_total=8;top5_likes=176;lowfan_cnt=0"
+    },
+    {
+      "keyword": "露得清A醇爆皮",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=12;sv_total=17;top5_likes=3547;lowfan_cnt=0"
+    },
+    {
+      "keyword": "珀莱雅红宝石3.0",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=499;sv_total=27;top5_likes=2028;lowfan_cnt=0"
+    },
+    {
+      "keyword": "OLAY超红瓶搓泥",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=11;sv_total=19;top5_likes=5285;lowfan_cnt=0"
+    },
+    {
+      "keyword": "理肤泉B5厚敷闷痘",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=46;sv_total=49;top5_likes=5697;lowfan_cnt=1"
+    },
+    {
+      "keyword": "开春去黄美白提亮",
+      "source_board": "笔记搜索实测_CLOUD",
+      "reason": "header_list_mismatch_quarantined",
+      "note": "sr_noteNum=14;sv_total=19;top5_likes=1974;lowfan_cnt=0"
+    }
+  ],
+  "02_lowfan_high_slr_bench": [
+    {
+      "note_id": "6b2a332e000000000c00c0a1",
+      "source_board": "searchV2_W1_5W_7D",
+      "title": "冬天让哥帮忙擦身体乳",
+      "author_name": "酱酱.",
+      "slr": 0.214,
+      "reasons": [
+        "L0_NOISE: 泛情感/梦女梗/家庭日常非护肤干货帖"
+      ]
+    },
+    {
+      "note_id": "6b2b45aa0000000013007484",
+      "source_board": "searchV2_COMMENTS_7D",
+      "title": "三问瑷尔博士",
+      "author_name": "一又三分之二",
+      "slr": 0.077,
+      "reasons": [
+        "L0_NOISE: 明星代言人/饭圈公关争议（无真实护肤痛点）"
+      ]
+    },
+    {
+      "note_id": "6b2ca135000000000401af14",
+      "source_board": "searchV2_COMMENTS_7D",
+      "title": "瑷尔博士见面会 现场和言论都要兜底",
+      "author_name": "名牌优选笔记",
+      "slr": 0.023,
+      "reasons": [
+        "low_traction_low_slr",
+        "L0_NOISE: 明星代言人/饭圈公关争议（无真实护肤痛点）"
+      ]
+    },
+    {
+      "note_id": "6b2e3917000000000902fd58",
+      "source_board": "searchV2_COMMENTS_7D",
+      "title": "卸妆油换了一圈，最后留下这瓶油",
+      "author_name": "Julie爱养生",
+      "slr": null,
+      "reasons": [
+        "low_traction_low_slr"
+      ]
+    },
+    {
+      "note_id": "6b2a9bbb0000000006027c87",
+      "source_board": "searchV2_SAVES_7D",
+      "title": "存一些冬天哥帮忙擦身体乳的梦女梗",
+      "author_name": "半颗甜枝（吃🍚版）",
+      "slr": 0.305,
+      "reasons": [
+        "L0_NOISE: 泛情感/梦女梗/家庭日常非护肤干货帖"
+      ]
+    }
+  ],
+  "03_competitor_matrix_radar": [
+    {
+      "blogger_nickname": "成分党馒馒子",
+      "title": "锐评❗Roseamigo 到底值不值得买（无广",
+      "wcm": 2.74,
+      "slr": 0,
+      "reasons": [
+        "hollow_low_traffic_slr_lt_0_25"
+      ]
+    },
+    {
+      "blogger_nickname": "陆恒",
+      "title": "放学别走",
+      "wcm": 2.44,
+      "slr": 0.074,
+      "reasons": [
+        "hollow_low_traffic_slr_lt_0_25"
+      ]
+    },
+    {
+      "blogger_nickname": "陆恒",
+      "title": "绿绿的，很安心",
+      "wcm": 1.69,
+      "slr": 0.077,
+      "reasons": [
+        "hollow_low_traffic_slr_lt_0_25"
+      ]
+    }
+  ],
+  "04_sku_heat_and_painpoints": [
+    {
+      "sku_id": "roundlab_dokdo_toner",
+      "brand": "Round Lab",
+      "product_name": "独岛白桦树保湿爽肤水",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "neutrogena_night",
+      "brand": "露得清",
+      "product_name": "银瓶按压A醇晚霜",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    },
+    {
+      "sku_id": "bufang_caffeine_eye",
+      "brand": "毕生之研",
+      "product_name": "早安咖啡因眼霜",
+      "reason": "generic_pending_template_not_verified_painpoint"
+    }
+  ],
+  "05_post_publish_feedback_qa": []
+}

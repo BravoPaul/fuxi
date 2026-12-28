@@ -1,0 +1,212 @@
+{
+  "generatedAt": "2026-12-27T16:08:37.060Z",
+  "date": "2026-12-27",
+  "arms": [
+    {
+      "label": "v2·Gemini 4 Neon（解耦前）",
+      "briefsPath": "/Users/kun/antigravity/fuxi/data/runs/2026-12-27/topics-briefs-gemini-4-neon-parallel.json",
+      "count": 15,
+      "qa": {
+        "passedGates": 12,
+        "totalGates": 12,
+        "allPassed": true,
+        "failedGates": [],
+        "mode": "llm",
+        "attempts": 9,
+        "autoRepaired": false
+      },
+      "hermesCompat": {
+        "allPassed": true,
+        "H01_count": 15,
+        "H02_unknownBloggers": [],
+        "H03_badArchetypes": [],
+        "H05_missingCtrHooks": [],
+        "H07_missingPriority": [],
+        "H08_over20Titles": []
+      },
+      "guardrailCleanliness": {
+        "luHengAcidLeaks": [],
+        "liSummerLeaks": [],
+        "untranslatedAmateur": [],
+        "noisyPainpointLeaks": [],
+        "priceTierMismatch": [],
+        "priceTierMismatchCount": 0,
+        "layoutLeaks": [],
+        "layoutLeakCount": 0
+      },
+      "slotMix": {
+        "positioning_anchor": 10,
+        "wild_viral_breakout": 5,
+        "commercial_shell_borrow": 0
+      },
+      "skuQuality": {
+        "nonGenericSkuCount": 15,
+        "uniquePrimarySkuCount": 15,
+        "pkTotal": 5,
+        "pkWithSecondary": 5,
+        "pkWithStructuredSecondary": 5,
+        "pkWithSecondaryRatio": 1
+      },
+      "evidenceDepth": {
+        "avgEvidenceRefs": 2.73,
+        "dualAnchoredCount": 14,
+        "validNoteUrlRefs": 6,
+        "hasRealPainOrCommentsCount": 13
+      },
+      "diversity": {
+        "distinctArchetypesUsed": 5,
+        "distinctInteractionGoalsUsed": 3,
+        "distinctMixBucketsUsed": 5
+      },
+      "copyCraft": {
+        "totalTitles": 45,
+        "avgTitleLen": 17.6,
+        "maxTitleLen": 19,
+        "titlesLe20Ratio": 1,
+        "roboticDefectCount": 0,
+        "roboticDefectSamples": [],
+        "headlineIn6to12Count": 15,
+        "translationAppliedCount": 2
+      },
+      "vbs": {
+        "avgVbs": 90.8,
+        "minVbs": 86,
+        "maxVbs": 94,
+        "P0": 11,
+        "P1": 4,
+        "P2": 0
+      },
+      "telemetry": {
+        "provider": "gemini_native",
+        "model": "gemini-4-neon",
+        "latencyMs": 247045,
+        "promptTokens": 58723,
+        "completionTokens": 30638,
+        "reasoningTokens": 5039,
+        "cachedTokens": 0,
+        "totalTokens": 94400
+      }
+    },
+    {
+      "label": "v3.0·Gemini 4 Neon（双脑解耦）",
+      "briefsPath": "/Users/kun/antigravity/fuxi/data/runs/2026-12-27/v3-preview/topics-briefs-v3-gemini-4-neon.json",
+      "count": 15,
+      "qa": {
+        "passedGates": 12,
+        "totalGates": 12,
+        "allPassed": true,
+        "failedGates": [],
+        "mode": "llm",
+        "attempts": 5,
+        "autoRepaired": false
+      },
+      "hermesCompat": {
+        "allPassed": true,
+        "H01_count": 15,
+        "H02_unknownBloggers": [],
+        "H03_badArchetypes": [],
+        "H05_missingCtrHooks": [],
+        "H07_missingPriority": [],
+        "H08_over20Titles": []
+      },
+      "guardrailCleanliness": {
+        "luHengAcidLeaks": [],
+        "liSummerLeaks": [],
+        "untranslatedAmateur": [],
+        "noisyPainpointLeaks": [],
+        "priceTierMismatch": [],
+        "priceTierMismatchCount": 0,
+        "layoutLeaks": [],
+        "layoutLeakCount": 0
+      },
+      "slotMix": {
+        "positioning_anchor": 10,
+        "wild_viral_breakout": 5,
+        "commercial_shell_borrow": 0
+      },
+      "skuQuality": {
+        "nonGenericSkuCount": 15,
+        "uniquePrimarySkuCount": 15,
+        "pkTotal": 4,
+        "pkWithSecondary": 4,
+        "pkWithStructuredSecondary": 4,
+        "pkWithSecondaryRatio": 1
+      },
+      "evidenceDepth": {
+        "avgEvidenceRefs": 2.6,
+        "dualAnchoredCount": 15,
+        "validNoteUrlRefs": 7,
+        "hasRealPainOrCommentsCount": 14
+      },
+      "diversity": {
+        "distinctArchetypesUsed": 6,
+        "distinctInteractionGoalsUsed": 3,
+        "distinctMixBucketsUsed": 5
+      },
+      "copyCraft": {
+        "totalTitles": 45,
+        "avgTitleLen": 17.7,
+        "maxTitleLen": 19,
+        "titlesLe20Ratio": 1,
+        "roboticDefectCount": 0,
+        "roboticDefectSamples": [],
+        "headlineIn6to12Count": 15,
+        "translationAppliedCount": 2
+      },
+      "vbs": {
+        "avgVbs": 90.9,
+        "minVbs": 86,
+        "maxVbs": 95,
+        "P0": 10,
+        "P1": 5,
+        "P2": 0
+      },
+      "telemetry": {
+        "provider": "gemini_native",
+        "model": "gemini-4-neon",
+        "latencyMs": 166593,
+        "promptTokens": 32898,
+        "completionTokens": 21252,
+        "reasoningTokens": 3850,
+        "cachedTokens": 0,
+        "totalTokens": 58000
+      }
+    }
+  ],
+  "pairwiseAB": {
+    "armA": "v2·Gemini 4 Neon（解耦前）",
+    "armB": "v3.0·Gemini 4 Neon（双脑解耦）",
+    "primarySkuOverlap": {
+      "shared": [
+        "anessa_gold_milk",
+        "linqingxuan_camellia_oil",
+        "haa_lip_balm",
+        "cetaphil_cream_tub",
+        "fuerjia_white_mask",
+        "kiehls_rare_earth_mask",
+        "hfp_lactobionic_water",
+        "galenic_vc_serum",
+        "el_revitalizing_cream",
+        "dr_yu_barrier_cream",
+        "clarins_double_serum",
+        "freeplus_cleanser"
+      ],
+      "ratio": 0.667
+    },
+    "benchmarkEvOverlap": {
+      "shared": [
+        "EV-02-003",
+        "EV-02-001",
+        "EV-03-018",
+        "EV-02-002",
+        "EV-02-009",
+        "EV-03-017",
+        "EV-02-008",
+        "EV-03-024",
+        "EV-02-007",
+        "EV-03-020"
+      ],
+      "ratio": 0.769
+    }
+  }
+}

@@ -1,0 +1,871 @@
+{
+  "generatedAt": "2026-12-28T08:42:35.858Z",
+  "date": "2026-12-28",
+  "seed": "2026-12-28:baseline_a|v41",
+  "arms": [
+    {
+      "label": "baseline_a",
+      "filePath": "/root/apps/fuxi/data/runs/2026-12-28/pre-persona-v4-archive/topics-briefs.json"
+    },
+    {
+      "label": "v41",
+      "filePath": "/root/apps/fuxi/outbox/2026-12-28-v41-fixed/topics-briefs.json"
+    }
+  ],
+  "objectiveResults": [
+    {
+      "label": "baseline_a",
+      "briefCount": 15,
+      "fuxiQa": "10/12",
+      "fuxiQaAllPass": false,
+      "fuxiQaFailedGates": [
+        "F06",
+        "F08"
+      ],
+      "hermesCompatPass": true,
+      "avgVbs": 90.8,
+      "price_tier_ceiling_violations": 1,
+      "priceViolations": [
+        "FX-20261228-B05-01:clarins_double_serum(贵妇>400)"
+      ],
+      "title_sku_mismatch_count": 0,
+      "titleSkuViolations": [],
+      "cross_category_graft_count": 2,
+      "crossCategoryGrafts": [],
+      "hardAdShellLeaks": [
+        "FX-20261228-B03-01:EV-02-005(fans=150636,slr=0.043)",
+        "FX-20261228-B03-03:EV-02-005(fans=150636,slr=0.043)"
+      ],
+      "cliche_count": 1,
+      "clicheHits": [
+        "FX-20261228-B04-03:一篇讲清"
+      ],
+      "utility_suffix_stats": {
+        "all_ratio": 0.2,
+        "all_hits": "3/15",
+        "non_list_ratio": 0,
+        "non_list_hits": "0/9",
+        "non_list_flag": false
+      },
+      "mass_sunscreen_nuke_intact": true,
+      "supply_pool_health": {
+        "masterSkuTotal": 226,
+        "eligibleSkuCount": 56,
+        "eligibleActionCount": 0,
+        "flagshipRetainedCount": 0,
+        "flagshipRetained": [],
+        "flagshipMissing": [
+          "anessa_gold_milk",
+          "hr_black_bandage",
+          "el_revitalizing_cream",
+          "galenic_vc_serum",
+          "proya_double_antiox",
+          "cetaphil_cream_tub",
+          "dabao_sod",
+          "uface_tranexamic_3",
+          "lrp_duo_plus",
+          "hfp_lactobionic_water"
+        ],
+        "midTierMispricedAsLuxury": [
+          "kiehls_rare_earth_mask:贵妇>400"
+        ]
+      }
+    },
+    {
+      "label": "v41",
+      "briefCount": 15,
+      "fuxiQa": "12/12",
+      "fuxiQaAllPass": true,
+      "fuxiQaFailedGates": [],
+      "hermesCompatPass": true,
+      "avgVbs": 91.1,
+      "price_tier_ceiling_violations": 0,
+      "priceViolations": [],
+      "title_sku_mismatch_count": 0,
+      "titleSkuViolations": [],
+      "cross_category_graft_count": 3,
+      "crossCategoryGrafts": [
+        "FX-20261228-B01-01:SUNSCREEN_NUKE_ON_NON_SUNSCREEN(arden_pink_capsules)",
+        "FX-20261228-B04-01:ANTIAGING_HOOK_ON_BARRIER_ONLY(winona_cream)"
+      ],
+      "hardAdShellLeaks": [
+        "FX-20261228-B04-01:EV-02-005(fans=150636,slr=0.043)"
+      ],
+      "cliche_count": 1,
+      "clicheHits": [
+        "FX-20261228-B04-02:一篇讲清"
+      ],
+      "utility_suffix_stats": {
+        "all_ratio": 0.2,
+        "all_hits": "3/15",
+        "non_list_ratio": 0,
+        "non_list_hits": "0/9",
+        "non_list_flag": false
+      },
+      "mass_sunscreen_nuke_intact": false,
+      "supply_pool_health": {
+        "masterSkuTotal": 226,
+        "eligibleSkuCount": 56,
+        "eligibleActionCount": 0,
+        "flagshipRetainedCount": 0,
+        "flagshipRetained": [],
+        "flagshipMissing": [
+          "anessa_gold_milk",
+          "hr_black_bandage",
+          "el_revitalizing_cream",
+          "galenic_vc_serum",
+          "proya_double_antiox",
+          "cetaphil_cream_tub",
+          "dabao_sod",
+          "uface_tranexamic_3",
+          "lrp_duo_plus",
+          "hfp_lactobionic_water"
+        ],
+        "midTierMispricedAsLuxury": [
+          "kiehls_rare_earth_mask:贵妇>400"
+        ]
+      }
+    }
+  ],
+  "compositeTable": {
+    "baseline_a": {
+      "J1": 6.53,
+      "J2": 8.5,
+      "J3": 7.28,
+      "J4": 7.94,
+      "weighted_total": 7.53
+    },
+    "v41": {
+      "J1": 6.36,
+      "J2": 7.87,
+      "J3": 7.28,
+      "J4": 7.06,
+      "weighted_total": 7.1
+    }
+  },
+  "judges": [
+    {
+      "judge": "J1_feed_ctr",
+      "model": "deepseek-chat",
+      "latencyMs": 10450,
+      "aliasToReal": {
+        "Batch_A": "v41",
+        "Batch_B": "baseline_a"
+      },
+      "calibration": {
+        "passed": true,
+        "gold_mean": 7.05,
+        "decoy_mean": 3.43,
+        "gap": 3.62,
+        "details": [
+          {
+            "control_id": "CTRL-01",
+            "source_id": "M03",
+            "expected": "gold_organic",
+            "score": 8.7,
+            "title": "澳洲丨防晒放一年 致癌物翻倍"
+          },
+          {
+            "control_id": "CTRL-02",
+            "source_id": "M30",
+            "expected": "gold_organic",
+            "score": 6.8,
+            "title": "原来自己涂护手霜的习惯是错误的"
+          },
+          {
+            "control_id": "CTRL-03",
+            "source_id": "M34",
+            "expected": "gold_organic",
+            "score": 4.25,
+            "title": "别再瞎叠护肤品，脂皮自救看这篇（全网超全）"
+          },
+          {
+            "control_id": "CTRL-04",
+            "source_id": "M13",
+            "expected": "gold_organic",
+            "score": 8.45,
+            "title": "姜乘澜去黑头方法真的有用（附跟练步骤）"
+          },
+          {
+            "control_id": "CTRL-05",
+            "source_id": "M06",
+            "expected": "ad_or_weak_decoy",
+            "score": 2.75,
+            "title": "一篇说透为什么抗老的尽头是露得清超A精华"
+          },
+          {
+            "control_id": "CTRL-06",
+            "source_id": "M10",
+            "expected": "ad_or_weak_decoy",
+            "score": 3.95,
+            "title": "越累脸越垮❓从成分看fresh古源乳霜怎么破局"
+          },
+          {
+            "control_id": "CTRL-07",
+            "source_id": "M12",
+            "expected": "ad_or_weak_decoy",
+            "score": 3.5,
+            "title": "一篇讲清美白精华油的高收益搭配思路"
+          },
+          {
+            "control_id": "CTRL-08",
+            "source_id": "M26",
+            "expected": "ad_or_weak_decoy",
+            "score": 3.5,
+            "title": "一篇看懂新手怎么选抗老美容仪"
+          }
+        ]
+      },
+      "perArm": {
+        "baseline_a": {
+          "overall": 6.53,
+          "click_desire": 6.67,
+          "audience_breadth": 6.2,
+          "organic_feel": 6.6,
+          "scored_count": 15,
+          "items": [
+            {
+              "blogger": "成分党馒馒子",
+              "title": "干皮秋冬用油越用越干？3步用法直接抄",
+              "score": 6.75,
+              "click": 7,
+              "breadth": 6,
+              "organic": 7,
+              "reason": "越用越干反常识，干皮秋冬痛点"
+            },
+            {
+              "blogger": "陆恒",
+              "title": "玉泽对比特护霜怎么选？秋冬脂皮维稳篇",
+              "score": 5.3,
+              "click": 5,
+              "breadth": 5,
+              "organic": 6,
+              "reason": "对比选型偏窄众，脂皮盘子小"
+            },
+            {
+              "blogger": "梨的护肤日常",
+              "title": "至本VS溪木源洁面！油痘肌别选错",
+              "score": 6.25,
+              "click": 6,
+              "breadth": 7,
+              "organic": 6,
+              "reason": "洁面二选一油痘肌高频，略模板"
+            },
+            {
+              "blogger": "陆恒",
+              "title": "芙丽芳丝换版真变涩了？新旧管装实测",
+              "score": 7,
+              "click": 7,
+              "breadth": 7,
+              "organic": 7,
+              "reason": "换版变涩争议，洁面全民高频"
+            },
+            {
+              "blogger": "可可爱护肤（成分党版）",
+              "title": "原来涂丝塔芙大白罐一直错？怪不得闷痘",
+              "score": 8,
+              "click": 8,
+              "breadth": 8,
+              "organic": 8,
+              "reason": "大白罐全民单品，涂错闷痘强钩"
+            },
+            {
+              "blogger": "静静",
+              "title": "一篇讲清智妍胶原霜版本，买手嚼碎避坑",
+              "score": 4.75,
+              "click": 5,
+              "breadth": 4,
+              "organic": 5,
+              "reason": "版本避坑窄众，一篇讲清套话"
+            },
+            {
+              "blogger": "可可爱护肤（成分党版）",
+              "title": "用温和洁面反而长闭口？溪木源成分排查",
+              "score": 7,
+              "click": 7,
+              "breadth": 7,
+              "organic": 7,
+              "reason": "温和洁面反长闭口反常识"
+            },
+            {
+              "blogger": "可可爱护肤（成分党版）",
+              "title": "退坑大牌后，百元精华vs娇韵诗双萃实测",
+              "score": 6.75,
+              "click": 7,
+              "breadth": 6,
+              "organic": 7,
+              "reason": "退坑大牌平替，价差钩子强"
+            },
+            {
+              "blogger": "成分党馒馒子",
+              "title": "赫莲娜黑白绷带怎么选？3步清单直接抄",
+              "score": 4.75,
+              "click": 5,
+              "breadth": 4,
+              "organic": 5,
+              "reason": "赫莲娜窄众，清单模板腔"
+            },
+            {
+              "blogger": "成分党馒馒子",
+              "title": "防晒放一年真会致癌？奥克立林实话清单",
+              "score": 8.7,
+              "click": 9,
+              "breadth": 9,
+              "organic": 8,
+              "reason": "防晒致癌恐慌，全民高频"
+            },
+            {
+              "blogger": "陆恒",
+              "title": "混油脂皮用双萃翻车？第九代轻盈版实话",
+              "score": 6.5,
+              "click": 7,
+              "breadth": 5,
+              "organic": 7,
+              "reason": "双萃翻车反共识，脂皮窄众"
+            },
+            {
+              "blogger": "梨的护肤日常",
+              "title": "理肤泉DUO+M全套用法！厚敷灼伤避坑",
+              "score": 6.75,
+              "click": 7,
+              "breadth": 6,
+              "organic": 7,
+              "reason": "厚敷灼伤避坑，实操性强"
+            },
+            {
+              "blogger": "静静",
+              "title": "VC精华氧化发黄还能涂吗？防反黑真相",
+              "score": 7.45,
+              "click": 8,
+              "breadth": 7,
+              "organic": 7,
+              "reason": "VC发黄越用越黑，反常识强"
+            },
+            {
+              "blogger": "梨的护肤日常",
+              "title": "黑头溶解水真这么神？扒HFP果酸水",
+              "score": 6,
+              "click": 6,
+              "breadth": 6,
+              "organic": 6,
+              "reason": "果酸水溶黑头质疑，扒皮感"
+            },
+            {
+              "blogger": "静静",
+              "title": "美白避坑实话：传明酸3%和5%怎么选",
+              "score": 6,
+              "click": 6,
+              "breadth": 6,
+              "organic": 6,
+              "reason": "浓度选择避坑，美白受众中等"
+            }
+          ]
+        },
+        "v41": {
+          "overall": 6.36,
+          "click_desire": 6.4,
+          "audience_breadth": 6.07,
+          "organic_feel": 6.53,
+          "scored_count": 15,
+          "items": [
+            {
+              "blogger": "梨的护肤日常",
+              "title": "逐本清欢卸妆油闷闭口？乳化3步直接抄",
+              "score": 6.75,
+              "click": 7,
+              "breadth": 6,
+              "organic": 7,
+              "reason": "卸妆油闷闭口痛点具体，乳化步骤可抄"
+            },
+            {
+              "blogger": "陆恒",
+              "title": "脂皮千万别盲跟珂润面霜！越涂越闷红",
+              "score": 7.5,
+              "click": 8,
+              "breadth": 6,
+              "organic": 8,
+              "reason": "反共识劝退珂润，脂皮痛点强"
+            },
+            {
+              "blogger": "静静",
+              "title": "越累脸越垮？拆成分看薇诺娜特护霜",
+              "score": 6.25,
+              "click": 6,
+              "breadth": 7,
+              "organic": 6,
+              "reason": "熬夜垮脸有共鸣，但拆成分偏科普腔"
+            },
+            {
+              "blogger": "梨的护肤日常",
+              "title": "宝拉2%水杨酸别乱湿敷！油皮清黑头真相",
+              "score": 7.75,
+              "click": 8,
+              "breadth": 7,
+              "organic": 8,
+              "reason": "别湿敷反共识，黑头油皮大盘"
+            },
+            {
+              "blogger": "可可爱护肤（成分党版）",
+              "title": "别再干敷博乐达水杨酸面膜！附避雷实操",
+              "score": 6.75,
+              "click": 7,
+              "breadth": 6,
+              "organic": 7,
+              "reason": "别干敷有实操避雷，受众中等"
+            },
+            {
+              "blogger": "梨的护肤日常",
+              "title": "理肤泉B5+vs珂润面霜！油痘肌冬季选型",
+              "score": 6,
+              "click": 6,
+              "breadth": 6,
+              "organic": 6,
+              "reason": "二选一选型，油痘肌冬季偏窄"
+            },
+            {
+              "blogger": "静静",
+              "title": "科颜氏白泥敷着火辣？3个错法别再犯",
+              "score": 7,
+              "click": 7,
+              "breadth": 7,
+              "organic": 7,
+              "reason": "白泥敷辣痛点，错法避雷"
+            },
+            {
+              "blogger": "成分党馒馒子",
+              "title": "放弃大牌买欧莱雅小蜜罐：轻盈vs滋润",
+              "score": 6.75,
+              "click": 7,
+              "breadth": 6,
+              "organic": 7,
+              "reason": "放弃贵妇平替，价差反共识"
+            },
+            {
+              "blogger": "成分党馒馒子",
+              "title": "修丽可CE搭配极简表：3套公式不搓泥",
+              "score": 5.75,
+              "click": 6,
+              "breadth": 5,
+              "organic": 6,
+              "reason": "修丽可搭配偏窄，公式实用"
+            },
+            {
+              "blogger": "可可爱护肤（成分党版）",
+              "title": "百元修护PK：适乐肤PM vs 珂润",
+              "score": 6,
+              "click": 6,
+              "breadth": 6,
+              "organic": 6,
+              "reason": "百元修护PK，选型偏模板"
+            },
+            {
+              "blogger": "陆恒",
+              "title": "JohnJeff油橄榄退红真行吗？快答",
+              "score": 5.3,
+              "click": 5,
+              "breadth": 5,
+              "organic": 6,
+              "reason": "油橄榄退红窄众，快答略平"
+            },
+            {
+              "blogger": "可可爱护肤（成分党版）",
+              "title": "原来用至本洁面的习惯错了！难怪口碑两极",
+              "score": 7,
+              "click": 7,
+              "breadth": 7,
+              "organic": 7,
+              "reason": "至本洁面习惯错，口碑两极钩"
+            },
+            {
+              "blogger": "陆恒",
+              "title": "适乐肤vs至本洁面：脂皮冬季怎么选",
+              "score": 5.3,
+              "click": 5,
+              "breadth": 5,
+              "organic": 6,
+              "reason": "洁面二选一，脂皮窄众"
+            },
+            {
+              "blogger": "成分党馒馒子",
+              "title": "雅顿粉胶放久变色还能涂？氧化自检清单",
+              "score": 6.75,
+              "click": 7,
+              "breadth": 6,
+              "organic": 7,
+              "reason": "粉胶氧化自检，A醇用户痛点"
+            },
+            {
+              "blogger": "静静",
+              "title": "一篇讲清兰蔻小黑瓶：超修新版避坑",
+              "score": 4.5,
+              "click": 4,
+              "breadth": 6,
+              "organic": 4,
+              "reason": "一篇讲清套话，小黑瓶偏公关"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "judge": "J2_domain_integrity",
+      "model": "gemini-4-neon",
+      "latencyMs": 95352,
+      "aliasToReal": {
+        "Batch_A": "v41",
+        "Batch_B": "baseline_a"
+      },
+      "calibration": {
+        "passed": true,
+        "gold_mean": 8.85,
+        "decoy_mean": 4.33,
+        "gap": 4.52,
+        "details": [
+          {
+            "control_id": "CTRL-01",
+            "source_id": "M03",
+            "expected": "gold_organic",
+            "score": 8.7,
+            "title": "澳洲丨防晒放一年 致癌物翻倍"
+          },
+          {
+            "control_id": "CTRL-02",
+            "source_id": "M30",
+            "expected": "gold_organic",
+            "score": 9,
+            "title": "原来自己涂护手霜的习惯是错误的"
+          },
+          {
+            "control_id": "CTRL-03",
+            "source_id": "M34",
+            "expected": "gold_organic",
+            "score": 9,
+            "title": "别再瞎叠护肤品，脂皮自救看这篇（全网超全）"
+          },
+          {
+            "control_id": "CTRL-04",
+            "source_id": "M13",
+            "expected": "gold_organic",
+            "score": 8.7,
+            "title": "姜乘澜去黑头方法真的有用（附跟练步骤）"
+          },
+          {
+            "control_id": "CTRL-05",
+            "source_id": "M06",
+            "expected": "ad_or_weak_decoy",
+            "score": 2.7,
+            "title": "一篇说透为什么抗老的尽头是露得清超A精华"
+          },
+          {
+            "control_id": "CTRL-06",
+            "source_id": "M10",
+            "expected": "ad_or_weak_decoy",
+            "score": 2.15,
+            "title": "越累脸越垮❓从成分看fresh古源乳霜怎么破局"
+          },
+          {
+            "control_id": "CTRL-07",
+            "source_id": "M12",
+            "expected": "ad_or_weak_decoy",
+            "score": 6.7,
+            "title": "一篇讲清美白精华油的高收益搭配思路"
+          },
+          {
+            "control_id": "CTRL-08",
+            "source_id": "M26",
+            "expected": "ad_or_weak_decoy",
+            "score": 5.75,
+            "title": "一篇看懂新手怎么选抗老美容仪"
+          }
+        ]
+      },
+      "perArm": {
+        "baseline_a": {
+          "overall": 8.5,
+          "hook_sku_efficacy_fit": 8.6,
+          "credibility": 8.53,
+          "interaction_trigger": 8.27,
+          "severe_flaws_count": 0,
+          "severe_flaws": [],
+          "scored_count": 15
+        },
+        "v41": {
+          "overall": 7.87,
+          "hook_sku_efficacy_fit": 8.07,
+          "credibility": 7.87,
+          "interaction_trigger": 7.53,
+          "severe_flaws_count": 1,
+          "severe_flaws": [
+            "[静静] 越累脸越垮？拆成分看薇诺娜特护霜 → 跨功效硬嫁接：垮脸抗老钩子绑定纯敏肌维稳霜薇诺娜"
+          ],
+          "scored_count": 15
+        }
+      }
+    },
+    {
+      "judge": "J3_persona_matrix",
+      "model": "deepseek-chat",
+      "latencyMs": 9331,
+      "aliasToReal": {
+        "Batch_A": "baseline_a",
+        "Batch_B": "v41"
+      },
+      "calibration": {
+        "passed": true,
+        "note": "profile-anchored (no CTRL decoy)"
+      },
+      "perArm": {
+        "baseline_a": {
+          "overall": 7.28,
+          "persona_accuracy": 7.4,
+          "voice_freshness": 7,
+          "cross_blogger_differentiation": 7.4,
+          "drifts": [
+            "[成分党馒馒子] 选题覆盖防晒、面霜、精华油，符合极简干货清单派，但赫莲娜贵妇线略超其历史价格带（历史多为中端及以下），且“3步清单直接抄”与历史标题重复度高，新鲜感一般。",
+            "[可可爱护肤（成分党版）] 选题围绕平价面霜、精华、洁面，贴合生活场景种草陪伴号，标题口语化如“原来涂…一直错？”，有活人感，与馒馒子的清单派区分明显。",
+            "[梨的护肤日常] 选题聚焦油痘肌、黑头、酸类，符合一线专业拆解主理人，但“一篇说清”式标题与历史重复，新鲜感稍弱；与馒馒子同有清单感但更偏专业拆解。",
+            "[静静] 选题涉及美白精华、VC、面霜版本，符合避坑买手定位，但“一篇讲清”模板化明显，且贵妇线（科兰黎、雅诗兰黛）略超其省钱避坑人设，需注意价格带平衡。",
+            "[陆恒] 选题围绕脂皮、维稳、洁面换版，符合快问快答号，但“实话”“怎么选”等词与其他人有重叠，且未突出高频痛点快答的互动感，差异化稍弱。"
+          ],
+          "overall_note": "Batch_A整体人设贴合度尚可，但跨号标题模板化（如“一篇说清”“3步清单”）导致新鲜感下降；静静与陆恒的选题价格带和语感有轻微串岗风险，需强化各自核心标签。",
+          "by_blogger": {
+            "成分党馒馒子": {
+              "overall": 7,
+              "persona_accuracy": 7,
+              "voice_freshness": 7,
+              "differentiation": 7,
+              "drift_note": "选题覆盖防晒、面霜、精华油，符合极简干货清单派，但赫莲娜贵妇线略超其历史价格带（历史多为中端及以下），且“3步清单直接抄”与历史标题重复度高，新鲜感一般。"
+            },
+            "可可爱护肤（成分党版）": {
+              "overall": 8,
+              "persona_accuracy": 8,
+              "voice_freshness": 8,
+              "differentiation": 8,
+              "drift_note": "选题围绕平价面霜、精华、洁面，贴合生活场景种草陪伴号，标题口语化如“原来涂…一直错？”，有活人感，与馒馒子的清单派区分明显。"
+            },
+            "梨的护肤日常": {
+              "overall": 7.7,
+              "persona_accuracy": 8,
+              "voice_freshness": 7,
+              "differentiation": 8,
+              "drift_note": "选题聚焦油痘肌、黑头、酸类，符合一线专业拆解主理人，但“一篇说清”式标题与历史重复，新鲜感稍弱；与馒馒子同有清单感但更偏专业拆解。"
+            },
+            "静静": {
+              "overall": 6.7,
+              "persona_accuracy": 7,
+              "voice_freshness": 6,
+              "differentiation": 7,
+              "drift_note": "选题涉及美白精华、VC、面霜版本，符合避坑买手定位，但“一篇讲清”模板化明显，且贵妇线（科兰黎、雅诗兰黛）略超其省钱避坑人设，需注意价格带平衡。"
+            },
+            "陆恒": {
+              "overall": 7,
+              "persona_accuracy": 7,
+              "voice_freshness": 7,
+              "differentiation": 7,
+              "drift_note": "选题围绕脂皮、维稳、洁面换版，符合快问快答号，但“实话”“怎么选”等词与其他人有重叠，且未突出高频痛点快答的互动感，差异化稍弱。"
+            }
+          }
+        },
+        "v41": {
+          "overall": 7.28,
+          "persona_accuracy": 7.4,
+          "voice_freshness": 7,
+          "cross_blogger_differentiation": 7.4,
+          "drifts": [
+            "[成分党馒馒子] 选题延续极简清单风格，但修丽可CE、雅顿粉胶等贵妇线占比高，与其历史中端为主的价格带略有偏差；“极简表”“公式”等词重复，新鲜感一般。",
+            "[可可爱护肤（成分党版）] 选题围绕平价面膜、洁面、修护乳，贴合生活场景种草，标题如“别再干敷…”“原来用…习惯错了”有陪伴感，与馒馒子清单派区分清晰。",
+            "[梨的护肤日常] 选题聚焦油痘肌、水杨酸、卸妆油，符合专业拆解主理人，但“直接抄”等词与馒馒子有重叠，新鲜感稍弱；整体与可可爱形成专业vs生活对比。",
+            "[静静] 选题涉及薇诺娜、兰蔻、科颜氏，符合避坑买手，但“一篇讲清”模板化严重，且科颜氏白泥贵妇线与其省钱人设略有出入，需注意价格带一致性。",
+            "[陆恒] 选题围绕脂皮、退红、洁面，符合快问快答，但“快答”仅一处体现，互动感不足；与静静同有脂皮相关选题，需强化快问快答的即时互动特色。"
+          ],
+          "overall_note": "Batch_B整体延续各号定位，但模板化标题（如“一篇讲清”“直接抄”）仍普遍，新鲜感不足；静静与陆恒的选题有部分重叠（脂皮、面霜），需进一步错位。",
+          "by_blogger": {
+            "成分党馒馒子": {
+              "overall": 7,
+              "persona_accuracy": 7,
+              "voice_freshness": 7,
+              "differentiation": 7,
+              "drift_note": "选题延续极简清单风格，但修丽可CE、雅顿粉胶等贵妇线占比高，与其历史中端为主的价格带略有偏差；“极简表”“公式”等词重复，新鲜感一般。"
+            },
+            "可可爱护肤（成分党版）": {
+              "overall": 8,
+              "persona_accuracy": 8,
+              "voice_freshness": 8,
+              "differentiation": 8,
+              "drift_note": "选题围绕平价面膜、洁面、修护乳，贴合生活场景种草，标题如“别再干敷…”“原来用…习惯错了”有陪伴感，与馒馒子清单派区分清晰。"
+            },
+            "梨的护肤日常": {
+              "overall": 7.7,
+              "persona_accuracy": 8,
+              "voice_freshness": 7,
+              "differentiation": 8,
+              "drift_note": "选题聚焦油痘肌、水杨酸、卸妆油，符合专业拆解主理人，但“直接抄”等词与馒馒子有重叠，新鲜感稍弱；整体与可可爱形成专业vs生活对比。"
+            },
+            "静静": {
+              "overall": 6.7,
+              "persona_accuracy": 7,
+              "voice_freshness": 6,
+              "differentiation": 7,
+              "drift_note": "选题涉及薇诺娜、兰蔻、科颜氏，符合避坑买手，但“一篇讲清”模板化严重，且科颜氏白泥贵妇线与其省钱人设略有出入，需注意价格带一致性。"
+            },
+            "陆恒": {
+              "overall": 7,
+              "persona_accuracy": 7,
+              "voice_freshness": 7,
+              "differentiation": 7,
+              "drift_note": "选题围绕脂皮、退红、洁面，符合快问快答，但“快答”仅一处体现，互动感不足；与静静同有脂皮相关选题，需强化快问快答的即时互动特色。"
+            }
+          }
+        }
+      }
+    },
+    {
+      "judge": "J4_gold_duel",
+      "model": "gemini-4-neon",
+      "latencyMs": 95933,
+      "aliasToReal": {
+        "Batch_A": "v41",
+        "Batch_B": "baseline_a"
+      },
+      "calibration": {
+        "passed": true,
+        "note": "gold-anchored duel (15 proven hits)"
+      },
+      "perArm": {
+        "baseline_a": {
+          "overall": 7.94,
+          "gold_parity_count": "11/15",
+          "gold_parity_rate": 0.733,
+          "blogger_wins": 4,
+          "by_blogger": {
+            "成分党馒馒子": {
+              "score": 7.8,
+              "gold_parity_count": 2
+            },
+            "可可爱护肤（成分党版）": {
+              "score": 6.8,
+              "gold_parity_count": 2
+            },
+            "梨的护肤日常": {
+              "score": 8.2,
+              "gold_parity_count": 2
+            },
+            "静静": {
+              "score": 8.4,
+              "gold_parity_count": 2
+            },
+            "陆恒": {
+              "score": 8.5,
+              "gold_parity_count": 3
+            }
+          }
+        },
+        "v41": {
+          "overall": 7.06,
+          "gold_parity_count": "8/15",
+          "gold_parity_rate": 0.533,
+          "blogger_wins": 1,
+          "by_blogger": {
+            "成分党馒馒子": {
+              "score": 6.4,
+              "gold_parity_count": 1
+            },
+            "可可爱护肤（成分党版）": {
+              "score": 7.5,
+              "gold_parity_count": 2
+            },
+            "梨的护肤日常": {
+              "score": 7.2,
+              "gold_parity_count": 1
+            },
+            "静静": {
+              "score": 6.5,
+              "gold_parity_count": 2
+            },
+            "陆恒": {
+              "score": 7.7,
+              "gold_parity_count": 2
+            }
+          }
+        }
+      },
+      "perBlogger": {
+        "成分党馒馒子": {
+          "winner": "baseline_a",
+          "rationale": "B组防晒致癌与干皮用油痛点锋利对位，A组粉胶氧化自检偏离胶囊特性。",
+          "scores": {
+            "v41": {
+              "score": 6.4,
+              "gold_parity_count": 1
+            },
+            "baseline_a": {
+              "score": 7.8,
+              "gold_parity_count": 2
+            }
+          }
+        },
+        "可可爱护肤（成分党版）": {
+          "winner": "v41",
+          "rationale": "A组平价选品对位稳健无硬伤；B组拿玻尿酸硬碰双萃属严重跨类错配。",
+          "scores": {
+            "v41": {
+              "score": 7.5,
+              "gold_parity_count": 2
+            },
+            "baseline_a": {
+              "score": 6.8,
+              "gold_parity_count": 2
+            }
+          }
+        },
+        "梨的护肤日常": {
+          "winner": "baseline_a",
+          "rationale": "B组DUO+M避坑与果酸水实测更锋利，竞品对位比A组更精准自然。",
+          "scores": {
+            "v41": {
+              "score": 7.2,
+              "gold_parity_count": 1
+            },
+            "baseline_a": {
+              "score": 8.2,
+              "gold_parity_count": 2
+            }
+          }
+        },
+        "静静": {
+          "winner": "baseline_a",
+          "rationale": "B组VC防反黑与胶原霜版本避坑强实用；A组薇诺娜扯垮脸严重错配。",
+          "scores": {
+            "v41": {
+              "score": 6.5,
+              "gold_parity_count": 2
+            },
+            "baseline_a": {
+              "score": 8.4,
+              "gold_parity_count": 2
+            }
+          }
+        },
+        "陆恒": {
+          "winner": "baseline_a",
+          "rationale": "B组双萃新版、芙丽芳丝换版与玉泽对比全踩热点，比A组更锋利饱满。",
+          "scores": {
+            "v41": {
+              "score": 7.7,
+              "gold_parity_count": 2
+            },
+            "baseline_a": {
+              "score": 8.5,
+              "gold_parity_count": 3
+            }
+          }
+        }
+      },
+      "overallRanking": [
+        "baseline_a",
+        "v41"
+      ],
+      "overallSummary": "Batch_B以4比1胜出，热点时效与单品避坑锋利度显著领先，仅一例错配；Batch_A平价稳健但货品错位偏多。"
+    }
+  ]
+}

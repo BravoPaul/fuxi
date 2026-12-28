@@ -1,0 +1,558 @@
+{
+  "generatedAt": "2026-12-26T11:36:32.242Z",
+  "date": "2026-12-26",
+  "mode": "deterministic",
+  "attempts": 1,
+  "autoRepaired": false,
+  "qaPassed": true,
+  "briefs": [
+    {
+      "topic_id": "FX-20261226-B01-01",
+      "date": "2026-12-26",
+      "blogger_id": "c-ob-1797862535617-00ebfd6a",
+      "blogger_name": "成分党馒馒子",
+      "track_id": "ingredient_nerd",
+      "priority": "P0",
+      "effective_keywords": [],
+      "matched_effective_keywords": [],
+      "asset_completeness": "missing",
+      "ad_risk_level": "clean",
+      "ad_risk_score": 0,
+      "ad_risk_reasons": [],
+      "requires_manual_review": false,
+      "vertical": "skincare",
+      "format": "image_text",
+      "commercial_mode": "organic_only",
+      "persona_fit_reason": "匹配赛道 ingredient_nerd 与生效词「请问这种痘印要怎么消」，契合 成分党馒馒子（B1）人设与物理边界。",
+      "history_dedup_check": {
+        "checked_history_count": 90,
+        "max_title_similarity": 0.026,
+        "last_same_sku_days_ago": null,
+        "conclusion": "已通过历史笔记标题/SKU/跨号查重，零撞车。"
+      },
+      "mix_bucket": "爆款翻拍洗稿",
+      "viral_mechanism": "低粉爆款结构翻拍",
+      "search_core_query": "请问这种痘印要怎么消",
+      "query_evidence": {
+        "source": "viral_clone_7d",
+        "search_note_count_30d": null,
+        "supply_band": "unmeasured",
+        "top1_likes": null,
+        "top1_slr": null,
+        "top5_median_slr": null,
+        "paid_rate_top5": null,
+        "lowfan_hit_500": null
+      },
+      "primary_sku_id": "general_skincare",
+      "primary_sku_name": "护肤组合方案",
+      "secondary_skus": [],
+      "angle_stance": "立足成分党馒馒子人设与真实实测视角，拆解请问这种痘印要怎么消核心决策点",
+      "core_angle": "ingredient_nerd赛道「请问这种痘印要怎么消」切入请问这种痘印要怎么消（护肤组合方案）",
+      "title_directions": [
+        "成分党馒馒子实测｜请问这种痘印要怎么消怎么避坑不踩雷（请问这种痘印要怎么消）",
+        "护肤组合方案值不值？请问这种痘印要怎么消真实体感与选型清单",
+        "别再瞎买！请问这种痘印要怎么消场景下请问这种痘印要怎么消实操拆解"
+      ],
+      "cover_hook_directions": [
+        "请问这种痘印要怎么消怎么选",
+        "请问这种痘印要怎避坑清单"
+      ],
+      "recommended_template": "V1",
+      "core_thesis": "围绕「请问这种痘印要怎么消」与搜词「请问这种痘印要怎么消」，用V1结构输出可复制结论，避开历史同质表达。",
+      "ammo_pack": {
+        "verified_pain_points": [],
+        "version_controversy": [],
+        "real_reader_questions": [
+          "【灰豚评论分析实采】热词: 壬二酸(7)/积雪草(6)/医院(5)/一模一样(4)/宝宝(4)/我用(4)/传明酸(4)/代谢(3)；情感: 正面25/中性29"
+        ],
+        "benchmark_refs": [
+          {
+            "ev_id": "EV-02-003",
+            "title": "请问这种痘印要怎么消？",
+            "note_url": "https://www.xiaohongshu.com/discovery/item/6b27c588000000001201d801?xsec_token=CBd0sVz0qWJ-SS18R-bOk-jn0H0vQGlKGYgyTpJN5kEp0=&xsec_source=pc_feed",
+            "likes": 2766,
+            "slr": 0.696,
+            "why_ref": "实采热评与高互动结构借鉴：【灰豚评论分析实采】热词: 壬二酸(7)/积雪草(6)/医院(5)/一模一样(4)/宝宝(4)/我用(4)/传明酸(4)"
+          }
+        ]
+      },
+      "evidence_refs": [
+        "EV-02-003"
+      ],
+      "guardrails": {
+        "compliance_notes": "禁写医疗根治/绝对化用语；仅陈述真实肤感与成分适用人群。",
+        "blogger_boundary_check": "已核验博主边界：不露脸拍摄/出镜；仅居家/桌面场景，不拍门店或外部场地；不露脸出镜；仅居家桌面/手背实拍；禁用黑底红条"
+      },
+      "vbs_v3": {
+        "total": 92,
+        "E": 24,
+        "H": 16,
+        "S": 18,
+        "I": 15,
+        "P": 10,
+        "M": 9
+      },
+      "target_gates": {
+        "likes_target": ">=1000(冲3000+)",
+        "wcm_gate": ">=2.0x",
+        "slr_or_comment_gate": ">=0.30 或 赞>=1000"
+      }
+    },
+    {
+      "topic_id": "FX-20261226-B01-02",
+      "date": "2026-12-26",
+      "blogger_id": "c-ob-1797862535617-00ebfd6a",
+      "blogger_name": "成分党馒馒子",
+      "track_id": "ingredient_nerd",
+      "priority": "P0",
+      "effective_keywords": [],
+      "matched_effective_keywords": [],
+      "asset_completeness": "missing",
+      "ad_risk_level": "clean",
+      "ad_risk_score": 0,
+      "ad_risk_reasons": [],
+      "requires_manual_review": false,
+      "vertical": "skincare",
+      "format": "image_text",
+      "commercial_mode": "organic_only",
+      "persona_fit_reason": "匹配赛道 ingredient_nerd 与生效词「家人们秋冬嘴巴这样是为啥」，契合 成分党馒馒子（B1）人设与物理边界。",
+      "history_dedup_check": {
+        "checked_history_count": 90,
+        "max_title_similarity": 0.02,
+        "last_same_sku_days_ago": null,
+        "conclusion": "已通过历史笔记标题/SKU/跨号查重，零撞车。"
+      },
+      "mix_bucket": "爆款翻拍洗稿",
+      "viral_mechanism": "低粉爆款结构翻拍",
+      "search_core_query": "家人们秋冬嘴巴这样是为啥",
+      "query_evidence": {
+        "source": "viral_clone_7d",
+        "search_note_count_30d": null,
+        "supply_band": "unmeasured",
+        "top1_likes": null,
+        "top1_slr": null,
+        "top5_median_slr": null,
+        "paid_rate_top5": null,
+        "lowfan_hit_500": null
+      },
+      "primary_sku_id": "general_skincare",
+      "primary_sku_name": "护肤组合方案",
+      "secondary_skus": [],
+      "angle_stance": "立足成分党馒馒子人设与真实实测视角，拆解家人们秋冬嘴巴这样是为啥核心决策点",
+      "core_angle": "ingredient_nerd赛道「家人们秋冬嘴巴这样是为啥」切入家人们秋冬嘴巴这样是为啥（护肤组合方案）",
+      "title_directions": [
+        "成分党馒馒子实测｜家人们秋冬嘴巴这样是为啥怎么避坑不踩雷（家人们秋冬嘴巴这样是为啥）",
+        "护肤组合方案值不值？家人们秋冬嘴巴这样是为啥真实体感与选型清单",
+        "别再瞎买！家人们秋冬嘴巴这样是为啥场景下家人们秋冬嘴巴这样是为啥实操拆解"
+      ],
+      "cover_hook_directions": [
+        "家人们秋冬嘴巴这样是怎么选",
+        "家人们秋冬嘴巴这避坑清单"
+      ],
+      "recommended_template": "V3",
+      "core_thesis": "围绕「家人们秋冬嘴巴这样是为啥」与搜词「家人们秋冬嘴巴这样是为啥」，用V3结构输出可复制结论，避开历史同质表达。",
+      "ammo_pack": {
+        "verified_pain_points": [],
+        "version_controversy": [],
+        "real_reader_questions": [
+          "【灰豚评论分析实采】热词: 唇炎(32)/唇膏(20)/厚涂(6)/牙膏(6)/嘴唇(6)/一直(6)/太干(5)/起皮(5)；情感: 正面40/负面1/中性21"
+        ],
+        "benchmark_refs": [
+          {
+            "ev_id": "EV-02-001",
+            "title": "家人们秋冬嘴巴这样是为啥呀？毫无征兆🥹",
+            "note_url": "https://www.xiaohongshu.com/discovery/item/6b28b17700000000140196f9?xsec_token=CB4cazkkS6p8kMhUvU6USVXpq9yeQvFcDH-KQjEgaTLRw=&xsec_source=pc_feed",
+            "likes": 7995,
+            "slr": 0.446,
+            "why_ref": "实采热评与高互动结构借鉴：【灰豚评论分析实采】热词: 唇炎(32)/唇膏(20)/厚涂(6)/牙膏(6)/嘴唇(6)/一直(6)/太干(5)/起皮"
+          }
+        ]
+      },
+      "evidence_refs": [
+        "EV-02-001"
+      ],
+      "guardrails": {
+        "compliance_notes": "禁写医疗根治/绝对化用语；仅陈述真实肤感与成分适用人群。",
+        "blogger_boundary_check": "已核验博主边界：不露脸拍摄/出镜；仅居家/桌面场景，不拍门店或外部场地；不露脸出镜；仅居家桌面/手背实拍；禁用黑底红条"
+      },
+      "vbs_v3": {
+        "total": 93,
+        "E": 24,
+        "H": 16,
+        "S": 18,
+        "I": 15,
+        "P": 10,
+        "M": 10
+      },
+      "target_gates": {
+        "likes_target": ">=1000(冲3000+)",
+        "wcm_gate": ">=2.0x",
+        "slr_or_comment_gate": ">=0.30 或 评>=100"
+      }
+    },
+    {
+      "topic_id": "FX-20261226-B01-03",
+      "date": "2026-12-26",
+      "blogger_id": "c-ob-1797862535617-00ebfd6a",
+      "blogger_name": "成分党馒馒子",
+      "track_id": "ingredient_nerd",
+      "priority": "P1",
+      "effective_keywords": [],
+      "matched_effective_keywords": [],
+      "asset_completeness": "missing",
+      "ad_risk_level": "clean",
+      "ad_risk_score": 0,
+      "ad_risk_reasons": [],
+      "requires_manual_review": false,
+      "vertical": "skincare",
+      "format": "image_text",
+      "commercial_mode": "organic_only",
+      "persona_fit_reason": "匹配赛道 ingredient_nerd 与生效词「万紫千红新旧版对比」，契合 成分党馒馒子（B1）人设与物理边界。",
+      "history_dedup_check": {
+        "checked_history_count": 90,
+        "max_title_similarity": 0,
+        "last_same_sku_days_ago": null,
+        "conclusion": "已通过历史笔记标题/SKU/跨号查重，零撞车。"
+      },
+      "mix_bucket": "爆品横评避雷",
+      "viral_mechanism": "版本/真假争议引爆",
+      "search_core_query": "万紫千红新旧版对比",
+      "query_evidence": {
+        "source": "sku_controversy",
+        "search_note_count_30d": null,
+        "supply_band": "unmeasured",
+        "top1_likes": null,
+        "top1_slr": null,
+        "top5_median_slr": null,
+        "paid_rate_top5": null,
+        "lowfan_hit_500": null
+      },
+      "primary_sku_id": "wanziquanhong_cream",
+      "primary_sku_name": "万紫千红 润肤脂茉莉香铁盒",
+      "secondary_skus": [],
+      "angle_stance": "立足成分党馒馒子人设与真实实测视角，拆解万紫千红新旧版对比核心决策点",
+      "core_angle": "ingredient_nerd赛道「万紫千红新旧版对比」切入万紫千红新旧版对比（万紫千红 润肤脂茉莉香铁盒）",
+      "title_directions": [
+        "成分党馒馒子实测｜万紫千红新旧版对比怎么避坑不踩雷（万紫千红新旧版对比）",
+        "万紫千红 润肤脂茉莉香铁盒值不值？万紫千红新旧版对比真实体感与选型清单",
+        "别再瞎买！万紫千红新旧版对比场景下万紫千红新旧版对比实操拆解"
+      ],
+      "cover_hook_directions": [
+        "万紫千红新旧版对比怎么选",
+        "万紫千红新旧版对避坑清单"
+      ],
+      "recommended_template": "T7",
+      "core_thesis": "围绕「万紫千红新旧版对比」与搜词「万紫千红新旧版对比」，用T7结构输出可复制结论，避开历史同质表达。",
+      "ammo_pack": {
+        "verified_pain_points": [
+          "【实采·xhs-batch2·6篇】蜡质膏体油腻、吸收慢、上脸闷，多作手足/局部不宜全脸厚涂 / 茉莉香浓、香精重 / 铁盒取用不便需指腹化开，油膜残留沾屏幕键盘 / 功效有限、情怀与实效之争"
+        ],
+        "version_controversy": [
+          "【实采·xhs-batch2】香型混杂信号：6篇中除茉莉香外另有依兰香、鹅梨香反馈，非本茉莉香铁盒款。巡检须核香型，勿把其他香型评价归到本SKU"
+        ],
+        "real_reader_questions": [
+          "【实采·xhs-batch2】到底上脸还是只涂手足干裂？茉莉/依兰/鹅梨香型有什么区别、别买错香型？局部厚涂怎么用？是真有用还是情怀？"
+        ],
+        "benchmark_refs": []
+      },
+      "evidence_refs": [
+        "EV-04-wanziquanhong_cream"
+      ],
+      "guardrails": {
+        "compliance_notes": "禁写医疗根治/绝对化用语；仅陈述真实肤感与成分适用人群。",
+        "blogger_boundary_check": "已核验博主边界：不露脸拍摄/出镜；仅居家/桌面场景，不拍门店或外部场地；不露脸出镜；仅居家桌面/手背实拍；禁用黑底红条"
+      },
+      "vbs_v3": {
+        "total": 83,
+        "E": 22,
+        "H": 17,
+        "S": 13,
+        "I": 13,
+        "P": 9,
+        "M": 9
+      },
+      "target_gates": {
+        "likes_target": ">=500",
+        "wcm_gate": ">=2.0x",
+        "slr_or_comment_gate": ">=0.35 或 赞>=800"
+      }
+    },
+    {
+      "topic_id": "FX-20261226-B02-01",
+      "date": "2026-12-26",
+      "blogger_id": "c-ob-1798027708489-98417ec6",
+      "blogger_name": "静静",
+      "track_id": "ingredient_nerd",
+      "priority": "P0",
+      "effective_keywords": [],
+      "matched_effective_keywords": [],
+      "asset_completeness": "missing",
+      "ad_risk_level": "clean",
+      "ad_risk_score": 22,
+      "ad_risk_reasons": [
+        {
+          "rule_id": "AD-3B",
+          "dimension": "engagement_anomaly",
+          "severity": "low",
+          "score": 22,
+          "detail": "极低收藏高讨论流量贴（赞=1937, SLR=0.029, 评论=907）"
+        }
+      ],
+      "requires_manual_review": false,
+      "vertical": "skincare",
+      "format": "image_text",
+      "commercial_mode": "organic_only",
+      "persona_fit_reason": "匹配赛道 ingredient_nerd 与生效词「冬至一过痘痘全消」，契合 静静（B3）人设与物理边界。",
+      "history_dedup_check": {
+        "checked_history_count": 0,
+        "max_title_similarity": 0,
+        "last_same_sku_days_ago": null,
+        "conclusion": "已通过历史笔记标题/SKU/跨号查重，零撞车。"
+      },
+      "mix_bucket": "爆款翻拍洗稿",
+      "viral_mechanism": "低粉爆款结构翻拍",
+      "search_core_query": "冬至一过痘痘全消",
+      "query_evidence": {
+        "source": "viral_clone_7d",
+        "search_note_count_30d": null,
+        "supply_band": "unmeasured",
+        "top1_likes": null,
+        "top1_slr": null,
+        "top5_median_slr": null,
+        "paid_rate_top5": null,
+        "lowfan_hit_500": null
+      },
+      "primary_sku_id": "general_skincare",
+      "primary_sku_name": "护肤组合方案",
+      "secondary_skus": [],
+      "angle_stance": "立足静静人设与真实实测视角，拆解冬至一过痘痘全消核心决策点",
+      "core_angle": "ingredient_nerd赛道「冬至一过痘痘全消」切入冬至一过痘痘全消（护肤组合方案）",
+      "title_directions": [
+        "静静实测｜冬至一过痘痘全消怎么避坑不踩雷（冬至一过痘痘全消）",
+        "护肤组合方案值不值？冬至一过痘痘全消真实体感与选型清单",
+        "别再瞎买！冬至一过痘痘全消场景下冬至一过痘痘全消实操拆解"
+      ],
+      "cover_hook_directions": [
+        "冬至一过痘痘全消怎么选",
+        "冬至一过痘痘全消避坑清单"
+      ],
+      "recommended_template": "V1",
+      "core_thesis": "围绕「冬至一过痘痘全消」与搜词「冬至一过痘痘全消」，用V1结构输出可复制结论，避开历史同质表达。",
+      "ammo_pack": {
+        "verified_pain_points": [],
+        "version_controversy": [],
+        "real_reader_questions": [
+          "【灰豚评论分析实采】热词: 痘痘(8)/放过(4)/接接(3)/消失(2)/希望(1)/拥有(1)/不再(1)/全消(1)；情感: 正面15/中性1"
+        ],
+        "benchmark_refs": [
+          {
+            "ev_id": "EV-02-006",
+            "title": "冬至一过痘痘全消",
+            "note_url": "https://www.xiaohongshu.com/discovery/item/6b27b49b000000001203cdf6?xsec_token=CBAvpur7iDSnauoVPzlyoZJ7nd-nvbEYMqnDpmSa0_GZ4=&xsec_source=pc_feed",
+            "likes": 1937,
+            "slr": 0.029,
+            "why_ref": "实采热评与高互动结构借鉴：【灰豚评论分析实采】热词: 痘痘(8)/放过(4)/接接(3)/消失(2)/希望(1)/拥有(1)/不再(1)/全消(1"
+          }
+        ]
+      },
+      "evidence_refs": [
+        "EV-02-006"
+      ],
+      "guardrails": {
+        "compliance_notes": "禁写医疗根治/绝对化用语；仅陈述真实肤感与成分适用人群。",
+        "blogger_boundary_check": "已核验博主边界：不露脸拍摄/出镜；仅居家/桌面场景，不拍门店或外部场地"
+      },
+      "vbs_v3": {
+        "total": 90,
+        "E": 24,
+        "H": 14,
+        "S": 18,
+        "I": 15,
+        "P": 10,
+        "M": 9
+      },
+      "target_gates": {
+        "likes_target": ">=1000(冲3000+)",
+        "wcm_gate": ">=2.0x",
+        "slr_or_comment_gate": ">=0.30 或 赞>=1000"
+      }
+    },
+    {
+      "topic_id": "FX-20261226-B02-02",
+      "date": "2026-12-26",
+      "blogger_id": "c-ob-1798027708489-98417ec6",
+      "blogger_name": "静静",
+      "track_id": "ingredient_nerd",
+      "priority": "P0",
+      "effective_keywords": [],
+      "matched_effective_keywords": [],
+      "asset_completeness": "missing",
+      "ad_risk_level": "gray_zone",
+      "ad_risk_score": 58,
+      "ad_risk_reasons": [
+        {
+          "rule_id": "AD-1E",
+          "dimension": "single_item_promo",
+          "severity": "high",
+          "score": 30,
+          "detail": "搜索前5投流率极高 (paid_rate_top5=1)"
+        },
+        {
+          "rule_id": "AD-4A",
+          "dimension": "brand_search_divergence",
+          "severity": "medium",
+          "score": 28,
+          "detail": "自然搜索供给极低 (30d=103) 但商业投流率异常高 (1)"
+        }
+      ],
+      "requires_manual_review": true,
+      "vertical": "skincare",
+      "format": "image_text",
+      "commercial_mode": "organic_only",
+      "persona_fit_reason": "匹配赛道 ingredient_nerd 与生效词「果酸水去黑头」，契合 静静（B3）人设与物理边界。",
+      "history_dedup_check": {
+        "checked_history_count": 0,
+        "max_title_similarity": 0,
+        "last_same_sku_days_ago": null,
+        "conclusion": "已通过历史笔记标题/SKU/跨号查重，零撞车。"
+      },
+      "mix_bucket": "季节热词飙升",
+      "viral_mechanism": "赛道甜区卡位截流",
+      "search_core_query": "果酸水去黑头",
+      "query_evidence": {
+        "source": "huitun_sweet_spot",
+        "search_note_count_30d": 103,
+        "supply_band": "sweet_spot",
+        "top1_likes": 975,
+        "top1_slr": 0.584,
+        "top5_median_slr": 0.584,
+        "paid_rate_top5": 1,
+        "lowfan_hit_500": true
+      },
+      "primary_sku_id": "general_skincare",
+      "primary_sku_name": "护肤组合方案",
+      "secondary_skus": [],
+      "angle_stance": "立足静静人设与真实实测视角，拆解果酸水去黑头核心决策点",
+      "core_angle": "ingredient_nerd赛道「果酸水去黑头」切入果酸水去黑头（护肤组合方案）",
+      "title_directions": [
+        "静静实测｜果酸水去黑头怎么避坑不踩雷（果酸水去黑头）",
+        "护肤组合方案值不值？果酸水去黑头真实体感与选型清单",
+        "别再瞎买！果酸水去黑头场景下果酸水去黑头实操拆解"
+      ],
+      "cover_hook_directions": [
+        "果酸水去黑头怎么选",
+        "果酸水去黑头避坑清单"
+      ],
+      "recommended_template": "T1",
+      "core_thesis": "围绕「果酸水去黑头」与搜词「果酸水去黑头」，用T1结构输出可复制结论，避开历史同质表达。",
+      "ammo_pack": {
+        "verified_pain_points": [],
+        "version_controversy": [],
+        "real_reader_questions": [],
+        "benchmark_refs": []
+      },
+      "evidence_refs": [
+        "EV-01-SEARCH-008"
+      ],
+      "guardrails": {
+        "compliance_notes": "禁写医疗根治/绝对化用语；仅陈述真实肤感与成分适用人群。",
+        "blogger_boundary_check": "已核验博主边界：不露脸拍摄/出镜；仅居家/桌面场景，不拍门店或外部场地"
+      },
+      "vbs_v3": {
+        "total": 92,
+        "E": 22,
+        "H": 16,
+        "S": 20,
+        "I": 15,
+        "P": 9,
+        "M": 10
+      },
+      "target_gates": {
+        "likes_target": ">=1000(冲3000+)",
+        "wcm_gate": ">=2.0x",
+        "slr_or_comment_gate": ">=0.45 或 赞>=500"
+      }
+    },
+    {
+      "topic_id": "FX-20261226-B02-03",
+      "date": "2026-12-26",
+      "blogger_id": "c-ob-1798027708489-98417ec6",
+      "blogger_name": "静静",
+      "track_id": "ingredient_nerd",
+      "priority": "P0",
+      "effective_keywords": [],
+      "matched_effective_keywords": [],
+      "asset_completeness": "missing",
+      "ad_risk_level": "clean",
+      "ad_risk_score": 0,
+      "ad_risk_reasons": [],
+      "requires_manual_review": false,
+      "vertical": "skincare",
+      "format": "image_text",
+      "commercial_mode": "organic_only",
+      "persona_fit_reason": "匹配赛道 ingredient_nerd 与生效词「韩国oliveyoung护肤」，契合 静静（B3）人设与物理边界。",
+      "history_dedup_check": {
+        "checked_history_count": 0,
+        "max_title_similarity": 0,
+        "last_same_sku_days_ago": null,
+        "conclusion": "已通过历史笔记标题/SKU/跨号查重，零撞车。"
+      },
+      "mix_bucket": "常青搜索",
+      "viral_mechanism": "赛道甜区卡位截流",
+      "search_core_query": "韩国oliveyoung护肤",
+      "query_evidence": {
+        "source": "huitun_sweet_spot",
+        "search_note_count_30d": 996,
+        "supply_band": "sweet_spot",
+        "top1_likes": 4576,
+        "top1_slr": 0.699,
+        "top5_median_slr": 0.421,
+        "paid_rate_top5": 0.6,
+        "lowfan_hit_500": true
+      },
+      "primary_sku_id": "general_skincare",
+      "primary_sku_name": "护肤组合方案",
+      "secondary_skus": [],
+      "angle_stance": "立足静静人设与真实实测视角，拆解韩国oliveyoung护肤核心决策点",
+      "core_angle": "ingredient_nerd赛道「韩国oliveyoung护肤」切入韩国oliveyoung护肤（护肤组合方案）",
+      "title_directions": [
+        "静静实测｜韩国oliveyoung护肤怎么避坑不踩雷（韩国oliveyoung护肤）",
+        "护肤组合方案值不值？韩国oliveyoung护肤真实体感与选型清单",
+        "别再瞎买！韩国oliveyoung护肤场景下韩国oliveyoung护肤实操拆解"
+      ],
+      "cover_hook_directions": [
+        "韩国oliveyou怎么选",
+        "韩国olivey避坑清单"
+      ],
+      "recommended_template": "V1",
+      "core_thesis": "围绕「韩国oliveyoung护肤」与搜词「韩国oliveyoung护肤」，用V1结构输出可复制结论，避开历史同质表达。",
+      "ammo_pack": {
+        "verified_pain_points": [],
+        "version_controversy": [],
+        "real_reader_questions": [],
+        "benchmark_refs": []
+      },
+      "evidence_refs": [
+        "EV-01-SEARCH-002"
+      ],
+      "guardrails": {
+        "compliance_notes": "禁写医疗根治/绝对化用语；仅陈述真实肤感与成分适用人群。",
+        "blogger_boundary_check": "已核验博主边界：不露脸拍摄/出镜；仅居家/桌面场景，不拍门店或外部场地"
+      },
+      "vbs_v3": {
+        "total": 87,
+        "E": 22,
+        "H": 14,
+        "S": 20,
+        "I": 13,
+        "P": 9,
+        "M": 9
+      },
+      "target_gates": {
+        "likes_target": ">=1000(冲3000+)",
+        "wcm_gate": ">=2.0x",
+        "slr_or_comment_gate": ">=0.30 或 赞>=1000"
+      }
+    }
+  ]
+}

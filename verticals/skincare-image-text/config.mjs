@@ -37,6 +37,17 @@ export const VERTICAL_CONFIG = {
 
   allowedOutputTemplates: ['V1', 'V2', 'V3', 'T1', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'T8', 'T9'],
 
+  contentArchetypes: {
+    myth_bust_correction: { code: 'myth_bust_correction', name: '反常识辟谣 / 错误习惯纠错', defaultInteractionGoal: 'comment_debate', utilityPrior: 19, viralPrior: 20, slrGate: '>=0.30 或 赞>=1000' },
+    dual_sku_pk: { code: 'dual_sku_pk', name: '双品 / 多品 / 贵替平替横评 PK', defaultInteractionGoal: 'save_utility', utilityPrior: 18, viralPrior: 18, slrGate: '>=0.35 或 赞>=800' },
+    single_sku_deep_review: { code: 'single_sku_deep_review', name: '单品深度祛魅 / 值不值实测', defaultInteractionGoal: 'save_utility', utilityPrior: 17, viralPrior: 18, slrGate: '>=0.35 或 赞>=600' },
+    ingredient_decision_guide: { code: 'ingredient_decision_guide', name: '成分 / 浓度 / 肤质选型决策', defaultInteractionGoal: 'save_utility', utilityPrior: 19, viralPrior: 18, slrGate: '>=0.45 或 赞>=500' },
+    routine_step_tutorial: { code: 'routine_step_tutorial', name: '步骤跟练 / 搭配防搓泥公式', defaultInteractionGoal: 'save_utility', utilityPrior: 18, viralPrior: 17, slrGate: '>=0.45 或 赞>=500' },
+    curated_rank_list: { code: 'curated_rank_list', name: '红黑榜 / 避雷合集 / 精简清单', defaultInteractionGoal: 'save_utility', utilityPrior: 18, viralPrior: 19, slrGate: '>=0.40 或 赞>=800' },
+    pain_qa_diagnosis: { code: 'pain_qa_diagnosis', name: '痛点问诊 / 高频 Q&A / 素人求助共鸣', defaultInteractionGoal: 'comment_debate', utilityPrior: 17, viralPrior: 19, slrGate: '>=0.30 或 评>=100' },
+    version_upgrade_audit: { code: 'version_upgrade_audit', name: '新旧版改版 / 真假差异核查', defaultInteractionGoal: 'search_intent', utilityPrior: 18, viralPrior: 18, slrGate: '>=0.35 或 赞>=600' },
+  },
+
   mixBuckets: ['爆款翻拍洗稿', '情绪冲突爆击', '常青搜索', '爆品横评避雷', '季节热词飙升', '争议问诊讨论'],
 
   supplySweetSpot: {

@@ -1,0 +1,1865 @@
+{
+  "generatedAt": "2026-12-27T10:47:40.573Z",
+  "date": "2026-12-27",
+  "mode": "commander_flagship_v2",
+  "attempts": 1,
+  "autoRepaired": false,
+  "qaPassed": false,
+  "briefs": [
+    {
+      "topic_id": "FX-20261227-B01-01",
+      "date": "2026-12-27",
+      "blogger_id": "c-ob-1797862535617-00ebfd6a",
+      "blogger_name": "成分党馒馒子",
+      "track_id": "ingredient_nerd",
+      "priority": "P0",
+      "effective_keywords": [],
+      "matched_effective_keywords": [],
+      "dynamic_keywords_used": [
+        "韩国oliveyoung护肤"
+      ],
+      "topic_slot_role": "wild_viral_breakout",
+      "ctr_trigger_type": "qa_or_myth_bust",
+      "recommended_skin_id": "bm_180289e0_zhenhuan_memo_review",
+      "recommended_cover_mode": "zhenhuan_memo_cover",
+      "cover_ctr_hook": {
+        "headline": "隔年防晒会致癌？",
+        "sub_hook": "别慌！成分党拆解奥克立林",
+        "hero_visual_subject": "安热沙小金瓶实拍+备忘录辟谣大字（无露脸居家桌面）",
+        "translation_applied": false,
+        "source_cover_pattern": "借鉴EV-02-003/005双爆文恐慌钩子，升级为理性辟谣备忘录风"
+      },
+      "asset_completeness": "missing",
+      "ad_risk_level": "clean",
+      "ad_risk_score": 0,
+      "ad_risk_reasons": [],
+      "requires_manual_review": false,
+      "vertical": "skincare",
+      "format": "image_text",
+      "commercial_mode": "organic_only",
+      "persona_fit_reason": "野生追爆槽位｜「组件级拆解+理性辟谣」是成分党馒馒子（B1）最强权威锚点；甄嬛备忘录风适合承接高评论争议话题，规避黑底红条且不露脸居家桌面即可落地。",
+      "history_dedup_check": {
+        "checked_history_count": 90,
+        "max_title_similarity": 0,
+        "last_same_sku_days_ago": null,
+        "conclusion": "已核验博主历史笔记标题/SKU/同组跨号查重，零撞车（以F03/F04/F05机器复验为准）。"
+      },
+      "mix_bucket": "情绪冲突爆击",
+      "viral_mechanism": "恐慌辟谣+强评论争议（双爆款共鸣切口）",
+      "search_core_query": "隔年防晒奥克立林",
+      "query_evidence": {
+        "source": "viral_clone_7d",
+        "search_note_count_30d": null,
+        "supply_band": "unmeasured",
+        "top1_likes": 3806,
+        "top1_slr": 1.017,
+        "top5_median_slr": 0.89,
+        "paid_rate_top5": 0,
+        "lowfan_hit_500": true
+      },
+      "primary_sku_id": "anessa_gold_milk",
+      "primary_sku_name": "安热沙 小金瓶防晒乳 SPF50+ PA++++",
+      "secondary_skus": [
+        "Mistine 小黄帽水润防晒霜"
+      ],
+      "angle_stance": "不制造焦虑、不替品牌洗白：先拆解「防晒开封放一年=致癌物翻倍」的恐慌话术边界，讲清奥克立林降解条件与小金瓶这类高倍防晒开封后的真实风险（油膜分层/失效/刺激闷痘），给出普通人居家自检与换新标准。",
+      "core_angle": "野生追爆辟谣｜隔年防晒真会致癌？拆解奥克立林降解与安热沙开封自检",
+      "title_directions": [
+        "防晒放一年真会致癌？奥克立林真相",
+        "隔年防晒还能涂吗？先看这3个信号",
+        "小金瓶放久变味分层，真别硬往脸上涂"
+      ],
+      "cover_hook_directions": [
+        "隔年防晒会致癌？",
+        "别慌！成分党拆解奥克立林"
+      ],
+      "recommended_template": "V2",
+      "core_thesis": "用理性科普接住「隔年防晒恐慌」高评论争议：奥克立林在高温/长期放置下确有降解担忧，但更现实的问题是乳化失稳、防晒力下降与致敏闷痘；给出查配料表+看状态+定周期的居家判断法。",
+      "ammo_pack": {
+        "verified_pain_points": [
+          "【安热沙小金瓶防晒乳 SPF50+ PA++++】油油膜感、闷痘、气味刺鼻",
+          "【安热沙小金瓶防晒乳 SPF50+ PA++++】糊眼泛白",
+          "【安热沙小金瓶防晒乳 SPF50+ PA++++】后续底妆斑驳口罩蹭、与粉底打架",
+          "【安热沙小金瓶防晒乳 SPF50+ PA++++】晒伤疑假货（渠道归因）",
+          "【安热沙小金瓶防晒乳 SPF50+ PA++++】过敏疹痒敏感肌慎"
+        ],
+        "version_controversy": [],
+        "real_reader_questions": [
+          "【灰豚评论分析实采】热词: 防晒(29)/奥克(15)/立林(14)/成分(7)/笔记(5)/薇诺娜(4)/防晒霜(4)/大哥大(3)；情感: 正面14/中性32",
+          "【灰豚评论分析实采】热词: 防晒(18)/奥克(12)/立林(12)/防晒霜(5)/欧莱雅(4)/黛珂(4)/兰蔻菁(3)/小金(3)；情感: 正面9/中性25",
+          "【实采高频问】油皮痘肌能不能用、跟妆怎么不斑驳？要不要卸妆、补涂频率？怎么辨真假渠道？"
+        ],
+        "benchmark_refs": [
+          {
+            "ev_id": "EV-02-003",
+            "title": "澳洲丨防晒放一年 致癌物翻倍",
+            "note_url": "https://www.xiaohongshu.com/discovery/item/6b28c4ea000000000f031987?xsec_token=CBUopnfGLc4D5QiBTWxR9aDMDVEtUtA6_Phb1KEijsKm4=&xsec_source=pc_feed",
+            "likes": 3806,
+            "slr": 1.017,
+            "why_ref": "7日同源爆款（赞3806/藏3872/评2961/SLR 1.017），奥克立林话题天然高转发高辩论。"
+          },
+          {
+            "ev_id": "EV-02-005",
+            "title": "澳洲丨防晒放一年 致癌物翻倍",
+            "note_url": "https://www.xiaohongshu.com/discovery/item/6b2b107b0000000009019ab6?xsec_token=CBPyAJV_uv_z2CvB_WGGpKO6F0s0gUYfAsKuy1lzQ2drY=&xsec_source=pc_feed",
+            "likes": 3100,
+            "slr": 0.762,
+            "why_ref": "同作者二次验证爆文（赞3100/评3441/SLR 0.762），评论区高频点名小金瓶/欧莱雅/黛珂。"
+          }
+        ]
+      },
+      "evidence_refs": [
+        "EV-02-003",
+        "EV-02-005",
+        "EV-04-anessa_gold_milk"
+      ],
+      "guardrails": {
+        "compliance_notes": "禁写医疗根治/绝对化用语；仅陈述真实肤感、成分机理与适用人群；严禁编造检测数据或实测时长。",
+        "blogger_boundary_check": "已核验博主边界：不露脸出镜；仅居家桌面/手背实拍；禁用黑底红条；避免用恐慌性断定句（标题用疑问辟谣口吻）；匹配皮肤：bm_180289e0_zhenhuan_memo_review"
+      },
+      "vbs_v3": {
+        "total": 96,
+        "E": 24,
+        "H": 19,
+        "S": 19,
+        "I": 15,
+        "P": 10,
+        "M": 9
+      },
+      "target_gates": {
+        "likes_target": ">=1500(冲4000+)",
+        "wcm_gate": ">=2.5x",
+        "slr_or_comment_gate": "评论>=300 或 SLR>=0.50"
+      }
+    },
+    {
+      "topic_id": "FX-20261227-B01-02",
+      "date": "2026-12-27",
+      "blogger_id": "c-ob-1797862535617-00ebfd6a",
+      "blogger_name": "成分党馒馒子",
+      "track_id": "ingredient_nerd",
+      "priority": "P0",
+      "effective_keywords": [],
+      "matched_effective_keywords": [],
+      "dynamic_keywords_used": [
+        "传明酸精华怎么选",
+        "油橄榄精华退红"
+      ],
+      "topic_slot_role": "positioning_anchor",
+      "ctr_trigger_type": "qa_or_myth_bust",
+      "recommended_skin_id": "bm_0102cf14_zhishi_black_banner_review",
+      "recommended_cover_mode": "zhishi_black_banner",
+      "cover_ctr_hook": {
+        "headline": "优斐斯3%还是5%？",
+        "sub_hook": "玫瑰脂皮别盲跟！干绷结晶避坑",
+        "hero_visual_subject": "优斐斯3%瓶身居中+芝士风黑底白字浓度对比提示条（无露脸）",
+        "translation_applied": false,
+        "source_cover_pattern": "适配芝士黑底横幅皮肤：数字浓度反差制造高CTR"
+      },
+      "asset_completeness": "missing",
+      "ad_risk_level": "gray_zone",
+      "ad_risk_score": 28,
+      "ad_risk_reasons": [
+        {
+          "rule_id": "AD-1E",
+          "dimension": "single_item_promo",
+          "severity": "medium",
+          "score": 28,
+          "detail": "搜索词「传明酸精华怎么选」当前Top5投流率=1，但本选题严格按3%/5%浓度差与真实过敏/结晶痛点做中立拆解。"
+        }
+      ],
+      "requires_manual_review": true,
+      "vertical": "skincare",
+      "format": "image_text",
+      "commercial_mode": "organic_only",
+      "persona_fit_reason": "定位锚点槽位｜高客单/高认知度的功能成分浓度拆解，匹配馒馒子（B1）专业成分党心智；黑底横幅皮肤清晰传递「3% vs 5%」数字冲突，适合收藏长尾。",
+      "history_dedup_check": {
+        "checked_history_count": 90,
+        "max_title_similarity": 0,
+        "last_same_sku_days_ago": null,
+        "conclusion": "已核验博主历史笔记标题/SKU/同组跨号查重，零撞车（以F03/F04/F05机器复验为准）。"
+      },
+      "mix_bucket": "常青搜索",
+      "viral_mechanism": "低供给甜区搜索截流+浓度选择决策表",
+      "search_core_query": "传明酸精华怎么选",
+      "query_evidence": {
+        "source": "search_probe_30d",
+        "search_note_count_30d": 78,
+        "supply_band": "sweet_spot",
+        "top1_likes": 775,
+        "top1_slr": 0.64,
+        "top5_median_slr": 0.64,
+        "paid_rate_top5": 1,
+        "lowfan_hit_500": false
+      },
+      "primary_sku_id": "uface_tranexamic_3",
+      "primary_sku_name": "优斐斯 3%传明酸美白精华液",
+      "secondary_skus": [],
+      "angle_stance": "严禁把5%版本的红水泡过敏样本套到3%头上；按肤质耐受度、干绷结晶问题、项目后衔接窗口，帮读者一图分清优斐斯3%和5%各自适用谁、谁该绕道。",
+      "core_angle": "甜区搜索截流｜优斐斯传明酸3% vs 5%浓度边界、干绷结晶避坑与玫瑰脂皮警示",
+      "title_directions": [
+        "优斐斯传明酸3%和5%千万别买反！",
+        "传明酸越用越干还起白屑？看这篇就懂",
+        "3%还是5%？传明酸精华不翻车选购表"
+      ],
+      "cover_hook_directions": [
+        "优斐斯3%还是5%？",
+        "玫瑰脂皮别盲跟！干绷结晶避坑"
+      ],
+      "recommended_template": "T2",
+      "core_thesis": "切中30日仅78篇但SLR高达0.64的甜区搜索词：直接说清3%入门稳、5%翻车率高，特别标注干皮起白色结晶的打底解法及玫瑰/脂皮慎用提示。",
+      "ammo_pack": {
+        "verified_pain_points": [
+          "【优斐斯3%传明酸美白精华液】玫瑰脂皮大过敏自述",
+          "【优斐斯3%传明酸美白精华液】干绷白色结晶、干皮不适",
+          "【优斐斯3%传明酸美白精华液】5%版本红水泡（非3%）",
+          "【优斐斯3%传明酸美白精华液】效果不明显、浓度未明确样本多"
+        ],
+        "version_controversy": [
+          "【优斐斯】3%与5%浓度须区分，5%过敏反馈不可套3%（实采batch7）"
+        ],
+        "real_reader_questions": [
+          "【实采高频问】3%和5%选哪个？玫瑰脂皮",
+          "【实采高频问】敏感肌能不能用？结晶干绷怎么打底、项目后能用吗？"
+        ],
+        "benchmark_refs": []
+      },
+      "evidence_refs": [
+        "EV-01-SEARCH-010",
+        "EV-04-uface_tranexamic_3"
+      ],
+      "guardrails": {
+        "compliance_notes": "禁写医疗根治/绝对化用语；仅陈述真实肤感、成分机理与适用人群；严禁编造检测数据或实测时长。",
+        "blogger_boundary_check": "已核验博主边界：不露脸出镜；仅居家桌面/手背实拍；严格区分3%与5%真实痛点归因；注：皮肤为bm_0102cf14_zhishi_black_banner_review（黑底白字横幅，禁用黑底红条）。"
+      },
+      "vbs_v3": {
+        "total": 88,
+        "E": 21,
+        "H": 16,
+        "S": 17,
+        "I": 14,
+        "P": 11,
+        "M": 9
+      },
+      "target_gates": {
+        "likes_target": ">=600(高收藏)",
+        "wcm_gate": ">=2.0x",
+        "slr_or_comment_gate": "SLR>=0.45"
+      }
+    },
+    {
+      "topic_id": "FX-20261227-B01-03",
+      "date": "2026-12-27",
+      "blogger_id": "c-ob-1797862535617-00ebfd6a",
+      "blogger_name": "成分党馒馒子",
+      "track_id": "ingredient_nerd",
+      "priority": "P1",
+      "effective_keywords": [],
+      "matched_effective_keywords": [],
+      "dynamic_keywords_used": [
+        "达尔肤杏仁酸浓度",
+        "果酸水去黑头"
+      ],
+      "topic_slot_role": "positioning_anchor",
+      "ctr_trigger_type": "bottle_single_hero",
+      "recommended_skin_id": "bm_0102cf14_zhishi_black_banner_review",
+      "recommended_cover_mode": "zhishi_black_banner",
+      "cover_ctr_hook": {
+        "headline": "VC越涂越黄真相",
+        "sub_hook": "是氧化失效？还是角质层染色",
+        "hero_visual_subject": "科兰黎抗氧1号次抛实拍+棉片微黄对比（居家桌面，无露脸）",
+        "translation_applied": false,
+        "source_cover_pattern": "芝士黑底横幅单品祛魅：直戳高搜痛点词"
+      },
+      "asset_completeness": "missing",
+      "ad_risk_level": "gray_zone",
+      "ad_risk_score": 25,
+      "ad_risk_reasons": [
+        {
+          "rule_id": "AD-1E",
+          "dimension": "single_item_promo",
+          "severity": "medium",
+          "score": 25,
+          "detail": "搜索词「VC精华氧化发黄」Top5投流率=1，本篇借高互动词面拆解「发黄染枕巾+刺痛反黑」真实痛点。"
+        }
+      ],
+      "requires_manual_review": true,
+      "vertical": "skincare",
+      "format": "image_text",
+      "commercial_mode": "organic_only",
+      "persona_fit_reason": "定位锚点槽位｜中高价位VC痛点祛魅极符合馒馒子（B1）mid_high价格带，且与前两条形成「防晒辟谣(V2)+传明酸选型(T2)+VC痛点祛魅(T6)」三模板矩阵。",
+      "history_dedup_check": {
+        "checked_history_count": 90,
+        "max_title_similarity": 0,
+        "last_same_sku_days_ago": null,
+        "conclusion": "已核验博主历史笔记标题/SKU/同组跨号查重，零撞车（以F03/F04/F05机器复验为准）。"
+      },
+      "mix_bucket": "爆品横评避雷",
+      "viral_mechanism": "高搜索均赞(Top1 3955赞)+反常识痛点祛魅",
+      "search_core_query": "VC精华氧化发黄",
+      "query_evidence": {
+        "source": "search_probe_30d",
+        "search_note_count_30d": 179,
+        "supply_band": "sweet_spot",
+        "top1_likes": 3955,
+        "top1_slr": 0.508,
+        "top5_median_slr": 0.573,
+        "paid_rate_top5": 1,
+        "lowfan_hit_500": false
+      },
+      "primary_sku_id": "galenic_vc_serum",
+      "primary_sku_name": "科兰黎 抗氧1号VC精华",
+      "secondary_skus": [],
+      "angle_stance": "戳破「VC涂完变黄=氧化废了」的单一误区，以高价粉液次抛科兰黎抗氧1号为样本，拆解角质层染色、枕巾沾黄、刺痛爆皮和「用完整组没变白」的两极成因，给足建立耐受与防晒配合要点。",
+      "core_angle": "甜区痛点祛魅｜VC越涂越黄是氧化还是角质染色？科兰黎抗氧1号实采避坑",
+      "title_directions": [
+        "VC精华涂完反而更黄？原因在这！",
+        "科兰黎抗氧1号智商税？真实槽点全说清",
+        "早C发黄沾枕巾怎么办？3招直接止损"
+      ],
+      "cover_hook_directions": [
+        "VC越涂越黄真相",
+        "是氧化失效？还是角质层染色"
+      ],
+      "recommended_template": "T6",
+      "core_thesis": "「VC精华氧化发黄」30d仅179篇但总赞超3万、Top1赞3955：用科兰黎次抛的真实槽点讲清氧化 vs 染色 vs 用量过量，并给出白天搭防晒与一周频率建议。",
+      "ammo_pack": {
+        "verified_pain_points": [
+          "【科兰黎抗氧1号VC精华】用完整组",
+          "【科兰黎抗氧1号VC精华】12组自述无变白、效果两极",
+          "【科兰黎抗氧1号VC精华】刺痛酥麻、敏感肌慎、反黑爆皮自述",
+          "【科兰黎抗氧1号VC精华】贵、智商税质疑",
+          "【科兰黎抗氧1号VC精华】粉液次抛操作麻烦、枕巾染黄",
+          "【科兰黎抗氧1号VC精华】用量频率与防晒搭配不清"
+        ],
+        "version_controversy": [],
+        "real_reader_questions": [
+          "【实采高频问】一周几次、半包还是整包？敏皮怎么建立耐受？白天用要不要防晒、后续怎么叠？"
+        ],
+        "benchmark_refs": []
+      },
+      "evidence_refs": [
+        "EV-01-SEARCH-022",
+        "EV-04-galenic_vc_serum"
+      ],
+      "guardrails": {
+        "compliance_notes": "禁写医疗根治/绝对化用语；仅陈述真实肤感、成分机理与适用人群；严禁编造检测数据或实测时长。",
+        "blogger_boundary_check": "已核验博主边界：不露脸出镜；仅居家桌面/手背实拍；客观呈现效果两极反馈；禁用黑底红条；匹配皮肤：bm_0102cf14_zhishi_black_banner_review"
+      },
+      "vbs_v3": {
+        "total": 87,
+        "E": 21,
+        "H": 15,
+        "S": 17,
+        "I": 14,
+        "P": 11,
+        "M": 9
+      },
+      "target_gates": {
+        "likes_target": ">=650",
+        "wcm_gate": ">=2.0x",
+        "slr_or_comment_gate": "SLR>=0.45"
+      }
+    },
+    {
+      "topic_id": "FX-20261227-B02-01",
+      "date": "2026-12-27",
+      "blogger_id": "c-ob-1797865108529-4967bebe",
+      "blogger_name": "可可爱护肤（成分党版）",
+      "track_id": "ingredient_nerd",
+      "priority": "P0",
+      "effective_keywords": [
+        "百元成分替代",
+        "敏肌温和刷酸",
+        "平价精华红黑榜"
+      ],
+      "matched_effective_keywords": [],
+      "dynamic_keywords_used": [
+        "干敏皮精简护肤"
+      ],
+      "topic_slot_role": "wild_viral_breakout",
+      "ctr_trigger_type": "pure_text_debate",
+      "recommended_skin_id": "bm_180289e0_zhenhuan_memo_review",
+      "recommended_cover_mode": "zhenhuan_memo_cover",
+      "cover_ctr_hook": {
+        "headline": "嘴唇越涂越干真相",
+        "sub_hook": "秋冬爆皮自查：先看牙膏和厚涂",
+        "hero_visual_subject": "纯文字备忘录排查清单+Haa润唇膏静物角落点缀（零露脸无嘴部特写）",
+        "translation_applied": true,
+        "source_cover_pattern": "原爆文EV-02-001为204粉素人实拍嘴部求助贴，已转译为无露脸甄嬛备忘录风自查卡"
+      },
+      "asset_completeness": "missing",
+      "ad_risk_level": "clean",
+      "ad_risk_score": 0,
+      "ad_risk_reasons": [],
+      "requires_manual_review": false,
+      "vertical": "skincare",
+      "format": "image_text",
+      "commercial_mode": "organic_only",
+      "persona_fit_reason": "野生追爆槽位｜精准匹配可可爱护肤（B4/平价affordable）定位；原爆文是嘴部求助帖，已做「不露脸备忘录转译」并禁用医疗诊断宣称。",
+      "history_dedup_check": {
+        "checked_history_count": 62,
+        "max_title_similarity": 0,
+        "last_same_sku_days_ago": null,
+        "conclusion": "已核验博主历史笔记标题/SKU/同组跨号查重，零撞车（以F03/F04/F05机器复验为准）。"
+      },
+      "mix_bucket": "争议问诊讨论",
+      "viral_mechanism": "素人高痛点转译+评论区高频破案点（牙膏/舔嘴/厚涂）",
+      "search_core_query": "秋冬唇炎润唇膏",
+      "query_evidence": {
+        "source": "viral_clone_7d",
+        "search_note_count_30d": null,
+        "supply_band": "unmeasured",
+        "top1_likes": 8913,
+        "top1_slr": 0.434,
+        "top5_median_slr": 0.434,
+        "paid_rate_top5": 0,
+        "lowfan_hit_500": true
+      },
+      "primary_sku_id": "haa_lip_balm",
+      "primary_sku_name": "Haa 神经酰胺润唇膏",
+      "secondary_skus": [],
+      "angle_stance": "把原爆文「露嘴求助唇炎」的素人口吻，翻译成无露脸可拍的「成分党排查清单」：严禁下医疗诊断，只梳理评论区高频自查线索（含氟/薄荷牙膏残留、润唇膏香精刺激、错误厚涂顺序），并顺带讲清平价神经酰胺润唇膏适用场景。",
+      "core_angle": "素人痛点转译｜嘴唇秋冬莫名起皮干裂？先别急着瞎买润唇膏，先排查牙膏和习惯",
+      "title_directions": [
+        "秋冬嘴唇莫名起皮像唇炎？先查牙膏",
+        "嘴唇越涂越干起白屑？这3步别做反",
+        "百元内护唇避雷：香精厚涂反而更糟"
+      ],
+      "cover_hook_directions": [
+        "嘴唇越涂越干真相",
+        "秋冬爆皮自查：先看牙膏和厚涂"
+      ],
+      "recommended_template": "T8",
+      "core_thesis": "承接204粉爆8913赞/2501评的当周最大野生痛点：不模仿露嘴图，改用备忘录Q&A给出牙膏残留+刺激性润唇膏+厚涂时机3步排查，引导评论区晒自用唇膏互动。",
+      "ammo_pack": {
+        "verified_pain_points": [],
+        "version_controversy": [],
+        "real_reader_questions": [
+          "【灰豚评论分析实采】热词: 唇炎(42)/唇膏(21)/嘴巴(7)/牙膏(7)/厚涂(6)/嘴唇(6)/一直(6)/太干(5)；情感: 正面45/负面2/中性33",
+          "【合规转译】持续红肿渗液务必线下看皮肤科，本篇仅做日常护理习惯与成分排查。"
+        ],
+        "benchmark_refs": [
+          {
+            "ev_id": "EV-02-001",
+            "title": "家人们秋冬嘴巴这样是为啥呀？毫无征兆🥹",
+            "note_url": "https://www.xiaohongshu.com/discovery/item/6b28b17700000000140196f9?xsec_token=CB9FuFgSTrY6T5_Jj8rC9ilF0Eh0eKfwcLHPhtIK1LF7k=&xsec_source=pc_feed",
+            "likes": 8913,
+            "slr": 0.434,
+            "why_ref": "7日野生低粉爆文（204粉→赞8913/藏3865/评2501/转2512），评论热词「唇炎(42)/唇膏(21)/牙膏(7)/厚涂(6)」直接印证高痛点。"
+          }
+        ]
+      },
+      "evidence_refs": [
+        "EV-02-001",
+        "EV-04-haa_lip_balm"
+      ],
+      "guardrails": {
+        "compliance_notes": "禁写医疗根治/绝对化用语；仅陈述真实肤感、成分机理与适用人群；严禁编造检测数据或实测时长。",
+        "blogger_boundary_check": "已核验博主边界：不露脸出镜；严禁出现唇炎治愈/诊断宣称，仅做日常护理与成分避坑；匹配皮肤：bm_180289e0_zhenhuan_memo_review（translation_applied=true）"
+      },
+      "vbs_v3": {
+        "total": 95,
+        "E": 25,
+        "H": 18,
+        "S": 18,
+        "I": 15,
+        "P": 10,
+        "M": 9
+      },
+      "target_gates": {
+        "likes_target": ">=1200(冲3500+)",
+        "wcm_gate": ">=2.5x",
+        "slr_or_comment_gate": "评论>=200 或 SLR>=0.40"
+      }
+    },
+    {
+      "topic_id": "FX-20261227-B02-02",
+      "date": "2026-12-27",
+      "blogger_id": "c-ob-1797865108529-4967bebe",
+      "blogger_name": "可可爱护肤（成分党版）",
+      "track_id": "ingredient_nerd",
+      "priority": "P0",
+      "effective_keywords": [
+        "百元成分替代",
+        "敏肌温和刷酸",
+        "平价精华红黑榜"
+      ],
+      "matched_effective_keywords": [
+        "百元成分替代",
+        "平价精华红黑榜"
+      ],
+      "dynamic_keywords_used": [
+        "干敏皮精简护肤"
+      ],
+      "topic_slot_role": "positioning_anchor",
+      "ctr_trigger_type": "bottle_pk_or_grid",
+      "recommended_skin_id": "bm_180289e0_zhenhuan_memo_review",
+      "recommended_cover_mode": "zhenhuan_memo_cover",
+      "cover_ctr_hook": {
+        "headline": "百元过日子护肤",
+        "sub_hook": "抛弃大牌后的干敏皮省钱清单",
+        "hero_visual_subject": "丝塔芙大白罐+大宝SOD蜜极简桌面静物拼摆+备忘录大字（无露脸）",
+        "translation_applied": false,
+        "source_cover_pattern": "翻拍EV-02-010「抛弃一切大牌进入纯过日子护肤尽头」高赞高藏情绪结构"
+      },
+      "asset_completeness": "missing",
+      "ad_risk_level": "clean",
+      "ad_risk_score": 0,
+      "ad_risk_reasons": [],
+      "requires_manual_review": false,
+      "vertical": "skincare",
+      "format": "image_text",
+      "commercial_mode": "organic_only",
+      "persona_fit_reason": "定位锚点槽位｜直接命中ShowMe有效定位词「百元成分替代 / 平价精华红黑榜」与affordable价格带，无露脸桌面即可完成。",
+      "history_dedup_check": {
+        "checked_history_count": 62,
+        "max_title_similarity": 0,
+        "last_same_sku_days_ago": null,
+        "conclusion": "已核验博主历史笔记标题/SKU/同组跨号查重，零撞车（以F03/F04/F05机器复验为准）。"
+      },
+      "mix_bucket": "爆款翻拍洗稿",
+      "viral_mechanism": "反消费主义情绪共鸣（抛弃大牌）+干敏皮高搜索甜区(n=777)",
+      "search_core_query": "平价过日子面霜",
+      "query_evidence": {
+        "source": "search_probe_30d",
+        "search_note_count_30d": 777,
+        "supply_band": "sweet_spot",
+        "top1_likes": 2065,
+        "top1_slr": 0.969,
+        "top5_median_slr": 0.491,
+        "paid_rate_top5": 0.8,
+        "lowfan_hit_500": false
+      },
+      "primary_sku_id": "cetaphil_cream_tub",
+      "primary_sku_name": "丝塔芙 致润保湿霜（大白罐）",
+      "secondary_skus": [
+        "大宝 SOD蜜经典滋润乳液"
+      ],
+      "angle_stance": "借「抛弃大牌纯过日子」的情绪钩子，做真正百元内精简护肤尽头拆解：用丝塔芙大白罐（重点提醒含烟酰胺版刺激与新批次变稀争议）搭平价乳液，讲清干敏皮秋冬怎么省钱不烂脸。",
+      "core_angle": "百元成分替代｜抛弃大牌后，我的秋冬过日子精简清单（丝塔芙大白罐避坑）",
+      "title_directions": [
+        "抛弃大牌！百元过日子护肤尽头清单",
+        "丝塔芙大白罐别乱上脸？这版本会刺激",
+        "干敏皮秋冬省钱护肤：2件就够过冬"
+      ],
+      "cover_hook_directions": [
+        "百元过日子护肤",
+        "抛弃大牌后的干敏皮省钱清单"
+      ],
+      "recommended_template": "T3",
+      "core_thesis": "把EV-02-010的高收藏情绪（SLR 0.87）与EV-01-SEARCH-038干敏皮甜区（总赞13万）合二为一，用大白罐真实版本坑（烟酰胺刺激/批次变稀）建立可信赖平价替代人设。",
+      "ammo_pack": {
+        "verified_pain_points": [
+          "【丝塔芙致润保湿霜（大白罐）】上脸闷痘、过敏痒起小疙瘩（眼皮脖子）",
+          "【丝塔芙致润保湿霜（大白罐）】膏体厚重油润需掌心乳化，油皮厚重、用量大",
+          "【丝塔芙致润保湿霜（大白罐）】含烟酰胺版本刺激争议",
+          "【丝塔芙致润保湿霜（大白罐）】新批次膏体明显变稀、批次不稳定，疑似换版",
+          "【丝塔芙致润保湿霜（大白罐）】假货",
+          "【丝塔芙致润保湿霜（大白罐）】脸、身体、儿童用法混杂"
+        ],
+        "version_controversy": [
+          "【丝塔芙】【实采·xhs-batch2】版本争议：含烟酰胺版刺激、版本选择易错；新批次变稀引发换版/假货疑问。待运营核官方现售版本成分与渠道真伪"
+        ],
+        "real_reader_questions": [
+          "【灰豚评论分析实采】热词: 适合(4)/粉饼(3)/油皮(2)/好用(1)/皮能(1)/薄薄的(1)/完单(1)/空调(1)；情感: 正面8/中性7",
+          "【实采高频问】到底上脸还是涂身体？儿童",
+          "【实采高频问】湿疹能不能用？含烟酰胺版怎么辨？厚敷当面膜要不要洗掉？与激素药膏要间隔多久？真假怎么辨？"
+        ],
+        "benchmark_refs": [
+          {
+            "ev_id": "EV-02-010",
+            "title": "抛弃一切大牌进入纯过日子的护肤尽头",
+            "note_url": "https://www.xiaohongshu.com/explore/6b2ce89c0000000009015d27?xhsshare=CopyLink",
+            "likes": 810,
+            "slr": 0.87,
+            "why_ref": "高藏常青爆文（赞810/藏705/SLR 0.87），「抛弃大牌过日子」天然契合可可爱百元替代人设。"
+          }
+        ]
+      },
+      "evidence_refs": [
+        "EV-02-010",
+        "EV-01-SEARCH-038",
+        "EV-04-cetaphil_cream_tub"
+      ],
+      "guardrails": {
+        "compliance_notes": "禁写医疗根治/绝对化用语；仅陈述真实肤感、成分机理与适用人群；严禁编造检测数据或实测时长。",
+        "blogger_boundary_check": "已核验博主边界：不露脸出镜；禁用医疗宣称（不提湿疹根治/代替药膏）；匹配皮肤：bm_180289e0_zhenhuan_memo_review"
+      },
+      "vbs_v3": {
+        "total": 90,
+        "E": 21,
+        "H": 16,
+        "S": 19,
+        "I": 14,
+        "P": 11,
+        "M": 9
+      },
+      "target_gates": {
+        "likes_target": ">=700(高收藏)",
+        "wcm_gate": ">=2.0x",
+        "slr_or_comment_gate": "SLR>=0.50"
+      }
+    },
+    {
+      "topic_id": "FX-20261227-B02-03",
+      "date": "2026-12-27",
+      "blogger_id": "c-ob-1797865108529-4967bebe",
+      "blogger_name": "可可爱护肤（成分党版）",
+      "track_id": "ingredient_nerd",
+      "priority": "P1",
+      "effective_keywords": [
+        "百元成分替代",
+        "敏肌温和刷酸",
+        "平价精华红黑榜"
+      ],
+      "matched_effective_keywords": [
+        "敏肌温和刷酸"
+      ],
+      "dynamic_keywords_used": [
+        "水杨酸壬二酸搭配"
+      ],
+      "topic_slot_role": "positioning_anchor",
+      "ctr_trigger_type": "bottle_pk_or_grid",
+      "recommended_skin_id": "bm_0102cf14_zhishi_black_banner_review",
+      "recommended_cover_mode": "zhishi_black_banner",
+      "cover_ctr_hook": {
+        "headline": "敏肌刷酸选几%？",
+        "sub_hook": "6% vs 8% 杏仁酸耐受梯度表",
+        "hero_visual_subject": "达尔肤杏仁酸双瓶对比（无露脸，搭配芝士风黑底白字横幅）",
+        "translation_applied": false,
+        "source_cover_pattern": "芝士黑底横幅+清晰双浓度对比，强化干货收藏预期"
+      },
+      "asset_completeness": "partial",
+      "ad_risk_level": "gray_zone",
+      "ad_risk_score": 25,
+      "ad_risk_reasons": [
+        {
+          "rule_id": "AD-1E",
+          "dimension": "single_item_promo",
+          "severity": "medium",
+          "score": 25,
+          "detail": "搜索词「达尔肤杏仁酸浓度」Top5投流率=1，但低粉爆文率高(lowfan_cnt=2, 均赞312.8)，按浓度科普切入。"
+        }
+      ],
+      "requires_manual_review": true,
+      "vertical": "skincare",
+      "format": "image_text",
+      "commercial_mode": "organic_only",
+      "persona_fit_reason": "定位锚点槽位｜直击可可爱ShowMe有效定位词「敏肌温和刷酸」，同时与B02-01(T8备忘录)、B02-02(T3清单)错开皮肤与模板，切换为芝士黑底横幅T5决策表。",
+      "history_dedup_check": {
+        "checked_history_count": 62,
+        "max_title_similarity": 0,
+        "last_same_sku_days_ago": null,
+        "conclusion": "已核验博主历史笔记标题/SKU/同组跨号查重，零撞车（以F03/F04/F05机器复验为准）。"
+      },
+      "mix_bucket": "常青搜索",
+      "viral_mechanism": "低粉高产甜区词(n=70/Top1赞1455/SLR 0.7)+决策表收藏钩子",
+      "search_core_query": "达尔肤杏仁酸浓度",
+      "query_evidence": {
+        "source": "search_probe_30d",
+        "search_note_count_30d": 70,
+        "supply_band": "sweet_spot",
+        "top1_likes": 1455,
+        "top1_slr": 0.7,
+        "top5_median_slr": 0.585,
+        "paid_rate_top5": 1,
+        "lowfan_hit_500": true
+      },
+      "primary_sku_id": "drwu_mandelic_8",
+      "primary_sku_name": "DR.WU达尔肤 8%杏仁酸精华",
+      "secondary_skus": [
+        "DR.WU达尔肤 6%杏仁酸精华"
+      ],
+      "angle_stance": "瞄准「敏肌不敢刷酸、怕爆皮翻车」的犹豫党，用一张浓度阶梯对比表说清6%和8%到底怎么选、建立耐受的正确间隔和修护打底顺序，不夸大祛痘效果。",
+      "core_angle": "敏肌温和刷酸｜达尔肤6%和8%杏仁酸浓度表：新手建立耐受防翻车",
+      "title_directions": [
+        "敏肌温和刷酸怎么选？杏仁酸浓度表",
+        "达尔肤6%还是8%？别一上来就猛涂",
+        "秋冬刷酸老爆皮？看懂这3条再动手"
+      ],
+      "cover_hook_directions": [
+        "敏肌刷酸选几%？",
+        "6% vs 8% 杏仁酸耐受梯度表"
+      ],
+      "recommended_template": "T5",
+      "core_thesis": "「达尔肤杏仁酸浓度」30d仅70篇却跑出21,898总赞与2篇低粉爆文，SLR 0.585；直接给敏肌一张可保存抄作业的浓度阶梯+频次建议表。",
+      "ammo_pack": {
+        "verified_pain_points": [],
+        "version_controversy": [],
+        "real_reader_questions": [
+          "【选题切入】新手/偏敏肤质先从6%开始还是直接8%？建立耐受隔几天用一次？",
+          "【选题切入】秋冬刷酸后怎么搭基础保湿面霜减少起皮刺痛？"
+        ],
+        "benchmark_refs": []
+      },
+      "evidence_refs": [
+        "EV-01-SEARCH-060",
+        "EV-04-drwu_mandelic_8"
+      ],
+      "guardrails": {
+        "compliance_notes": "禁写医疗根治/绝对化用语；仅陈述真实肤感、成分机理与适用人群；严禁编造检测数据或实测时长。",
+        "blogger_boundary_check": "已核验博主边界：不露脸出镜；禁用医疗宣称；不承诺刷酸治愈闭口痘痘，仅陈述温和建立耐受建议；匹配皮肤：bm_0102cf14_zhishi_black_banner_review"
+      },
+      "vbs_v3": {
+        "total": 88,
+        "E": 21,
+        "H": 15,
+        "S": 18,
+        "I": 14,
+        "P": 11,
+        "M": 9
+      },
+      "target_gates": {
+        "likes_target": ">=650(高收藏)",
+        "wcm_gate": ">=2.0x",
+        "slr_or_comment_gate": "SLR>=0.50"
+      }
+    },
+    {
+      "topic_id": "FX-20261227-B03-01",
+      "date": "2026-12-27",
+      "blogger_id": "c-ob-1798010707533-733921f1",
+      "blogger_name": "梨的护肤日常",
+      "track_id": "oily_acne",
+      "priority": "P0",
+      "effective_keywords": [
+        "油痘肌护肤",
+        "控油去闭口",
+        "刷酸不翻车",
+        "油皮控油水乳",
+        "闭口粉刺清理",
+        "夏季精简护肤"
+      ],
+      "matched_effective_keywords": [
+        "油痘肌护肤",
+        "控油去闭口"
+      ],
+      "dynamic_keywords_used": [
+        "控油去闭口"
+      ],
+      "topic_slot_role": "wild_viral_breakout",
+      "ctr_trigger_type": "real_step_or_pain_demo",
+      "recommended_skin_id": "skin_oily_acne_real_photo",
+      "recommended_cover_mode": "real_photo_zero_text",
+      "cover_ctr_hook": {
+        "headline": "姜乘澜去黑头实测",
+        "sub_hook": "逐本乳化踩坑点一次讲清",
+        "hero_visual_subject": "居家洗手台/桌面无露脸实拍：逐本卸妆油+乳化手背对比（零字或极简标签）",
+        "translation_applied": false,
+        "source_cover_pattern": "契合oily_acne真实实拍皮肤：原生态洗手台质感+乳化前后对比"
+      },
+      "asset_completeness": "missing",
+      "ad_risk_level": "gray_zone",
+      "ad_risk_score": 26,
+      "ad_risk_reasons": [
+        {
+          "rule_id": "AD-1E",
+          "dimension": "single_item_promo",
+          "severity": "medium",
+          "score": 26,
+          "detail": "搜索词「逐本卸妆油乳化」Top5投流率=1（原01评估高风险），但本选题主证据为干净自然流高藏爆文EV-02-009（赞1370/藏1465/SLR=1.069），只拆解乳化手法与避坑。"
+        }
+      ],
+      "requires_manual_review": true,
+      "vertical": "skincare",
+      "format": "image_text",
+      "commercial_mode": "organic_only",
+      "persona_fit_reason": "野生追爆槽位｜梨拥有real_photo_zero_text真实实拍皮肤，天然适合承接去黑头乳化手部实操（不露脸、不编造未做过的多周打卡结果），且完全无过季「夏」字词。",
+      "history_dedup_check": {
+        "checked_history_count": 60,
+        "max_title_similarity": 0,
+        "last_same_sku_days_ago": null,
+        "conclusion": "已核验博主历史笔记标题/SKU/同组跨号查重，零撞车（以F03/F04/F05机器复验为准）。"
+      },
+      "mix_bucket": "爆款翻拍洗稿",
+      "viral_mechanism": "热门跟练法翻拍(SLR 1.069)+手部乳化实测步骤",
+      "search_core_query": "逐本卸妆油乳化",
+      "query_evidence": {
+        "source": "viral_clone_7d",
+        "search_note_count_30d": 27,
+        "supply_band": "sweet_spot",
+        "top1_likes": 1054,
+        "top1_slr": 0.623,
+        "top5_median_slr": 0.654,
+        "paid_rate_top5": 1,
+        "lowfan_hit_500": true
+      },
+      "primary_sku_id": "zhuben_cleansing_oil",
+      "primary_sku_name": "逐本 清欢植萃卸妆油",
+      "secondary_skus": [],
+      "angle_stance": "借当周「姜乘澜去黑头」高藏跟练热度，不吹神效、不编造连续打卡结果，只用油皮手背/桌面居家实测还原逐本清欢款乳化手法与5大翻车槽点（辣眼糊眼、残留油垢需二次洁面、闭口疑问、四款区别）。",
+      "core_angle": "热门跟练拆解｜姜乘澜去黑头油皮跟练：逐本卸妆油乳化步骤与避坑真相",
+      "title_directions": [
+        "姜乘澜去黑头真有用？油皮实测跟练",
+        "逐本卸妆油总闷闭口？乳化步骤做反了",
+        "油皮卸妆油怎么不糊眼？附清欢款实测"
+      ],
+      "cover_hook_directions": [
+        "姜乘澜去黑头实测",
+        "逐本乳化踩坑点一次讲清"
+      ],
+      "recommended_template": "T9",
+      "core_thesis": "EV-02-009刚验证「姜乘澜去黑头跟练」藏赞比高达1.069，搭配逐本清欢实采痛点（辣眼/残留/乳化疑问），用梨的真实无露脸实拍手法吃满高收藏自然流。",
+      "ammo_pack": {
+        "verified_pain_points": [
+          "【逐本清欢植萃卸妆油】辣眼糊眼",
+          "【逐本清欢植萃卸妆油】卸不干净残留油垢、需二次洁面",
+          "【逐本清欢植萃卸妆油】闭口自述、乳化手法疑问",
+          "【逐本清欢植萃卸妆油】疑盗版真假渠道",
+          "【逐本清欢植萃卸妆油】浓妆需选其他款、四款区别不清"
+        ],
+        "version_controversy": [],
+        "real_reader_questions": [
+          "【灰豚评论分析实采】热词: 卸妆(4)/黑头(3)/棉片(3)/推荐(3)/B5(3)/毛孔(3)/清洁(2)/不会(2)；情感: 正面6/负面1/中性15",
+          "【实采高频问】清欢款适合什么妆容、浓妆选哪款？要不要二次洁面、怎么乳化？怎么辨真假？"
+        ],
+        "benchmark_refs": [
+          {
+            "ev_id": "EV-02-009",
+            "title": "姜乘澜去黑头方法真的有用（附跟练步骤）",
+            "note_url": "https://www.xiaohongshu.com/discovery/item/6b28eda60000000026011199?xsec_token=CBsqnVdam6WOWunrs0D81TofdN6bnDqKgM4IMYJc1mOvM=&xsec_source=pc_feed",
+            "likes": 1370,
+            "slr": 1.069,
+            "why_ref": "7日高藏常青爆文（赞1370/藏1465/SLR 1.069），评论区聚焦卸妆/黑头/棉片/清洁。"
+          }
+        ]
+      },
+      "evidence_refs": [
+        "EV-02-009",
+        "EV-01-SEARCH-051",
+        "EV-04-zhuben_cleansing_oil"
+      ],
+      "guardrails": {
+        "compliance_notes": "禁写医疗根治/绝对化用语；仅陈述真实肤感、成分机理与适用人群；严禁编造检测数据或实测时长。",
+        "blogger_boundary_check": "已核验博主边界：不露脸出镜；仅居家/桌面/手背乳化实拍；不编造未验证实测时长经历；禁用黑底红条；匹配皮肤：skin_oily_acne_real_photo"
+      },
+      "vbs_v3": {
+        "total": 95,
+        "E": 23,
+        "H": 18,
+        "S": 20,
+        "I": 15,
+        "P": 10,
+        "M": 9
+      },
+      "target_gates": {
+        "likes_target": ">=1000(超高收藏)",
+        "wcm_gate": ">=2.2x",
+        "slr_or_comment_gate": "SLR>=0.60"
+      }
+    },
+    {
+      "topic_id": "FX-20261227-B03-02",
+      "date": "2026-12-27",
+      "blogger_id": "c-ob-1798010707533-733921f1",
+      "blogger_name": "梨的护肤日常",
+      "track_id": "oily_acne",
+      "priority": "P0",
+      "effective_keywords": [
+        "油痘肌护肤",
+        "控油去闭口",
+        "刷酸不翻车",
+        "油皮控油水乳",
+        "闭口粉刺清理",
+        "夏季精简护肤"
+      ],
+      "matched_effective_keywords": [
+        "闭口粉刺清理",
+        "刷酸不翻车",
+        "油痘肌护肤"
+      ],
+      "dynamic_keywords_used": [
+        "闭口粉刺清理",
+        "刷酸不翻车"
+      ],
+      "topic_slot_role": "positioning_anchor",
+      "ctr_trigger_type": "bottle_pk_or_grid",
+      "recommended_skin_id": "skin_oily_acne_bottle_hero",
+      "recommended_cover_mode": "light_solid_large_bottles",
+      "cover_ctr_hook": {
+        "headline": "果酸水去黑头避坑",
+        "sub_hook": "新版偏黏？HFP vs TO怎么选",
+        "hero_visual_subject": "浅色纯背景双瓶大特写：HFP果酸水 + TO 7%甘醇酸（无露脸）",
+        "translation_applied": false,
+        "source_cover_pattern": "契合light_solid_large_bottles浅色大瓶皮肤：强单品辨识度拉升点击"
+      },
+      "asset_completeness": "missing",
+      "ad_risk_level": "gray_zone",
+      "ad_risk_score": 26,
+      "ad_risk_reasons": [
+        {
+          "rule_id": "AD-1E",
+          "dimension": "single_item_promo",
+          "severity": "medium",
+          "score": 26,
+          "detail": "搜索词「果酸水去黑头」Top5投流率=1，但低粉爆文率高且EV-03-017已剔除7篇商单，本篇按客观用法避坑切入。"
+        }
+      ],
+      "requires_manual_review": true,
+      "vertical": "skincare",
+      "format": "image_text",
+      "commercial_mode": "organic_only",
+      "persona_fit_reason": "定位锚点槽位｜紧扣梨ShowMe有效定位词「闭口粉刺清理 / 刷酸不翻车 / 油痘肌护肤」，使用浅色大瓶皮肤，全篇剔除过季「夏」字词。",
+      "history_dedup_check": {
+        "checked_history_count": 60,
+        "max_title_similarity": 0,
+        "last_same_sku_days_ago": null,
+        "conclusion": "已核验博主历史笔记标题/SKU/同组跨号查重，零撞车（以F03/F04/F05机器复验为准）。"
+      },
+      "mix_bucket": "爆品横评避雷",
+      "viral_mechanism": "甜区热词(n=103/SLR 0.584)+对标拆解(欣鸽WCM 6.88x)+新版偏黏避坑",
+      "search_core_query": "果酸水去黑头",
+      "query_evidence": {
+        "source": "search_probe_30d",
+        "search_note_count_30d": 103,
+        "supply_band": "sweet_spot",
+        "top1_likes": 975,
+        "top1_slr": 0.584,
+        "top5_median_slr": 0.584,
+        "paid_rate_top5": 1,
+        "lowfan_hit_500": true
+      },
+      "primary_sku_id": "hfp_lactobionic_water",
+      "primary_sku_name": "HFP 果酸精粹爽肤水",
+      "secondary_skus": [
+        "The Ordinary 7%甘醇酸爽肤水"
+      ],
+      "angle_stance": "把对标爆文「果酸水N种用法」升级成油痘皮真实痛点祛魅：拿HFP果酸水新版偏黏/见效慢/酒精味争议，对比The Ordinary 7%甘醇酸，讲清去黑头去闭口到底湿敷还是擦拭、哪些肤质千万别碰。",
+      "core_angle": "油皮刷酸避坑｜果酸水去黑头越用越黏？HFP新版 vs TO甘醇酸用法禁忌",
+      "title_directions": [
+        "果酸水去黑头越用越黏？油皮说实话",
+        "HFP和TO果酸水怎么选？闭口党避雷",
+        "果酸水湿敷还是擦拭？做错真的闷痘"
+      ],
+      "cover_hook_directions": [
+        "果酸水去黑头避坑",
+        "新版偏黏？HFP vs TO怎么选"
+      ],
+      "recommended_template": "T6",
+      "core_thesis": "同时踩中甜区词「果酸水去黑头」(n=103/SLR 0.584/低粉爆2篇)与竞品高倍爆文EV-03-017(WCM 6.88x/SLR 0.959)，用新版偏黏争议拉开差异化。",
+      "ammo_pack": {
+        "verified_pain_points": [
+          "【HFP果酸精粹爽肤水】闭口痘无改变",
+          "【HFP果酸精粹爽肤水】无功无过",
+          "【HFP果酸精粹爽肤水】见效慢、周期长",
+          "【HFP果酸精粹爽肤水】爆痘闭口自述",
+          "【HFP果酸精粹爽肤水】新版偏黏",
+          "【HFP果酸精粹爽肤水】酒精味、敏感担忧"
+        ],
+        "version_controversy": [
+          "【HFP】新版偏黏反馈，新旧版肤感有别（实采batch6）"
+        ],
+        "real_reader_questions": [
+          "【实采高频问】去闭口多久见效、能不能湿敷？新版和旧版有区别吗？敏感肌能不能用？"
+        ],
+        "benchmark_refs": [
+          {
+            "ev_id": "EV-03-017",
+            "title": "To果酸全网最全12种用法！（雷区/禁忌/实操）",
+            "note_url": "",
+            "likes": 2754,
+            "slr": 0.959,
+            "why_ref": "欣鸽不鸽WCM 6.88x/SLR 0.959爆文（赞2754），证明「果酸水用法/雷区/禁忌」结构极强。"
+          }
+        ]
+      },
+      "evidence_refs": [
+        "EV-01-SEARCH-008",
+        "EV-03-017",
+        "EV-04-hfp_lactobionic_water"
+      ],
+      "guardrails": {
+        "compliance_notes": "禁写医疗根治/绝对化用语；仅陈述真实肤感、成分机理与适用人群；严禁编造检测数据或实测时长。",
+        "blogger_boundary_check": "已核验博主边界：不露脸出镜；仅居家桌面静物拍摄；不编造长期祛痘功效承诺；禁用黑底红条；匹配皮肤：skin_oily_acne_bottle_hero"
+      },
+      "vbs_v3": {
+        "total": 90,
+        "E": 21,
+        "H": 16,
+        "S": 19,
+        "I": 14,
+        "P": 11,
+        "M": 9
+      },
+      "target_gates": {
+        "likes_target": ">=800(高收藏)",
+        "wcm_gate": ">=2.2x",
+        "slr_or_comment_gate": "SLR>=0.50"
+      }
+    },
+    {
+      "topic_id": "FX-20261227-B03-03",
+      "date": "2026-12-27",
+      "blogger_id": "c-ob-1798010707533-733921f1",
+      "blogger_name": "梨的护肤日常",
+      "track_id": "oily_acne",
+      "priority": "P0",
+      "effective_keywords": [
+        "油痘肌护肤",
+        "控油去闭口",
+        "刷酸不翻车",
+        "油皮控油水乳",
+        "闭口粉刺清理",
+        "夏季精简护肤"
+      ],
+      "matched_effective_keywords": [
+        "油痘肌护肤",
+        "刷酸不翻车"
+      ],
+      "dynamic_keywords_used": [
+        "控油去闭口",
+        "油痘肌护肤"
+      ],
+      "topic_slot_role": "positioning_anchor",
+      "ctr_trigger_type": "bottle_single_hero",
+      "recommended_skin_id": "skin_oily_acne_white_table",
+      "recommended_cover_mode": "minimal_white_table",
+      "cover_ctr_hook": {
+        "headline": "祛痘膏你一直涂错了",
+        "sub_hook": "别全脸厚敷！DUO+M正确点涂法",
+        "hero_visual_subject": "纯白桌面理肤泉DUO+M挤出米粒大小点涂演示（配B5小样并排，无露脸）",
+        "translation_applied": false,
+        "source_cover_pattern": "契合minimal_white_table极简白桌皮肤+EV-02-002强纠错句式"
+      },
+      "asset_completeness": "missing",
+      "ad_risk_level": "gray_zone",
+      "ad_risk_score": 22,
+      "ad_risk_reasons": [
+        {
+          "rule_id": "AD-1E",
+          "dimension": "single_item_promo",
+          "severity": "medium",
+          "score": 22,
+          "detail": "辅证据EV-01-SEARCH-020投流率=0.8，但主句式源于23粉干净自然流爆文EV-02-002（赞4591）及理肤泉DUO+M实采灼伤痛点。"
+        }
+      ],
+      "requires_manual_review": true,
+      "vertical": "skincare",
+      "format": "image_text",
+      "commercial_mode": "organic_only",
+      "persona_fit_reason": "定位锚点槽位｜梨的3条皮肤全打满（real_photo / bottle_hero / white_table），模板错开（T9 / T6 / V1），零过季词，全中油痘肌刚需。",
+      "history_dedup_check": {
+        "checked_history_count": 60,
+        "max_title_similarity": 0,
+        "last_same_sku_days_ago": null,
+        "conclusion": "已核验博主历史笔记标题/SKU/同组跨号查重，零撞车（以F03/F04/F05机器复验为准）。"
+      },
+      "mix_bucket": "情绪冲突爆击",
+      "viral_mechanism": "「原来一直涂错了」强反差句式(23粉4591赞)+严重错用痛点(厚敷灼伤)",
+      "search_core_query": "祛痘点涂错误习惯",
+      "query_evidence": {
+        "source": "viral_clone_7d",
+        "search_note_count_30d": 72,
+        "supply_band": "sweet_spot",
+        "top1_likes": 1562,
+        "top1_slr": 0.6,
+        "top5_median_slr": 0.563,
+        "paid_rate_top5": 0.8,
+        "lowfan_hit_500": false
+      },
+      "primary_sku_id": "lrp_duo_plus",
+      "primary_sku_name": "理肤泉 清痘净肤双重修护乳（DUO+M）",
+      "secondary_skus": [
+        "理肤泉 B5修护霜"
+      ],
+      "angle_stance": "复用23粉爆4591赞的「原来自己一直涂错了」强自省钩子，平移到油痘皮祛痘膏错用：讲透DUO+M与旧版区别，狠批「全脸当面霜/破口厚敷/同天叠酸」三大翻车习惯，给出安全点涂+B5隔开打底思路。",
+      "core_angle": "反常识纠错｜原来一直涂祛痘膏的习惯全是错的！DUO+M点涂边界与灼伤避坑",
+      "title_directions": [
+        "原来自己涂祛痘膏的习惯全是错的！",
+        "理肤泉DUO+M全脸厚敷？难怪爆皮刺痛",
+        "点涂祛痘老留黑印？避开这3个错手法"
+      ],
+      "cover_hook_directions": [
+        "祛痘膏你一直涂错了",
+        "别全脸厚敷！DUO+M正确点涂法"
+      ],
+      "recommended_template": "V1",
+      "core_thesis": "把当周23粉爆4591赞的「涂护手霜习惯错了」情绪结构无缝迁移到祛痘刚需，用DUO+M实采多例灼伤爆皮真实痛点接住高点击与高收藏。",
+      "ammo_pack": {
+        "verified_pain_points": [
+          "【理肤泉清痘净肤双重修护乳（DUO+M）】点涂刺痛疼、留黑印",
+          "【理肤泉清痘净肤双重修护乳（DUO+M）】旧DUO+厚敷",
+          "【理肤泉清痘净肤双重修护乳（DUO+M）】全脸灼伤爆皮多例",
+          "【理肤泉清痘净肤双重修护乳（DUO+M）】不可全脸当面霜、不可厚敷",
+          "【理肤泉清痘净肤双重修护乳（DUO+M）】不能同天叠K乳等酸类",
+          "【理肤泉清痘净肤双重修护乳（DUO+M）】破口痘慎"
+        ],
+        "version_controversy": [
+          "【理肤泉】DUO+M与旧DUO+须区分，旧版全脸/厚敷灼伤反馈多（实采batch6）"
+        ],
+        "real_reader_questions": [
+          "【实采高频问】只能点涂吗、范围多大？DUO+M和旧DUO+有区别吗？能和K乳",
+          "【实采高频问】B5怎么搭配？"
+        ],
+        "benchmark_refs": [
+          {
+            "ev_id": "EV-02-002",
+            "title": "原来自己涂护手霜的习惯是错误的",
+            "note_url": "https://www.xiaohongshu.com/discovery/item/6b2a8782000000000d033404?xsec_token=FB_TcK-a-8lcFjQycd8fxOdQbNyMXiilBKXfwgVG3G190=&xsec_source=pc_feed",
+            "likes": 4591,
+            "slr": 0.349,
+            "why_ref": "23粉爆4591赞/藏1600/SLR 0.349，「原来自己涂XX的习惯是错误的」为极高CTR句式。"
+          }
+        ]
+      },
+      "evidence_refs": [
+        "EV-02-002",
+        "EV-01-SEARCH-020",
+        "EV-04-lrp_duo_plus"
+      ],
+      "guardrails": {
+        "compliance_notes": "禁写医疗根治/绝对化用语；仅陈述真实肤感、成分机理与适用人群；严禁编造检测数据或实测时长。",
+        "blogger_boundary_check": "已核验博主边界：不露脸出镜；仅居家桌面实拍；提醒破口痘慎用、严禁承诺治痘留印绝对效果；禁用黑底红条；匹配皮肤：skin_oily_acne_white_table"
+      },
+      "vbs_v3": {
+        "total": 91,
+        "E": 23,
+        "H": 18,
+        "S": 17,
+        "I": 14,
+        "P": 10,
+        "M": 9
+      },
+      "target_gates": {
+        "likes_target": ">=1000(冲2500+)",
+        "wcm_gate": ">=2.2x",
+        "slr_or_comment_gate": "SLR>=0.40 或 评>=100"
+      }
+    },
+    {
+      "topic_id": "FX-20261227-B04-01",
+      "date": "2026-12-27",
+      "blogger_id": "c-ob-1798027708489-98417ec6",
+      "blogger_name": "静静",
+      "track_id": "ingredient_nerd",
+      "priority": "P0",
+      "effective_keywords": [],
+      "matched_effective_keywords": [],
+      "dynamic_keywords_used": [
+        "修丽可色修退红",
+        "油橄榄精华退红"
+      ],
+      "topic_slot_role": "positioning_anchor",
+      "ctr_trigger_type": "bottle_pk_or_grid",
+      "recommended_skin_id": "bm_1403d31d_ep_red_top_pk",
+      "recommended_cover_mode": "ep_red_top_compare",
+      "cover_ctr_hook": {
+        "headline": "色修vs油橄榄",
+        "sub_hook": "差价几倍到底谁更适合退红？",
+        "hero_visual_subject": "修丽可色修绿瓶与John Jeff油橄榄左右分栏PK（Ep风红顶对比卡，无露脸）",
+        "translation_applied": false,
+        "source_cover_pattern": "契合ep_red_top_compare红顶PK皮肤：左右视觉冲突高CTR"
+      },
+      "asset_completeness": "partial",
+      "ad_risk_level": "gray_zone",
+      "ad_risk_score": 26,
+      "ad_risk_reasons": [
+        {
+          "rule_id": "AD-1E",
+          "dimension": "single_item_promo",
+          "severity": "medium",
+          "score": 26,
+          "detail": "两个搜索词Top5投流率=1，但双双跑出低粉爆文（n=80/82，总赞超2.9万），采用中立贵替PK拆解去商单化。"
+        }
+      ],
+      "requires_manual_review": true,
+      "vertical": "skincare",
+      "format": "image_text",
+      "commercial_mode": "organic_only",
+      "persona_fit_reason": "定位锚点槽位｜静静是新号（0历史），首篇用Ep红顶PK卡切入国民度最高的退红双雄，极易建立成分党横评识别度且零历史撞车。",
+      "history_dedup_check": {
+        "checked_history_count": 0,
+        "max_title_similarity": 0,
+        "last_same_sku_days_ago": null,
+        "conclusion": "已核验博主历史笔记标题/SKU/同组跨号查重，零撞车（以F03/F04/F05机器复验为准）。"
+      },
+      "mix_bucket": "爆品横评避雷",
+      "viral_mechanism": "双甜区词叠加(色修n=80+油橄榄n=82)+高对比贵替PK",
+      "search_core_query": "修丽可色修退红",
+      "query_evidence": {
+        "source": "search_probe_30d",
+        "search_note_count_30d": 80,
+        "supply_band": "sweet_spot",
+        "top1_likes": 1310,
+        "top1_slr": 0.42,
+        "top5_median_slr": 0.42,
+        "paid_rate_top5": 1,
+        "lowfan_hit_500": true
+      },
+      "primary_sku_id": "skinceuticals_phyto",
+      "primary_sku_name": "修丽可 色修精华",
+      "secondary_skus": [
+        "John Jeff 油橄榄精华液"
+      ],
+      "angle_stance": "不站队、不说假平替：把贵妇修丽可色修（热门榜单第2）和百元穷姐夫油橄榄放到同一张配方/肤感/适用阶段PK台，帮想退红维稳的人按预算和油干肤质快速二选一。",
+      "core_angle": "贵替红黑PK｜修丽可色修 vs 穷姐夫油橄榄：差价几倍到底该选谁？",
+      "title_directions": [
+        "修丽可色修 vs 穷姐夫油橄榄怎么选",
+        "退红精华别瞎跟！贵价和百元真实差在哪",
+        "油敏肌选色修还是油橄榄？一表分清"
+      ],
+      "cover_hook_directions": [
+        "色修vs油橄榄",
+        "差价几倍到底谁更适合退红？"
+      ],
+      "recommended_template": "T7",
+      "core_thesis": "修丽可色修(n=80/Top1赞1310)与油橄榄(n=82/Top1赞1208)都是低供给高互动甜区，直接用左右PK卡讲清核心植萃差异、黏腻度与性价比选择线。",
+      "ammo_pack": {
+        "verified_pain_points": [],
+        "version_controversy": [],
+        "real_reader_questions": [
+          "【选题切入】预算有限选百元油橄榄够不够？偏干还是偏油肤质更适合色修？",
+          "【选题切入】换季脸颊泛红维稳阶段，两者分别适合早晚哪一步？"
+        ],
+        "benchmark_refs": []
+      },
+      "evidence_refs": [
+        "EV-01-SEARCH-016",
+        "EV-01-SEARCH-009",
+        "EV-04-skinceuticals_phyto",
+        "EV-04-johnjeff_olive_serum"
+      ],
+      "guardrails": {
+        "compliance_notes": "禁写医疗根治/绝对化用语；仅陈述真实肤感、成分机理与适用人群；严禁编造检测数据或实测时长。",
+        "blogger_boundary_check": "已核验博主边界：不露脸出镜；仅居家桌面静物分栏拍摄；避免绝对化「100%平替/消炎治好」表述；匹配皮肤：bm_1403d31d_ep_red_top_pk"
+      },
+      "vbs_v3": {
+        "total": 92,
+        "E": 21,
+        "H": 17,
+        "S": 19,
+        "I": 15,
+        "P": 11,
+        "M": 9
+      },
+      "target_gates": {
+        "likes_target": ">=800(高藏高评)",
+        "wcm_gate": ">=2.2x",
+        "slr_or_comment_gate": "SLR>=0.45"
+      }
+    },
+    {
+      "topic_id": "FX-20261227-B04-02",
+      "date": "2026-12-27",
+      "blogger_id": "c-ob-1798027708489-98417ec6",
+      "blogger_name": "静静",
+      "track_id": "ingredient_nerd",
+      "priority": "P0",
+      "effective_keywords": [],
+      "matched_effective_keywords": [],
+      "dynamic_keywords_used": [
+        "韩国oliveyoung护肤"
+      ],
+      "topic_slot_role": "wild_viral_breakout",
+      "ctr_trigger_type": "bottle_pk_or_grid",
+      "recommended_skin_id": "bm_180289e0_zhenhuan_memo_review",
+      "recommended_cover_mode": "zhenhuan_memo_cover",
+      "cover_ctr_hook": {
+        "headline": "适乐肤全线怎么选",
+        "sub_hook": "C乳 vs C霜 干油敏1分钟速通",
+        "hero_visual_subject": "适乐肤C乳压泵+C霜罐装桌面静物+甄嬛备忘录选型对照框（无露脸）",
+        "translation_applied": false,
+        "source_cover_pattern": "翻拍EV-03-018「一分钟速通适乐肤」（WCM 6.46x/SLR 1.024）高藏结构"
+      },
+      "asset_completeness": "partial",
+      "ad_risk_level": "clean",
+      "ad_risk_score": 0,
+      "ad_risk_reasons": [],
+      "requires_manual_review": false,
+      "vertical": "skincare",
+      "format": "image_text",
+      "commercial_mode": "organic_only",
+      "persona_fit_reason": "野生追爆槽位｜「无广全线速通」是新号静静（B3）涨粉收藏神器；使用甄嬛备忘录风皮肤（与B04-01 Ep红顶错开），零露脸居家易拍。",
+      "history_dedup_check": {
+        "checked_history_count": 0,
+        "max_title_similarity": 0,
+        "last_same_sku_days_ago": null,
+        "conclusion": "已核验博主历史笔记标题/SKU/同组跨号查重，零撞车（以F03/F04/F05机器复验为准）。"
+      },
+      "mix_bucket": "爆款翻拍洗稿",
+      "viral_mechanism": "竞品6.46x大爆文结构翻拍(适乐肤选型)+极低供给长尾搜词(n=22)",
+      "search_core_query": "适乐肤C乳大白罐",
+      "query_evidence": {
+        "source": "viral_clone_7d",
+        "search_note_count_30d": 22,
+        "supply_band": "sweet_spot",
+        "top1_likes": 70,
+        "top1_slr": 0.557,
+        "top5_median_slr": 0.25,
+        "paid_rate_top5": 0,
+        "lowfan_hit_500": false
+      },
+      "primary_sku_id": "cerave_lotion",
+      "primary_sku_name": "适乐肤 C乳保湿润肤乳",
+      "secondary_skus": [
+        "适乐肤 C霜"
+      ],
+      "angle_stance": "复刻欣鸽高藏爆文「一分钟速通全线怎么选」，帮新手在C乳和C霜之间10秒对号入座（油敏选清爽乳液/干裂选厚润面霜/身体脸部怎么分），保持清爽无广科普语气。",
+      "core_angle": "新手速通指南｜适乐肤C乳 vs C霜全线怎么选？干皮油皮一分钟看懂",
+      "title_directions": [
+        "一分钟搞懂适乐肤怎么选！（无广）",
+        "适乐肤C乳和C霜买反？干油皮对照表",
+        "新手精简护肤第一站：适乐肤避坑清单"
+      ],
+      "cover_hook_directions": [
+        "适乐肤全线怎么选",
+        "C乳 vs C霜 干油敏1分钟速通"
+      ],
+      "recommended_template": "T5",
+      "core_thesis": "EV-03-018刚以6.46倍常模、1.024超高藏赞比验证「适乐肤选型」是零广告大流量常青盘，且当前30d供给仅22篇、投流率为0，新号静静抢位性价比极高。",
+      "ammo_pack": {
+        "verified_pain_points": [],
+        "version_controversy": [],
+        "real_reader_questions": [
+          "【选题切入】适乐肤C乳能不能上脸？油皮秋冬涂会闷痘还是刚好？",
+          "【选题切入】C乳和C霜在质地封闭性与适用肤质上到底差在哪？"
+        ],
+        "benchmark_refs": [
+          {
+            "ev_id": "EV-03-018",
+            "title": "一分钟速通适乐肤20款单品怎么选！（无广",
+            "note_url": "",
+            "likes": 2589,
+            "slr": 1.024,
+            "why_ref": "欣鸽不鸽WCM 6.46x/SLR 1.024爆文（赞2589），验证「新手一分钟速通品牌线」高收藏爆发力。"
+          }
+        ]
+      },
+      "evidence_refs": [
+        "EV-03-018",
+        "EV-01-SEARCH-052",
+        "EV-04-cerave_lotion"
+      ],
+      "guardrails": {
+        "compliance_notes": "禁写医疗根治/绝对化用语；仅陈述真实肤感、成分机理与适用人群；严禁编造检测数据或实测时长。",
+        "blogger_boundary_check": "已核验博主边界：不露脸出镜；仅居家桌面静物拍摄；严格注明「适乐肤全线无广科普」需确保无品牌合作；匹配皮肤：bm_180289e0_zhenhuan_memo_review"
+      },
+      "vbs_v3": {
+        "total": 91,
+        "E": 21,
+        "H": 16,
+        "S": 20,
+        "I": 14,
+        "P": 11,
+        "M": 9
+      },
+      "target_gates": {
+        "likes_target": ">=800(超高收藏)",
+        "wcm_gate": ">=2.2x",
+        "slr_or_comment_gate": "SLR>=0.60"
+      }
+    },
+    {
+      "topic_id": "FX-20261227-B04-03",
+      "date": "2026-12-27",
+      "blogger_id": "c-ob-1798027708489-98417ec6",
+      "blogger_name": "静静",
+      "track_id": "ingredient_nerd",
+      "priority": "P0",
+      "effective_keywords": [],
+      "matched_effective_keywords": [],
+      "dynamic_keywords_used": [
+        "玻色因面霜对比"
+      ],
+      "topic_slot_role": "positioning_anchor",
+      "ctr_trigger_type": "qa_or_myth_bust",
+      "recommended_skin_id": "bm_2800cdaf_bige_qa_memo",
+      "recommended_cover_mode": "bige_qa_cover",
+      "cover_ctr_hook": {
+        "headline": "白绷带真不值得买？",
+        "sub_hook": "跟妆搓泥/新旧版/黑白区别 Q&A",
+        "hero_visual_subject": "比格风问答备忘录卡片+白绷带罐装局部静物（无露脸）",
+        "translation_applied": false,
+        "source_cover_pattern": "契合bige_qa_cover问答皮肤：抛出贵妇反问直接引爆评论讨论"
+      },
+      "asset_completeness": "missing",
+      "ad_risk_level": "gray_zone",
+      "ad_risk_score": 28,
+      "ad_risk_reasons": [
+        {
+          "rule_id": "AD-1E",
+          "dimension": "single_item_promo",
+          "severity": "medium",
+          "score": 28,
+          "detail": "搜索词「玻色因面霜对比」原01评估paid_rate_top5=1、n=37，但本篇以实采「旧版搓泥/贵性价比祛魅/黑白绷带混淆」做中立Q&A，无带货倾向。"
+        }
+      ],
+      "requires_manual_review": true,
+      "vertical": "skincare",
+      "format": "image_text",
+      "commercial_mode": "organic_only",
+      "persona_fit_reason": "定位锚点槽位｜静静3条打满全套locked_skins（Ep红顶PK T7 / 甄嬛备忘录 T5 / 比格Q&A T8），从平价入门(适乐肤)到贵妇祛魅(赫莲娜)全覆盖。",
+      "history_dedup_check": {
+        "checked_history_count": 0,
+        "max_title_similarity": 0,
+        "last_same_sku_days_ago": null,
+        "conclusion": "已核验博主历史笔记标题/SKU/同组跨号查重，零撞车（以F03/F04/F05机器复验为准）。"
+      },
+      "mix_bucket": "争议问诊讨论",
+      "viral_mechanism": "贵妇单品祛魅Q&A(Top1赞1079/均赞241.5)+新旧版跟妆搓泥争议",
+      "search_core_query": "玻色因面霜对比",
+      "query_evidence": {
+        "source": "search_probe_30d",
+        "search_note_count_30d": 37,
+        "supply_band": "sweet_spot",
+        "top1_likes": 1079,
+        "top1_slr": 0.488,
+        "top5_median_slr": 0.488,
+        "paid_rate_top5": 1,
+        "lowfan_hit_500": false
+      },
+      "primary_sku_id": "hr_white_bandage",
+      "primary_sku_name": "HR赫莲娜 活颜修护舒缓日霜（白绷带）",
+      "secondary_skus": [
+        "HR赫莲娜 活颜修护舒缓晚霜（黑绷带）"
+      ],
+      "angle_stance": "直击几千块贵妇面霜最痛的5个购买前犹豫：旧版跟防晒搓泥怎么解、新版到底改了啥、保湿一般值不值、黑白绷带顺序别买重、有无必要花这个钱。",
+      "core_angle": "贵妇祛魅Q&A｜白绷带跟妆总搓泥？新旧代际差异与黑白绷带5大高频疑问",
+      "title_directions": [
+        "白绷带跟妆总搓泥？5个高频Q&A",
+        "白绷带值不值这个价？真实槽点一次说",
+        "赫莲娜白绷带vs黑绷带，别再买重了"
+      ],
+      "cover_hook_directions": [
+        "白绷带真不值得买？",
+        "跟妆搓泥/新旧版/黑白区别 Q&A"
+      ],
+      "recommended_template": "T8",
+      "core_thesis": "「玻色因面霜对比」30d仅37篇却均赞241.5、Top1赞1079；用比格问答卡片拆透白绷带搓泥/新旧版/黑白区别5个真问题，立住高客单理性人设。",
+      "ammo_pack": {
+        "verified_pain_points": [
+          "【HR赫莲娜活颜修护舒缓日霜（白绷带）】贵、性价比祛魅、保湿一般效果平平",
+          "【HR赫莲娜活颜修护舒缓日霜（白绷带）】旧版与防晒底妆搓泥",
+          "【HR赫莲娜活颜修护舒缓日霜（白绷带）】总被拿去和黑绷带比较，黑白同用归因不清",
+          "【HR赫莲娜活颜修护舒缓日霜（白绷带）】新版营销感、无平替宣称引发质疑"
+        ],
+        "version_controversy": [
+          "【HR赫莲娜】【实采·xhs-batch2】新旧版争议：评论称旧版搓泥、新版/新一代更滋润顺滑、跟妆向。待运营核官方现售代际标识"
+        ],
+        "real_reader_questions": [
+          "【实采高频问】新旧版有什么区别？日间跟妆会不会搓泥、要薄涂等吸收吗？黑白绷带区别与搭配顺序？值不值？"
+        ],
+        "benchmark_refs": []
+      },
+      "evidence_refs": [
+        "EV-01-SEARCH-011",
+        "EV-04-hr_white_bandage"
+      ],
+      "guardrails": {
+        "compliance_notes": "禁写医疗根治/绝对化用语；仅陈述真实肤感、成分机理与适用人群；严禁编造检测数据或实测时长。",
+        "blogger_boundary_check": "已核验博主边界：不露脸出镜；仅居家桌面拍摄；避免把「无平替」宣传语当事实陈述，客观对比优缺点；匹配皮肤：bm_2800cdaf_bige_qa_memo"
+      },
+      "vbs_v3": {
+        "total": 89,
+        "E": 21,
+        "H": 16,
+        "S": 18,
+        "I": 15,
+        "P": 10,
+        "M": 9
+      },
+      "target_gates": {
+        "likes_target": ">=650(高评高藏)",
+        "wcm_gate": ">=2.0x",
+        "slr_or_comment_gate": "SLR>=0.45 或 评>=80"
+      }
+    },
+    {
+      "topic_id": "FX-20261227-B05-01",
+      "date": "2026-12-27",
+      "blogger_id": "c-ob-1798111776665-b61ffee2",
+      "blogger_name": "陆恒",
+      "track_id": "oily_acne",
+      "priority": "P0",
+      "effective_keywords": [
+        "油痘肌护肤",
+        "控油去闭口",
+        "刷酸不翻车",
+        "脂溢性皮炎日常",
+        "脸颊退红维稳",
+        "精简洗护避坑"
+      ],
+      "matched_effective_keywords": [
+        "脂溢性皮炎日常",
+        "脸颊退红维稳"
+      ],
+      "dynamic_keywords_used": [
+        "脂溢性皮炎日常",
+        "修护面霜"
+      ],
+      "topic_slot_role": "positioning_anchor",
+      "ctr_trigger_type": "bottle_pk_or_grid",
+      "recommended_skin_id": "skin_oily_acne_bottle_hero",
+      "recommended_cover_mode": "light_solid_large_bottles",
+      "cover_ctr_hook": {
+        "headline": "脂皮修护霜别乱买",
+        "sub_hook": "珂润闷痘 / 玉泽红白罐避坑",
+        "hero_visual_subject": "浅色纯背景双瓶大特写：珂润滋养霜 + 玉泽屏障霜（转译素人求霜帖，无露脸焦虑图）",
+        "translation_applied": true,
+        "source_cover_pattern": "原EV-02-007为192粉脂皮求霜贴，转译为浅色大瓶修护霜避坑对比"
+      },
+      "asset_completeness": "missing",
+      "ad_risk_level": "clean",
+      "ad_risk_score": 0,
+      "ad_risk_reasons": [],
+      "requires_manual_review": false,
+      "vertical": "skincare",
+      "format": "image_text",
+      "commercial_mode": "organic_only",
+      "persona_fit_reason": "定位锚点槽位｜100%命中陆恒ShowMe核心定位「脂溢性皮炎日常 / 脸颊退红维稳」及热词榜TOP「修护面霜」；全篇聚焦温和屏障修护，不涉及刺激性焕肤成分或医疗诊断词。",
+      "history_dedup_check": {
+        "checked_history_count": 0,
+        "max_title_similarity": 0,
+        "last_same_sku_days_ago": null,
+        "conclusion": "已核验博主历史笔记标题/SKU/同组跨号查重，零撞车（以F03/F04/F05机器复验为准）。"
+      },
+      "mix_bucket": "争议问诊讨论",
+      "viral_mechanism": "低粉高藏痛点(192粉/SLR 0.924)+网红屏障霜反差避雷(珂润闷痘泛红+玉泽红白罐)",
+      "search_core_query": "脂溢性皮炎屏障霜",
+      "query_evidence": {
+        "source": "viral_clone_7d",
+        "search_note_count_30d": null,
+        "supply_band": "unmeasured",
+        "top1_likes": 1424,
+        "top1_slr": 0.924,
+        "top5_median_slr": 0.924,
+        "paid_rate_top5": 0,
+        "lowfan_hit_500": true
+      },
+      "primary_sku_id": "curel_moisture_cream",
+      "primary_sku_name": "珂润 润浸保湿滋养乳霜",
+      "secondary_skus": [
+        "玉泽 皮肤屏障修护保湿霜"
+      ],
+      "angle_stance": "把素人「求修护屏障霜」的求助帖转译成陆恒专业避坑清单：明确说明脂皮发作期应先看医生、日常维稳切忌乱跟风厚重面霜（实采珂润对脂皮/油皮易闷痘泛红，玉泽新版偏干且红白罐易混）。",
+      "core_angle": "脂皮维稳避坑｜脂皮秋冬求修护面霜？珂润/玉泽这2类厚重雷区千万别乱涂",
+      "title_directions": [
+        "脂皮求修护面霜？这2类千万别乱涂",
+        "珂润面霜脂皮能用吗？实采避雷真相",
+        "玉泽红罐和白罐分不清？买错更刺痛"
+      ],
+      "cover_hook_directions": [
+        "脂皮修护霜别乱买",
+        "珂润闷痘 / 玉泽红白罐避坑"
+      ],
+      "recommended_template": "T8",
+      "core_thesis": "EV-02-007验证「脂皮求修护霜」是192粉爆1424赞/SLR 0.924的超级刚需；直接拿实采口碑翻车的珂润+玉泽红白罐差异开讲，兼顾安全免责与高收藏。",
+      "ammo_pack": {
+        "verified_pain_points": [
+          "【珂润润浸保湿滋养乳霜】脂溢性皮炎",
+          "【珂润润浸保湿滋养乳霜】玫瑰痤疮人群闷痘泛红、不建议用",
+          "【珂润润浸保湿滋养乳霜】油皮痘肌闷痘闭口",
+          "【珂润润浸保湿滋养乳霜】油腻吸收慢、搓泥闷感，与防晒底妆搭配存疑",
+          "【珂润润浸保湿滋养乳霜】套装水乳霜同用后泛红爆痘、单品归因不清",
+          "【玉泽皮肤屏障修护保湿霜】厚重油润、油皮闷且不吸收",
+          "【玉泽皮肤屏障修护保湿霜】新版偏干、保湿感弱于旧版，干皮老用户失望"
+        ],
+        "version_controversy": [
+          "【玉泽】【实采·xhs-batch1】新旧版争议：评论新旧版对比、囤旧版，新版被称更干、保湿不足；另红罐/白罐款式易混。待运营核官方现售版本与红白罐标识，勿混归因"
+        ],
+        "real_reader_questions": [
+          "【灰豚评论分析实采】热词: 脂皮(6)/我用(5)/优色林(4)/面霜(4)/乳液(3)/角鲨烷(3)/特护(3)/爆发(2)；情感: 正面23/负面1/中性14",
+          "【实采高频问】脂皮",
+          "【实采高频问】玫瑰能不能用？油皮痘肌会不会闷痘闭口？与防晒底妆叠涂会不会搓泥？闷痘的话替代面霜选什么？"
+        ],
+        "benchmark_refs": [
+          {
+            "ev_id": "EV-02-007",
+            "title": "脂溢性皮炎求修复屏障霜",
+            "note_url": "https://www.xiaohongshu.com/discovery/item/6b28a404000000000902ca93?xsec_token=CBUopnfGLc4D5QiBTWxR9aDGkM5MdFdmqaci6Lx-qChUI=&xsec_source=pc_feed",
+            "likes": 1424,
+            "slr": 0.924,
+            "why_ref": "192粉爆1424赞/藏1316/评631/SLR 0.924，评论区极度渴望真实面霜筛选。"
+          }
+        ]
+      },
+      "evidence_refs": [
+        "EV-02-007",
+        "EV-04-curel_moisture_cream",
+        "EV-04-dr_yu_barrier_cream"
+      ],
+      "guardrails": {
+        "compliance_notes": "禁写医疗根治/绝对化用语；仅陈述真实肤感、成分机理与适用人群；严禁编造检测数据或实测时长。",
+        "blogger_boundary_check": "已核验博主边界：不替代就医诊断；禁用医疗根治词；严禁提及任何酸类/刷酸建议；匹配皮肤：skin_oily_acne_bottle_hero"
+      },
+      "vbs_v3": {
+        "total": 94,
+        "E": 23,
+        "H": 18,
+        "S": 19,
+        "I": 15,
+        "P": 10,
+        "M": 9
+      },
+      "target_gates": {
+        "likes_target": ">=1000(超高藏评)",
+        "wcm_gate": ">=2.4x",
+        "slr_or_comment_gate": "SLR>=0.60 或 评>=150"
+      }
+    },
+    {
+      "topic_id": "FX-20261227-B05-02",
+      "date": "2026-12-27",
+      "blogger_id": "c-ob-1798111776665-b61ffee2",
+      "blogger_name": "陆恒",
+      "track_id": "oily_acne",
+      "priority": "P0",
+      "effective_keywords": [
+        "油痘肌护肤",
+        "控油去闭口",
+        "刷酸不翻车",
+        "脂溢性皮炎日常",
+        "脸颊退红维稳",
+        "精简洗护避坑"
+      ],
+      "matched_effective_keywords": [
+        "脂溢性皮炎日常",
+        "脸颊退红维稳"
+      ],
+      "dynamic_keywords_used": [
+        "脂溢性皮炎日常",
+        "脸颊退红维稳"
+      ],
+      "topic_slot_role": "wild_viral_breakout",
+      "ctr_trigger_type": "bottle_pk_or_grid",
+      "recommended_skin_id": "skin_oily_acne_white_table",
+      "recommended_cover_mode": "minimal_white_table",
+      "cover_ctr_hook": {
+        "headline": "脂皮精华避雷清单",
+        "sub_hook": "源力2.0 / 双萃别盲目跟风",
+        "hero_visual_subject": "纯白桌面珀莱雅源力2.0与娇韵诗双萃静物斜摆（极简干净，无露脸）",
+        "translation_applied": false,
+        "source_cover_pattern": "翻拍EV-03-020/021（WCM 6.39x/SLR 0.921-1.194）强清单收藏心智"
+      },
+      "asset_completeness": "missing",
+      "ad_risk_level": "clean",
+      "ad_risk_score": 0,
+      "ad_risk_reasons": [],
+      "requires_manual_review": false,
+      "vertical": "skincare",
+      "format": "image_text",
+      "commercial_mode": "organic_only",
+      "persona_fit_reason": "野生追爆槽位｜直击陆恒垂直精准粉丝（脂皮退红维稳），使用极简白桌皮肤，注意源力2.0与3.0样本边界，专注屏障维稳避雷。",
+      "history_dedup_check": {
+        "checked_history_count": 0,
+        "max_title_similarity": 0,
+        "last_same_sku_days_ago": null,
+        "conclusion": "已核验博主历史笔记标题/SKU/同组跨号查重，零撞车（以F03/F04/F05机器复验为准）。"
+      },
+      "mix_bucket": "爆款翻拍洗稿",
+      "viral_mechanism": "阿宝读博中6.39x爆文系列翻拍(脂皮可用/不可用精华)+实采避雷样本",
+      "search_core_query": "脂皮精华避雷清单",
+      "query_evidence": {
+        "source": "viral_clone_7d",
+        "search_note_count_30d": null,
+        "supply_band": "unmeasured",
+        "top1_likes": 3257,
+        "top1_slr": 0.921,
+        "top5_median_slr": 1.057,
+        "paid_rate_top5": 0,
+        "lowfan_hit_500": true
+      },
+      "primary_sku_id": "proya_source_power",
+      "primary_sku_name": "珀莱雅 源力修护精华 2.0",
+      "secondary_skus": [
+        "娇韵诗 双萃焕活修护精华露"
+      ],
+      "angle_stance": "复刻阿宝读博中「脂皮可用/不可用精华」超高藏赞比系列逻辑，不抄榜单、不绝对化拉踩品牌，用实采有脂皮红疹/爆发反馈的珀莱雅源力2.0（注明2.0/3.0混淆争议）与娇韵诗双萃讲清「为什么很多人以为修护、脂皮涂完反而翻车」。",
+      "core_angle": "脂皮精华避雷｜不是所有「修护精华」都适合脂皮！源力2.0/双萃实采避雷思路",
+      "title_directions": [
+        "脂皮秋冬千万别碰的精华！避雷清单",
+        "娇韵诗双萃轻盈版？脂皮照样易泛红",
+        "源力精华2.0红疹反馈？先看你是不是脂皮"
+      ],
+      "cover_hook_directions": [
+        "脂皮精华避雷清单",
+        "源力2.0 / 双萃别盲目跟风"
+      ],
+      "recommended_template": "T3",
+      "core_thesis": "阿宝读博中连续两篇脂皮精华清单分别跑出6.39x(赞3257/SLR 0.921)与2.29x(SLR 1.194)，且已剔除商单；陆恒作为新号直接承接垂直人群清单需求，严守屏障维稳边界。",
+      "ammo_pack": {
+        "verified_pain_points": [
+          "【珀莱雅源力修护精华 2.0】2.0自述红疹、脂皮慎",
+          "【珀莱雅源力修护精华 2.0】消耗快",
+          "【珀莱雅源力修护精华 2.0】正装渠道与替代品疑问",
+          "【娇韵诗双萃焕活修护精华露】油腻粘、油皮不适、轻盈版仍粘油",
+          "【娇韵诗双萃焕活修护精华露】越用越黄、毛孔显",
+          "【娇韵诗双萃焕活修护精华露】脂皮爆发自述避雷"
+        ],
+        "version_controversy": [
+          "【珀莱雅】2.0与疑似3.0样本混杂，版本须核对（实采batch4）",
+          "【娇韵诗】第九代/轻盈版均有油腻反馈，代际与版本须标注（实采batch5）"
+        ],
+        "real_reader_questions": [
+          "【实采高频问】2.0和3.0怎么分、现在买到的是哪代？脂皮",
+          "【实采高频问】A醇怎么排顺序？",
+          "【实采高频问】油皮到底能不能用、轻盈版够不够清爽？怎么乳化、用量多少才不黄不油？脂皮能不能用？"
+        ],
+        "benchmark_refs": [
+          {
+            "ev_id": "EV-03-020",
+            "title": "❌脂皮（脂溢性皮）不可用【精华篇】共6页",
+            "note_url": "",
+            "likes": 3257,
+            "slr": 0.921,
+            "why_ref": "阿宝读博中WCM 6.39x/SLR 0.921爆文（赞3257），「脂皮不可用精华清单」强收藏心智。"
+          },
+          {
+            "ev_id": "EV-03-021",
+            "title": "🐼🔴脂皮（脂溢）可用【精华篇】共12页",
+            "note_url": "",
+            "likes": 1170,
+            "slr": 1.194,
+            "why_ref": "同账号姐妹篇WCM 2.29x/SLR 1.194（赞1170），验证该话题具备连续系列化潜力。"
+          }
+        ]
+      },
+      "evidence_refs": [
+        "EV-03-020",
+        "EV-03-021",
+        "EV-04-proya_source_power",
+        "EV-04-clarins_double_serum"
+      ],
+      "guardrails": {
+        "compliance_notes": "禁写医疗根治/绝对化用语；仅陈述真实肤感、成分机理与适用人群；严禁编造检测数据或实测时长。",
+        "blogger_boundary_check": "已核验博主边界：不替代就医诊断；禁用医疗根治词；严禁提及任何酸类/刷酸建议；匹配皮肤：skin_oily_acne_white_table"
+      },
+      "vbs_v3": {
+        "total": 92,
+        "E": 22,
+        "H": 17,
+        "S": 20,
+        "I": 14,
+        "P": 10,
+        "M": 9
+      },
+      "target_gates": {
+        "likes_target": ">=900(超高收藏)",
+        "wcm_gate": ">=2.4x",
+        "slr_or_comment_gate": "SLR>=0.65"
+      }
+    },
+    {
+      "topic_id": "FX-20261227-B05-03",
+      "date": "2026-12-27",
+      "blogger_id": "c-ob-1798111776665-b61ffee2",
+      "blogger_name": "陆恒",
+      "track_id": "oily_acne",
+      "priority": "P1",
+      "effective_keywords": [
+        "油痘肌护肤",
+        "控油去闭口",
+        "刷酸不翻车",
+        "脂溢性皮炎日常",
+        "脸颊退红维稳",
+        "精简洗护避坑"
+      ],
+      "matched_effective_keywords": [
+        "精简洗护避坑"
+      ],
+      "dynamic_keywords_used": [
+        "精简洗护避坑"
+      ],
+      "topic_slot_role": "positioning_anchor",
+      "ctr_trigger_type": "real_step_or_pain_demo",
+      "recommended_skin_id": "skin_oily_acne_real_photo",
+      "recommended_cover_mode": "real_photo_zero_text",
+      "cover_ctr_hook": {
+        "headline": "敏肌洁面别乱换",
+        "sub_hook": "芙丽芳丝新版 vs 至本实拍",
+        "hero_visual_subject": "洗手台实拍两支洁面挤出膏体并排质地对比（原生态真实感，无露脸）",
+        "translation_applied": false,
+        "source_cover_pattern": "契合real_photo_zero_text真实实拍皮肤：质地细节最易引发老粉留言辨版"
+      },
+      "asset_completeness": "missing",
+      "ad_risk_level": "clean",
+      "ad_risk_score": 0,
+      "ad_risk_reasons": [],
+      "requires_manual_review": false,
+      "vertical": "skincare",
+      "format": "image_text",
+      "commercial_mode": "organic_only",
+      "persona_fit_reason": "定位锚点槽位｜补齐陆恒第3个皮肤（real_photo_zero_text），3模板全不同（T8/T3/T7），把「修护面霜+避雷精华+温和洁面」做成一整套温和脂皮洗护矩阵。",
+      "history_dedup_check": {
+        "checked_history_count": 0,
+        "max_title_similarity": 0,
+        "last_same_sku_days_ago": null,
+        "conclusion": "已核验博主历史笔记标题/SKU/同组跨号查重，零撞车（以F03/F04/F05机器复验为准）。"
+      },
+      "mix_bucket": "爆品横评避雷",
+      "viral_mechanism": "国民洁面换版真假大争议(芙丽芳丝)+平价替代横评(至本)",
+      "search_core_query": "精简洗护洁面避坑",
+      "query_evidence": {
+        "source": "sku_version_controversy",
+        "search_note_count_30d": null,
+        "supply_band": "unmeasured",
+        "top1_likes": null,
+        "top1_slr": null,
+        "top5_median_slr": null,
+        "paid_rate_top5": null,
+        "lowfan_hit_500": null
+      },
+      "primary_sku_id": "freeplus_cleanser",
+      "primary_sku_name": "芙丽芳丝 净润洗面霜",
+      "secondary_skus": [
+        "至本 舒颜修护洁面乳"
+      ],
+      "angle_stance": "紧盯陆恒「精简洗护避坑」定位词，拆解两大国民温和洁面的真实两极口碑：芙丽芳丝新版涩感/辣眼/真假渠道混淆争议 vs 至本清洁力偏弱/盖子脱落/油干评价两极，给油敏/脂皮日常晨晚分区洗脸方案。",
+      "core_angle": "精简洗护避坑｜芙丽芳丝新版变涩辣眼？对比至本洁面怎么选不踩雷",
+      "title_directions": [
+        "芙丽芳丝新版变涩辣眼？老粉说实话",
+        "芙丽芳丝vs至本洁面，敏肌别选反了",
+        "脂皮洗脸总紧绷？这2支晨晚怎么分"
+      ],
+      "cover_hook_directions": [
+        "敏肌洁面别乱换",
+        "芙丽芳丝新版 vs 至本实拍"
+      ],
+      "recommended_template": "T7",
+      "core_thesis": "利用芙丽芳丝强换版/真假争议+至本高国民度评价两极，直击「精简洗护避坑」高频决策场景，引导老粉在评论区讨论新旧版肤感差异。",
+      "ammo_pack": {
+        "verified_pain_points": [
+          "【芙丽芳丝净润洗面霜】新版涩感、保湿感下降、评论称辣眼，气味变淡、膏体更粗",
+          "【芙丽芳丝净润洗面霜】拉丝、颗粒感",
+          "【芙丽芳丝净润洗面霜】用后长痘闭口（与疑似假货反馈混杂）",
+          "【芙丽芳丝净润洗面霜】晚间卸妆后清洁不足、油皮清洁弱，需另配卸妆",
+          "【芙丽芳丝净润洗面霜】强清洁",
+          "【至本舒颜修护洁面乳】油",
+          "【至本舒颜修护洁面乳】混油清洁力弱、洗后T区仍油发黏且用量需偏大"
+        ],
+        "version_controversy": [
+          "【芙丽芳丝】【实采·xhs-batch1】换版/停产与真假争议：老用户称新版涩感、气味变淡、膏体更粗，旧版口碑更好；另有泡沫款与管装区别疑问。待运营核官方现售版本与渠道真伪，勿把疑似假货反馈直接归因正品"
+        ],
+        "real_reader_questions": [
+          "【实采高频问】是不是停产",
+          "【实采高频问】换版了？新旧版怎么辨、真假怎么辨？泡沫款与管装有什么区别？晚间卸妆后够用吗？",
+          "【实采高频问】到底适合干皮还是油皮？只作晨间洁面、晚间换清洁力更强的吗？油痘皮能不能用？有没有替代洁面？环保替换装怎么用？"
+        ],
+        "benchmark_refs": []
+      },
+      "evidence_refs": [
+        "EV-04-freeplus_cleanser",
+        "EV-04-zhiben_cleanser"
+      ],
+      "guardrails": {
+        "compliance_notes": "禁写医疗根治/绝对化用语；仅陈述真实肤感、成分机理与适用人群；严禁编造检测数据或实测时长。",
+        "blogger_boundary_check": "已核验博主边界：不替代就医诊断；禁用医疗根治词；严禁提及任何酸类/刷酸建议；注意区分新版口碑与疑似假货反馈；匹配皮肤：skin_oily_acne_real_photo"
+      },
+      "vbs_v3": {
+        "total": 87,
+        "E": 20,
+        "H": 16,
+        "S": 17,
+        "I": 15,
+        "P": 10,
+        "M": 9
+      },
+      "target_gates": {
+        "likes_target": ">=600(高评)",
+        "wcm_gate": ">=2.0x",
+        "slr_or_comment_gate": "评论>=60 或 SLR>=0.35"
+      }
+    }
+  ]
+}

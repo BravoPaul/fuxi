@@ -1,0 +1,122 @@
+{
+  "auditedAt": "2026-12-27T10:47:41.060Z",
+  "date": "2026-12-27",
+  "passedGates": 12,
+  "totalGates": 12,
+  "allPassed": true,
+  "gates": [
+    {
+      "id": "F01",
+      "name": "Every active blogger has >= 3 topic briefs",
+      "pass": true,
+      "detail": {
+        "totalBriefs": 15,
+        "countByBlogger": {
+          "c-ob-1797862535617-00ebfd6a": 3,
+          "c-ob-1797865108529-4967bebe": 3,
+          "c-ob-1798010707533-733921f1": 3,
+          "c-ob-1798027708489-98417ec6": 3,
+          "c-ob-1798111776665-b61ffee2": 3
+        },
+        "underfilled": []
+      }
+    },
+    {
+      "id": "F02",
+      "name": "Zero duplicate topic_id, title_directions, or core_angle across batch",
+      "pass": true,
+      "detail": {
+        "dupIds": [],
+        "dupTitles": [],
+        "dupAngles": []
+      }
+    },
+    {
+      "id": "F03",
+      "name": "Zero historical note title/bigram collision per blogger",
+      "pass": true,
+      "detail": {
+        "collisions": 0,
+        "samples": []
+      }
+    },
+    {
+      "id": "F04",
+      "name": "Zero same-blogger primary_sku_id repeats within 14 days",
+      "pass": true,
+      "detail": {
+        "violations": 0,
+        "samples": []
+      }
+    },
+    {
+      "id": "F05",
+      "name": "Zero cross-blogger primary_sku_id or core query collisions within 5 days",
+      "pass": true,
+      "detail": {
+        "violations": 0,
+        "samples": []
+      }
+    },
+    {
+      "id": "F06",
+      "name": "Zero T10 untagged filler and zero XHS platform-ban medical words (viral hooks allowed)",
+      "pass": true,
+      "detail": {
+        "t10Hits": [],
+        "banWordHits": []
+      }
+    },
+    {
+      "id": "F07",
+      "name": "Zero banned dead queries and zero header_list_mismatch false sweet-spot usage",
+      "pass": true,
+      "detail": {
+        "bannedHits": [],
+        "mismatchAbuse": []
+      }
+    },
+    {
+      "id": "F08",
+      "name": "100% evidence_refs trace to cleaned-signals.json; zero generic templates disguised as verified painpoints",
+      "pass": true,
+      "detail": {
+        "missingRefs": [],
+        "fakePainpoints": []
+      }
+    },
+    {
+      "id": "F09",
+      "name": "Strict Topic Brief Contract boundary (no P1..P6 slide scripts or verbatim prose)",
+      "pass": true,
+      "detail": {
+        "boundaryViolations": []
+      }
+    },
+    {
+      "id": "F10",
+      "name": "100% pure organic MVP mode & zero blogger hard-boundary violations",
+      "pass": true,
+      "detail": {
+        "policyViolations": []
+      }
+    },
+    {
+      "id": "F11",
+      "name": "Strict TopicBrief schema valid and zero NaN",
+      "pass": true,
+      "detail": {
+        "schemaErrors": [],
+        "hasNaN": false
+      }
+    },
+    {
+      "id": "F12",
+      "name": "Per-blogger daily diversity (>=2 mix buckets and >=2 templates)",
+      "pass": true,
+      "detail": {
+        "lowDiversity": []
+      }
+    }
+  ]
+}

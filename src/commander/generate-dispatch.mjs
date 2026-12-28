@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { writeCsv, writeJson } from '../lib/csv.mjs';
 import { isOnCooldown } from '../harvester/runtime.mjs';
+import { buildDynamicKeywordPlan } from '../engine/dynamic-keyword-engine.mjs';
 
 const DUAL_WORD_PROBE_BANK = [
   // B1 成分/酸油/配方（成分党馒馒子）
@@ -129,6 +130,7 @@ export function generateDispatch({
   inboxQaReport,
   includeVendorSkuBatch = false,
   cursorState = null,
+  dynamicKeywordPlan = null,
 }) {
   const dir = path.join(fuxiRoot, 'dispatch', dispatchDate);
   fs.mkdirSync(dir, { recursive: true });
@@ -149,12 +151,30 @@ export function generateDispatch({
       ].filter(Boolean),
     }));
 
-  // 2. Dynamic rotated dual-word probes (skip 14d cooldown items)
+  // 2. Dynamic rotated dual-word probes: prioritize AI dynamic positioning keywords + hotword surges, then fill from bank
+  const resolvedDynamicPlan = dynamicKeywordPlan || buildDynamicKeywordPlan({
+    date: dispatchDate,
+    bloggerMemories,
+    cleanedSignals,
+  });
+  const dynamicSeedWords = [];
+  const seenDyn = new Set();
+  for (const m of bloggerMemories) {
+    for (const kw of resolvedDynamicPlan?.perBlogger?.[m.blogger_id]?.dynamic_positioning_keywords || []) {
+      const k = String(kw || '').trim();
+      if (k && !seenDyn.has(k)) { seenDyn.add(k); dynamicSeedWords.push(k); }
+    }
+  }
+  for (const hw of (cleanedSignals?.hotwords || []).filter((h) => !h.broad_category_root).slice(0, 12)) {
+    const k = String(hw.keyword || '').trim();
+    if (k && k.length >= 3 && !seenDyn.has(k)) { seenDyn.add(k); dynamicSeedWords.push(k); }
+  }
   const rotatedProbes = rotateArray(DUAL_WORD_PROBE_BANK, dateSeedOffset(dispatchDate));
+  const mergedCandidates = [...dynamicSeedWords, ...rotatedProbes.filter((q) => !seenDyn.has(q))];
   const availableProbes = cursorState
-    ? rotatedProbes.filter((q) => !isOnCooldown(cursorState, 'dual_probes', q, 14))
-    : rotatedProbes;
-  const p3Probes = (availableProbes.length >= 24 ? availableProbes : rotatedProbes).slice(0, 60);
+    ? mergedCandidates.filter((q) => !isOnCooldown(cursorState, 'dual_probes', q, 14))
+    : mergedCandidates;
+  const p3Probes = (availableProbes.length >= 24 ? availableProbes : mergedCandidates).slice(0, 60);
   const dualWordProbes = p3Probes.slice(0, 24);
 
   // 3. Pending comment benchmarks: top 60 go to Cloud Huitun P0 comment tab; top 8 high-priority flagged for optional Muse residential P1
@@ -166,12 +186,51 @@ export function generateDispatch({
     .sort((a, b) => (b.likes || 0) - (a.likes || 0))
     .slice(0, 8);
 
-  // 4. Competitor radar negative controls & missing metrics
+  // 4. Competitor radar: aggregate ALL per-blogger benchmark_accounts FIRST, then dedup against static fallback list
   const negMissingWarning = Boolean(inboxQaReport?.tables?.['03_competitor_matrix_radar']?.survivorshipBiasWarning);
   const compPriorityNicks = [
     'dee', '梨的护肤日常', '炸毛贵妃', '欣鸽不鸽（成分勤更版', '阿宝读博中',
     '比格是个成分党（护肤版）', '安娜anna', '阿泥捏Ani', '粉粉佩奇',
   ];
+  const compMap = new Map();
+  const normCompKey = (name) => String(name || '').replace(/[\s()（）@]/g, '').toLowerCase();
+  for (const m of bloggerMemories) {
+    const rawList = [
+      ...(Array.isArray(m.benchmark_accounts) ? m.benchmark_accounts : []),
+      ...(Array.isArray(m.profile?.source_meta?.benchmark_accounts) ? m.profile.source_meta.benchmark_accounts : []),
+    ];
+    for (const entry of rawList) {
+      const nick = String(typeof entry === 'string' ? entry : (entry?.nickname || entry?.name || entry?.handle || '')).replace(/^@/, '').trim();
+      if (!nick) continue;
+      const key = normCompKey(nick);
+      const xhsUid = typeof entry === 'object' ? String(entry?.xhs_user_id || '').trim() : '';
+      if (!compMap.has(key)) {
+        compMap.set(key, {
+          nickname: nick,
+          xhs_user_id: xhsUid,
+          is_blogger_benchmark: true,
+          referenced_by: [m.name],
+        });
+      } else {
+        const cur = compMap.get(key);
+        if (!cur.xhs_user_id && xhsUid) cur.xhs_user_id = xhsUid;
+        if (!cur.referenced_by.includes(m.name)) cur.referenced_by.push(m.name);
+      }
+    }
+  }
+  const bloggerBenchmarkCount = compMap.size;
+  for (const nick of compPriorityNicks) {
+    const key = normCompKey(nick);
+    if (!compMap.has(key)) {
+      compMap.set(key, {
+        nickname: nick,
+        xhs_user_id: '',
+        is_blogger_benchmark: false,
+        referenced_by: [],
+      });
+    }
+  }
+  const competitorQueueTargets = [...compMap.values()];
 
   // 5. Remaining generic SKUs (now cleared by Cloud Huitun P2 by default; 0 paid vendor rows unless explicitly requested)
   const genericSkus = (cleanedSignals.skus || []).filter((s) => s.evidence_tier === 'generic_pending');
@@ -285,7 +344,12 @@ export function generateDispatch({
       endpoint_slot: 'competitor_profile',
       target_table: '03',
       label: `自家博主更新：${m.name}`,
-      params: { blogger_id: m.blogger_id, nickname: m.name, isSelf: true },
+      params: {
+        blogger_id: m.blogger_id,
+        nickname: m.name,
+        xhs_user_id: m.profile?.source_meta?.xhs_user_id || '',
+        isSelf: true,
+      },
       cooldown_bucket: 'bloggers',
       cooldown_key: m.blogger_id,
       cooldown_days: 1,
@@ -332,14 +396,21 @@ export function generateDispatch({
     cooldown_days: 14,
   }));
 
-  const p4Items = compPriorityNicks.map((nick, idx) => ({
+  const p4Items = competitorQueueTargets.map((t, idx) => ({
     task_id: `P4-COMP-${String(idx + 1).padStart(2, '0')}`,
     endpoint_slot: 'competitor_profile',
     target_table: '03',
-    label: `对标号正负样本雷达：${nick}`,
-    params: { nickname: nick, includeNegativeControl: true, days: 90 },
+    label: `${t.is_blogger_benchmark ? '博主专属对标' : '矩阵雷达'}：${t.nickname}${t.referenced_by.length ? `（${t.referenced_by.join('/')}）` : ''}`,
+    params: {
+      nickname: t.nickname,
+      xhs_user_id: t.xhs_user_id || '',
+      is_blogger_benchmark: t.is_blogger_benchmark,
+      referenced_by: t.referenced_by,
+      includeNegativeControl: true,
+      days: 90,
+    },
     cooldown_bucket: 'competitors',
-    cooldown_key: nick,
+    cooldown_key: t.nickname,
     cooldown_days: 7,
   }));
 
@@ -364,6 +435,7 @@ export function generateDispatch({
       P2_sku_ammo: p2Items.length,
       P3_dual_probes: p3Items.length,
       P4_competitor_radar: p4Items.length,
+      P4_blogger_benchmarks: bloggerBenchmarkCount,
       P5_seasonal_backfill: p5Items.length,
       total: p0Items.length + p2Items.length + p3Items.length + p4Items.length + p5Items.length,
     },
@@ -426,7 +498,7 @@ export function generateDispatch({
     `- **\`P0_morning\`**：**${harvesterQueue.summary.P0_morning}** 项（4 切片低粉/高评论/跨区爆文 + 热词榜 + 5 自家号 + Top ${cloudCommentQueue.length} 灰豚评论分析）`,
     `- **\`P2_sku_ammo\`**：**${harvesterQueue.summary.P2_sku_ammo}** 款空白 SKU（替代第三方付费爬虫，30 天冷却）`,
     `- **\`P3_dual_probes\`**：**${harvesterQueue.summary.P3_dual_probes}** 个动态滚动双词甜区词（14 天冷却）`,
-    `- **\`P4_competitor_radar\`**：**${harvesterQueue.summary.P4_competitor_radar}** 个对标号正/负样本雷达（7 天冷却${negMissingWarning ? '，⚠️ 今日差帖对照为 0' : ''}）`,
+    `- **\`P4_competitor_radar\`**：**${harvesterQueue.summary.P4_competitor_radar}** 个对标号正/负样本雷达（含博主专属对标 **${bloggerBenchmarkCount}** 个，7 天冷却${negMissingWarning ? '，⚠️ 今日差帖对照为 0' : ''}）`,
     `- **\`P5_seasonal_backfill\`**：**${harvesterQueue.summary.P5_seasonal_backfill}** 组换季提前预埋词（21 天冷却）`,
     '',
     '```bash',

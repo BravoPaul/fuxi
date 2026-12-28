@@ -326,6 +326,8 @@ export function scoreTopicVBSv3({
   title = '',
   query = '',
   templateCode = 'V1',
+  contentArchetype = null,
+  interactionGoal = null,
   archetype = 'B3',
   sourceKind = '',
   sku = null,
@@ -370,8 +372,14 @@ export function scoreTopicVBSv3({
 
   // H: 钩子冲突与情绪张力 (0-20) — zero "cliché penalty"; punchy emotions score HIGHER!
   let H = 10;
-  if (['V1', 'V2', 'V3'].includes(templateCode)) H += 4;
-  else if (['T3', 'T6', 'T7', 'T8'].includes(templateCode)) H += 2;
+  if (contentArchetype) {
+    if (['myth_bust_correction', 'pain_qa_diagnosis'].includes(contentArchetype)) H += 4;
+    else if (['dual_sku_pk', 'curated_rank_list', 'single_sku_deep_review', 'version_upgrade_audit'].includes(contentArchetype)) H += 2;
+  } else if (['V1', 'V2', 'V3'].includes(templateCode)) {
+    H += 4;
+  } else if (['T3', 'T6', 'T7', 'T8'].includes(templateCode)) {
+    H += 2;
+  }
   if (verticalConfig.RE_VIRAL_HOOK.test(fullText)) H += p.viralHookBonus;
   if (/[?？!！]|vs|VS/.test(title)) H += 2;
   if (skuEvidence?.has_version_controversy) H += p.versionControversyBonus;
@@ -429,8 +437,11 @@ export function scoreTopicVBSv3({
     else if (likes >= 3000 || slr >= 0.5) I = 12;
     else I = 10;
   } else {
-    const tplViral = verticalConfig.templates[templateCode]?.viralPrior ?? 15;
+    const tplViral = contentArchetype
+      ? (verticalConfig.contentArchetypes?.[contentArchetype]?.viralPrior ?? 15)
+      : (verticalConfig.templates[templateCode]?.viralPrior ?? 15);
     I = Math.round(tplViral * 0.65);
+    if (interactionGoal === 'comment_debate') I = Math.max(I, 12);
     if (searchSignal?.top5_median_slr >= 0.5) I += 2;
     if (hasRealCommentAmmo) I += 2;
   }

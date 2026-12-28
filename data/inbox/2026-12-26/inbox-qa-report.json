@@ -1,0 +1,74 @@
+{
+  "auditedAt": "2026-12-26T11:36:31.980Z",
+  "date": "2026-12-26",
+  "schema01Detected": "v2.1_split_counts",
+  "tables": {
+    "01_hotwords_and_sweetspot": {
+      "light": "YELLOW",
+      "rawRows": 168,
+      "cleanHotwords": 93,
+      "treatmentProbes": 68,
+      "controlProbes": 0,
+      "sweetSpotValidCount": 19,
+      "sweetSpotRateOnValidTreatment": 0.388,
+      "mismatchQuarantinedCount": 19,
+      "missedNoiseAutoFlagged": 6,
+      "correctedFalsePositives": 0,
+      "quarantinedTotal": 26
+    },
+    "02_lowfan_high_slr_bench": {
+      "light": "YELLOW",
+      "rawRows": 16,
+      "cleanVerifiedBenchmarks": 14,
+      "viralExplosionTrackCount": 7,
+      "highSaveEvergreenTrackCount": 7,
+      "realHuitunCommentCount": 13,
+      "pendingCommentCount": 1,
+      "quarantinedTotal": 2
+    },
+    "03_competitor_matrix_radar": {
+      "light": "YELLOW",
+      "rawRows": 0,
+      "cleanCompetitors": 0,
+      "pureTrafficExplosionCount": 0,
+      "wcmDerivedCount": 0,
+      "negativeControlsCount": 0,
+      "survivorshipBiasWarning": true,
+      "quarantinedTotal": 0
+    },
+    "04_sku_heat_and_painpoints": {
+      "light": "YELLOW",
+      "rawRows": 100,
+      "verifiedRealSkuCount": 72,
+      "versionControversyCount": 27,
+      "genericPendingSkuCount": 28
+    },
+    "05_post_publish_feedback_qa": {
+      "light": "GREEN_EXAMPLE_ONLY",
+      "rawRows": 0,
+      "liveFeedbackRows": 0,
+      "exampleRowsQuarantined": 0
+    }
+  },
+  "adRiskSummary": {
+    "evaluatedAt": "2026-12-26T11:36:31.990Z",
+    "benchmarks": {
+      "total": 14,
+      "clean": 14,
+      "gray_zone": 0,
+      "hard_ad_rejected": 0
+    },
+    "competitors": {
+      "total": 0,
+      "clean": 0,
+      "gray_zone": 0,
+      "hard_ad_rejected": 0
+    },
+    "searchProbes": {
+      "total": 68,
+      "clean": 36,
+      "gray_zone": 18,
+      "hard_ad_rejected": 14
+    }
+  }
+}

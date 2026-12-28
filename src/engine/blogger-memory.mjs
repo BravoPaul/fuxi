@@ -3,6 +3,7 @@ import path from 'node:path';
 import { readJson } from '../lib/csv.mjs';
 import { extractBigrams, normalizeQueryKey, normalizeZhText, titleOverlapScore } from '../lib/text-similarity.mjs';
 import { dedupKeywords } from '../schemas/shared-profile-snapshot.schema.mjs';
+import { buildBloggerPersonaProfile } from './persona-scorer.mjs';
 
 function readJsonl(filePath) {
   if (!fs.existsSync(filePath)) return [];
@@ -84,11 +85,58 @@ function inferTrackFallback(profile) {
  * collision indexes, active hard constraints, open subjective hypotheses,
  * and Stage 0 shared track / 3+3=6 effective_keywords / benchmark / locked_skins context.
  */
+export function buildPositioningCapsule({ trackId, activeHardConstraints = [], profile = {}, accountUniqueKeywords = [] }) {
+  const constraintBlob = activeHardConstraints.join(' ');
+  const kwBlob = [
+    profile.positioning || '',
+    ...accountUniqueKeywords,
+    ...(profile.source_meta?.monitor_keywords || []),
+  ].join(' ');
+  const noFace = /不露脸/.test(constraintBlob);
+  const homeOnly = /不拍门店|仅居家/.test(constraintBlob);
+  const allowHandsOrDesk = !/不拍手|不拍桌面|禁止实拍/.test(constraintBlob);
+  const avoidAcid = /脂溢性皮炎|脂皮|玫瑰痤疮|退红|屏障修护|屏障受损/.test(`${kwBlob} ${constraintBlob}`);
+  let priceTierFocus = 'all';
+  let maxPriceTier = '贵妇>400';
+  if (/百元|平价|替代|学生党/.test(kwBlob)) {
+    priceTierFocus = 'affordable';
+    maxPriceTier = '中端150-400';
+  } else if (/贵妇|高端|千元|专柜/.test(kwBlob)) {
+    priceTierFocus = 'luxury';
+    maxPriceTier = '贵妇>400';
+  } else if (avoidAcid || trackId === 'oily_acne') {
+    priceTierFocus = 'affordable_mid';
+    maxPriceTier = '中端150-400';
+  } else if (trackId === 'ingredient_nerd') {
+    priceTierFocus = 'mid_high';
+    maxPriceTier = '贵妇>400';
+  }
+
+  const shootingBoundaries = {
+    no_face: noFace,
+    home_only: homeOnly,
+    allow_hands_or_desk_realshot: allowHandsOrDesk,
+    avoid_acid: avoidAcid,
+    hard_rules: [...activeHardConstraints],
+  };
+
+  return {
+    track_id: trackId,
+    no_face: noFace,
+    home_only: homeOnly,
+    avoid_acid: avoidAcid,
+    price_tier_focus: priceTierFocus,
+    max_price_tier: maxPriceTier,
+    shooting_boundaries: shootingBoundaries,
+  };
+}
+
 export function loadBloggerMemories({
   fuxiRoot,
   verticalConfig,
   sharedSnapshot = null,
   includeSnapshotOnlyAccounts = true,
+  orgIdFilter = null,
 }) {
   const bloggersDir = path.join(fuxiRoot, 'data/bloggers');
   const roster = readJson(path.join(bloggersDir, 'roster.json'), { bloggers: [] });
@@ -197,7 +245,19 @@ export function loadBloggerMemories({
       monthly_review_due: snapAcc?.monthly_review_due || profile.monthly_review_due || null,
     };
 
-    memories.push({
+    if (orgIdFilter && enrichedProfile.org_id && enrichedProfile.org_id !== orgIdFilter) {
+      continue;
+    }
+
+    const positioningCapsule = buildPositioningCapsule({
+      trackId,
+      activeHardConstraints,
+      profile: enrichedProfile,
+      accountUniqueKeywords,
+      lockedSkins: enrichedProfile.locked_skins,
+    });
+
+    const baseMem = {
       blogger_id: profile.blogger_id,
       account_id: enrichedProfile.account_id,
       name: snapAcc?.name || profile.name,
@@ -208,10 +268,18 @@ export function loadBloggerMemories({
       effective_keywords: [...effectiveKeywords],
       benchmark_accounts: benchmarkAccounts,
       locked_skins: enrichedProfile.locked_skins,
+      positioning_capsule: positioningCapsule,
       account_tier: enrichedProfile.account_tier,
       operator_id: enrichedProfile.operator_id,
+      positioning: enrichedProfile.positioning || '',
+      archetype: enrichedProfile.archetype || 'B3',
+      metrics_baseline: enrichedProfile.metrics_baseline || {},
+      content_pillars: enrichedProfile.content_pillars || [],
+      memories: enrichedProfile.source_meta?.memories || [],
+      monitor_keywords: enrichedProfile.source_meta?.monitor_keywords || [],
       profile: enrichedProfile,
       notes,
+      historyNotes: notes,
       allPastTitles,
       topWinningNotes,
       activeHardConstraints,
@@ -219,7 +287,9 @@ export function loadBloggerMemories({
       recentPublishedTopics,
       ledger,
       checkHistoryCollision: buildCollisionChecker(allPastTitles, verticalConfig),
-    });
+    };
+    baseMem.persona_profile = buildBloggerPersonaProfile(baseMem);
+    memories.push(baseMem);
   }
 
   // Materialize snapshot-only accounts if sharedSnapshot contains accounts not yet in roster.json
@@ -264,7 +334,17 @@ export function loadBloggerMemories({
         },
       };
 
-      memories.push({
+      if (orgIdFilter && acc.org_id && acc.org_id !== orgIdFilter) {
+        continue;
+      }
+      const positioningCapsule = buildPositioningCapsule({
+        trackId: acc.track_id,
+        activeHardConstraints: [...(acc.hard_boundaries || [])],
+        profile: syntheticProfile,
+        accountUniqueKeywords: acc.account_unique_keywords || [],
+        lockedSkins: acc.locked_skins || [],
+      });
+      const synMem = {
         blogger_id: acc.blogger_id,
         account_id: acc.account_id,
         name: acc.name,
@@ -275,10 +355,18 @@ export function loadBloggerMemories({
         effective_keywords: effectiveKeywords,
         benchmark_accounts: benchmarkAccounts,
         locked_skins: acc.locked_skins || [],
+        positioning_capsule: positioningCapsule,
         account_tier: acc.account_tier,
         operator_id: acc.operator_id,
+        positioning: syntheticProfile.positioning || '',
+        archetype: syntheticProfile.archetype || 'B4',
+        metrics_baseline: syntheticProfile.metrics_baseline || {},
+        content_pillars: syntheticProfile.content_pillars || [],
+        memories: [],
+        monitor_keywords: effectiveKeywords,
         profile: syntheticProfile,
         notes: [],
+        historyNotes: [],
         allPastTitles: [],
         topWinningNotes: [],
         activeHardConstraints: [...(acc.hard_boundaries || [])],
@@ -286,7 +374,9 @@ export function loadBloggerMemories({
         recentPublishedTopics: [],
         ledger: [],
         checkHistoryCollision: buildCollisionChecker([], verticalConfig),
-      });
+      };
+      synMem.persona_profile = buildBloggerPersonaProfile(synMem);
+      memories.push(synMem);
     }
   }
 

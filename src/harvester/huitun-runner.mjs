@@ -7,6 +7,13 @@ import { loadBloggerMemories } from '../engine/blogger-memory.mjs';
 import { VERTICAL_CONFIG } from '../../verticals/skincare-image-text/config.mjs';
 import { checkHuitunHealthUnlocked } from './huitun-auth.mjs';
 import {
+  CATALOG_PATHS,
+  loadActionMaster,
+  loadSkuMaster,
+  writeJsonAtomic,
+} from '../catalog/catalog-store.mjs';
+import { projectEligibleTopicPool } from '../catalog/lifecycle-engine.mjs';
+import {
   getAuthStatePath,
   isOnCooldown,
   jitterDelay,
@@ -22,7 +29,7 @@ import {
 
 export const V21_HEADERS = {
   '01': ['date','operator_id','source_board','supply_role','keyword','heat_value','heat_delta_pct','skincare_share_pct','board_note_count','search_note_count_30d','total_likes_30d','total_saves_30d','top1_likes','top1_slr','top5_median_slr','lowfan_hit_500','paid_rate_top5','header_list_mismatch','noise_flag','notes'],
-  '02': ['date','operator_id','source_board','note_id','note_url','title','author_name','follower_count','likes','saves','comments','shares','slr','is_paid_promo','inferred_template','sku_anchor','cover_hook_pattern','comment_source','hot_comment_question'],
+  '02': ['date','operator_id','source_board','note_id','note_url','title','author_name','follower_count','likes','saves','comments','shares','slr','is_paid_promo','inferred_template','sku_anchor','cover_hook_pattern','comment_source','hot_comment_question','business_note','cooperate_bind','user_type','author_biz_rate','note_desc','cover_image_url','brand_names'],
   '03': ['date','operator_id','blogger_nickname','archetype','fans','post_polarity','recent_breakout_title','recent_breakout_likes','author_median_likes','wcm','slr','pcqi','dominant_template','sequel_fatigue_warning','replicable_angle'],
   '04': ['date','operator_id','sku_id','priority_tier','brand','product_name','category','price_tier','hot1000_rank','hot1000_heat','painpoint_evidence_tier','version_change_or_promo','top_pain_points','top_buying_questions','local_asset_status'],
   '05': ['publish_date','operator_id','topic_id','blogger_id','blogger_name','fans','template_code','search_core_query','primary_sku_id','team_lead_verdict','blogger_status','blogger_feedback_type','blogger_feedback_note','reads_24h','likes_24h','saves_24h','slr_24h','likes_7d','saves_7d','comments_7d','shares_7d','slr_7d','shr_7d','author_med_likes','wcm_7d','pcqi_7d','verdict','next_action'],
@@ -141,8 +148,8 @@ export function ingestRawToInbox({ fuxiRoot, date, rawDir = null }) {
     let existingRows = [];
     if (fs.existsSync(csvPath)) {
       existingRows = parseCSV(fs.readFileSync(csvPath, 'utf8')).rows;
-    } else if (code === '04') {
-      const priorCsv = findPriorTableCsv(inboxRoot, date, FILE_NAMES['04']);
+    } else if (code === '04' || code === '01') {
+      const priorCsv = findPriorTableCsv(inboxRoot, date, FILE_NAMES[code]);
       if (priorCsv) {
         existingRows = parseCSV(fs.readFileSync(priorCsv, 'utf8')).rows;
         carriedForward = existingRows.length > 0;
@@ -212,7 +219,56 @@ export function ingestRawToInbox({ fuxiRoot, date, rawDir = null }) {
   }
 
   saveCursorState(fuxiRoot, cursor);
-  return { date, rawDir: resolvedRawDir, filesProcessed, tables };
+
+  // Project Library 1 (Master Catalog) -> Library 2 (Daily Eligible Pool) when catalog exists
+  let catalogProjection = null;
+  const catalogPaths = CATALOG_PATHS(fuxiRoot);
+  if (fs.existsSync(catalogPaths.skuMaster)) {
+    const skuMaster = loadSkuMaster(fuxiRoot);
+    const actionMaster = loadActionMaster(fuxiRoot);
+    const readInboxCsv = (code) => {
+      const p = path.join(inboxDir, FILE_NAMES[code]);
+      return fs.existsSync(p) ? parseCSV(fs.readFileSync(p, 'utf8')).rows : [];
+    };
+    const projection = projectEligibleTopicPool({
+      skuMaster,
+      actionMaster,
+      date,
+      dailyHotSignals: {
+        hotwords: readInboxCsv('01'),
+        benchmarks: readInboxCsv('02'),
+        competitors: readInboxCsv('03'),
+      },
+    });
+    const projPath = path.join(catalogPaths.projectionsDir, `${date}.json`);
+    writeJsonAtomic(projPath, projection);
+
+    // Merge projected active Table 04 rows without downgrading any existing verified_real row
+    const csv04Path = path.join(inboxDir, FILE_NAMES['04']);
+    const existing04 = fs.existsSync(csv04Path) ? parseCSV(fs.readFileSync(csv04Path, 'utf8')).rows : [];
+    const map04 = new Map();
+    for (const row of existing04) {
+      const n = normalizeRow('04', row, date);
+      if (n.sku_id && n.painpoint_evidence_tier === 'verified_real') map04.set(n.sku_id, n);
+    }
+    for (const row of projection.table04Rows) {
+      const n = normalizeRow('04', row, date);
+      if (n.sku_id) map04.set(n.sku_id, mergeRow('04', map04.get(n.sku_id), n));
+    }
+    if (map04.size > 0 || projection.table04Rows.length > 0) {
+      writeCsv(csv04Path, V21_HEADERS['04'], [...map04.values()]);
+      tables['04'] = {
+        ...(tables['04'] || {}),
+        merged: map04.size,
+        written: true,
+        projectedFromCatalog: projection.table04Rows.length,
+      };
+    }
+    writeJsonAtomic(path.join(inboxDir, '04b_eligible_actions.json'), projection.eligibleActions);
+    catalogProjection = projection.stats;
+  }
+
+  return { date, rawDir: resolvedRawDir, filesProcessed, tables, ...(catalogProjection ? { catalogProjection } : {}) };
 }
 
 function findLatestCleanedSignals(fuxiRoot) {

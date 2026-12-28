@@ -9,3 +9,5 @@ logs/
 data/harvester/raw/
 data/harvester/screenshots/
 *.lock
+outbox/*-v4*/
+outbox/*-kimi*/
