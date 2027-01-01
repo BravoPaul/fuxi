@@ -36,59 +36,55 @@ function makeTempDir(prefix) {
 
 function makeSampleSnapshot() {
   return {
-    schema_version: '1.0.0',
+    schema_version: '2.2.0',
     exported_at: '2026-12-26T09:00:00.000Z',
     source: 'showme',
     org_id: 'org_yayou',
     track_groups: [
       {
+        track_id: 'general_image_text',
+        name: '通用图文组',
+        group_kind: 'general',
+        face_mode: 'no_face',
+        group_public_keywords: ['成分拆解', '早C晚A', '浓度梯度'],
+        compliance_profile: 'skincare_general',
+        status: 'active',
+      },
+      {
+        track_id: 'general_face_shot',
+        name: '通用脸部实拍组',
+        group_kind: 'general',
+        face_mode: 'face',
+        group_public_keywords: [],
+        compliance_profile: 'skincare_general',
+        status: 'active',
+      },
+      {
         track_id: 'oily_acne',
-        name: '油痘肌',
+        name: '油皮组',
+        group_kind: 'specific',
+        face_mode: 'any',
         group_public_keywords: ['油痘肌护肤', '去闭口', '刷酸'],
         compliance_profile: 'skincare_active_acid',
         status: 'active',
       },
       {
+        track_id: 'rosacea',
+        name: '玫瑰痤疮组',
+        group_kind: 'specific',
+        face_mode: 'any',
+        group_public_keywords: ['玫瑰痤疮修护', '脂皮泛红维稳', '屏障舒缓面霜'],
+        compliance_profile: 'skincare_rosacea_repair',
+        status: 'active',
+      },
+      {
         track_id: 'dry_skin',
-        name: '干皮',
+        name: '干皮组',
+        group_kind: 'specific',
+        face_mode: 'any',
         group_public_keywords: ['干皮保湿面霜', '秋冬起皮卡粉', '以油养肤'],
         compliance_profile: 'skincare_dry_moisturize',
         status: 'active',
-      },
-      {
-        track_id: 'antiaging',
-        name: '抗衰',
-        group_public_keywords: ['25岁初抗老', '早C晚A进阶', '淡纹紧致面霜'],
-        compliance_profile: 'skincare_antiaging',
-        status: 'active',
-      },
-      {
-        track_id: 'luxury_skincare',
-        name: '贵妇护肤',
-        group_public_keywords: ['贵妇面霜', '赫莲娜', '神仙水'],
-        compliance_profile: 'skincare_luxury',
-        status: 'active',
-      },
-      {
-        track_id: 'ingredient_nerd',
-        name: '成分党',
-        group_public_keywords: ['成分拆解', '早C晚A', '浓度梯度'],
-        compliance_profile: 'skincare_ingredient',
-        status: 'active',
-      },
-      {
-        track_id: 'fat_loss',
-        name: '减脂',
-        group_public_keywords: ['减脂食谱', '低卡碳水', '代谢提升'],
-        compliance_profile: 'wellness_general',
-        status: 'reserved',
-      },
-      {
-        track_id: 'wellness_internal',
-        name: '大健康内调',
-        group_public_keywords: ['鱼油内调', '抗炎饮食', '补剂测评'],
-        compliance_profile: 'wellness_supplement',
-        status: 'reserved',
       },
     ],
     account_profiles: [
@@ -122,10 +118,10 @@ function makeSampleSnapshot() {
         org_id: 'org_yayou',
         operator_id: 'op_manmanzi',
         account_tier: 'L1_REAL_OLD_ACCOUNT',
-        track_id: 'antiaging',
-        group_public_keywords: ['25岁初抗老', '早C晚A进阶', '淡纹紧致面霜'],
+        track_id: 'general_image_text',
+        group_public_keywords: ['成分拆解', '早C晚A', '浓度梯度'],
         account_unique_keywords: ['林清轩', 'A醇晚霜', '颈纹'],
-        effective_keywords: ['25岁初抗老', '早C晚A进阶', '淡纹紧致面霜', '林清轩', 'A醇晚霜', '颈纹'],
+        effective_keywords: ['成分拆解', '早C晚A', '浓度梯度', '林清轩', 'A醇晚霜', '颈纹'],
         benchmark_accounts: [
           { id: 'bm_2', nickname: '薛珍珠', handle: '@薛珍珠', xhs_user_id: 'u2', weight: 0.7, style_note: '实拍极简风' },
         ],
@@ -141,14 +137,14 @@ function makeSampleSnapshot() {
 }
 
 describe('Stage 0: shared account-profiles.json contract & loader', () => {
-  it('validates 5+1+1 tracks, 3+3=6 keyword inheritance, and 4 native light skins', () => {
-    assert.equal(ALLOWED_TRACK_IDS.length, 7);
+  it('validates 5 account groups (2 general + 3 specific), schema 2.2.0, 3+3=6 keyword inheritance, and 4 native light skins', () => {
+    assert.equal(ALLOWED_TRACK_IDS.length, 5);
     assert.equal(ALLOWED_NATIVE_SKIN_TYPES.length, 4);
 
     const validSnap = makeSampleSnapshot();
     const res = validateSharedProfileSnapshot(validSnap);
     assert.equal(res.ok, true, res.errors.join('; '));
-    assert.equal(res.summary.track_groups_count, 7);
+    assert.equal(res.summary.track_groups_count, 5);
     assert.equal(res.summary.account_profiles_count, 2);
 
     // Reject broken 3+3=6 inheritance
@@ -221,7 +217,7 @@ describe('Stage 0: shared account-profiles.json contract & loader', () => {
 
       const loaded = loadSharedProfiles({ fuxiRoot: tmp, required: true });
       assert.equal(loaded.ok, true);
-      assert.equal(loaded.index.trackGroupsById.size, 7);
+      assert.equal(loaded.index.trackGroupsById.size, 5);
 
       const syncRes = syncSharedProfiles({ fuxiRoot: tmp, snapshotPath: cliSnapPath, writeProfiles: true });
       assert.equal(syncRes.ok, true);
@@ -428,7 +424,7 @@ describe('Stage 0: track pooling, automatic synthesis & 12-gate QA self-repair',
     });
 
     assert.ok(oppPack.perTrackPool.oily_acne.total_seeds > 0);
-    assert.ok(oppPack.perTrackPool.antiaging.total_seeds > 0);
+    assert.ok(oppPack.perTrackPool.general_image_text.total_seeds > 0);
     assert.equal(oppPack.perBlogger['c-ob-1797862535617-00ebfd6a'].effective_keywords.length, 6);
 
     const synth = await synthesizeWithLlm({
@@ -557,7 +553,7 @@ describe('Stage 0: track pooling, automatic synthesis & 12-gate QA self-repair',
   });
 
   it('keeps full backward compatibility with 2026-12-25 baseline briefs in validateBriefs', () => {
-    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG });
+    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG, includeInactive: true });
     const liveBriefs = JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/runs/2026-12-25/topics-briefs.json'), 'utf8')).briefs;
     const report = validateBriefs({
       briefs: liveBriefs,
@@ -571,9 +567,9 @@ describe('Stage 0: track pooling, automatic synthesis & 12-gate QA self-repair',
     assert.equal(report.passedGates, 12);
   });
 
-  it('supports empty keywords ([]) for ingredient_nerd accounts (馒馒子 & 静静) end-to-end with 12/12 QA pass', async () => {
+  it('supports empty keywords ([]) for general_image_text accounts (馒馒子 & 静静) end-to-end with 12/12 QA pass', async () => {
     const emptySnap = makeSampleSnapshot();
-    const ingGroup = emptySnap.track_groups.find((g) => g.track_id === 'ingredient_nerd');
+    const ingGroup = emptySnap.track_groups.find((g) => g.track_id === 'general_image_text');
     ingGroup.group_public_keywords = [];
     emptySnap.account_profiles = [
       {
@@ -584,7 +580,7 @@ describe('Stage 0: track pooling, automatic synthesis & 12-gate QA self-repair',
         org_id: 'org_yayou',
         operator_id: 'op_manmanzi',
         account_tier: 'L1_REAL_OLD_ACCOUNT',
-        track_id: 'ingredient_nerd',
+        track_id: 'general_image_text',
         group_public_keywords: [],
         account_unique_keywords: [],
         effective_keywords: [],
@@ -607,7 +603,7 @@ describe('Stage 0: track pooling, automatic synthesis & 12-gate QA self-repair',
         org_id: 'org_yayou',
         operator_id: 'op_manmanzi',
         account_tier: 'L1_REAL_OLD_ACCOUNT',
-        track_id: 'ingredient_nerd',
+        track_id: 'general_image_text',
         group_public_keywords: [],
         account_unique_keywords: [],
         effective_keywords: [],
@@ -632,7 +628,7 @@ describe('Stage 0: track pooling, automatic synthesis & 12-gate QA self-repair',
       .filter((m) => emptySnap.account_profiles.some((a) => a.blogger_id === m.blogger_id));
     assert.equal(mems.length, 2);
     for (const m of mems) {
-      assert.equal(m.track_id, 'ingredient_nerd');
+      assert.equal(m.track_id, 'general_image_text');
       assert.deepEqual(m.group_public_keywords, []);
       assert.deepEqual(m.account_unique_keywords, []);
       assert.deepEqual(m.effective_keywords, []);
@@ -648,7 +644,7 @@ describe('Stage 0: track pooling, automatic synthesis & 12-gate QA self-repair',
       date: '2026-12-26',
       sharedSnapshot: emptySnap,
     });
-    assert.ok(oppPack.perTrackPool.ingredient_nerd.total_seeds > 0);
+    assert.ok(oppPack.perTrackPool.general_image_text.total_seeds > 0);
     assert.deepEqual(oppPack.perBlogger['c-ob-1797862535617-00ebfd6a'].effective_keywords, []);
     assert.deepEqual(oppPack.perBlogger['c-ob-1798027708489-98417ec6'].effective_keywords, []);
 
@@ -665,7 +661,7 @@ describe('Stage 0: track pooling, automatic synthesis & 12-gate QA self-repair',
     assert.equal(synth.report.allPassed, true, JSON.stringify(synth.report.gates.filter((g) => !g.pass)));
     assert.equal(synth.briefs.length, 6);
     for (const brief of synth.briefs) {
-      assert.equal(brief.production.track_id, 'ingredient_nerd');
+      assert.equal(brief.production.track_id, 'general_image_text');
       assert.deepEqual(brief.production.effective_keywords, []);
       assert.equal(validateTopicBriefShape(brief, { requireStage0Fields: true }).ok, true);
     }

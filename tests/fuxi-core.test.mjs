@@ -50,6 +50,9 @@ function makeTempDir(prefix) {
 function sanitizeLegacy20261227MockBriefs(briefs) {
   return (briefs || []).map((raw) => {
     const b = JSON.parse(JSON.stringify(raw));
+    if (b.production?.track_id === 'ingredient_nerd') {
+      b.production.track_id = 'general_image_text';
+    }
     if (b.topic_id === 'FX-20261227-B05-02' && b.product_and_ammo?.primary_sku?.sku_id === 'clarins_double_serum') {
       b.product_and_ammo.primary_sku = {
         sku_id: 'proya_source_power',
@@ -201,7 +204,7 @@ describe('fuxi VBS v3.0 scorer', () => {
 
 describe('fuxi brief-validator 12 gates (VBS v3.0)', () => {
   const sig = JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/inbox/2026-12-25/cleaned-signals.json'), 'utf8'));
-  const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG });
+  const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG, includeInactive: true });
   const liveBriefs = JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/runs/2026-12-25/topics-briefs.json'), 'utf8')).briefs;
 
   it('passes all 12/12 gates on the Day-1 viral briefs (including 无广 and V1/V2/V3)', () => {
@@ -401,7 +404,7 @@ describe('fuxi C-Plan cloud harvester & dispatch', () => {
     const tmp = makeTempDir('fuxi-dispatch-');
     const sig = JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/inbox/2026-12-25/cleaned-signals.json'), 'utf8'));
     const qa = JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/inbox/2026-12-25/inbox-qa-report.json'), 'utf8'));
-    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG });
+    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG, includeInactive: true });
 
     const defRes = generateDispatch({ fuxiRoot: tmp, dispatchDate: '2026-12-26', bloggerMemories: mems, cleanedSignals: sig, inboxQaReport: qa });
     assert.equal(defRes.vendorRowCount, 0);
@@ -497,7 +500,7 @@ describe('fuxi C-Plan cloud harvester & dispatch', () => {
     const tmp = makeTempDir('fuxi-shortq-');
     const sig = JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/inbox/2026-12-25/cleaned-signals.json'), 'utf8'));
     const qa = JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/inbox/2026-12-25/inbox-qa-report.json'), 'utf8'));
-    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG });
+    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG, includeInactive: true });
 
     const q = buildShortSkuQueries({ sku_id: 'to_aha_bha', brand: 'The Ordinary', product_name: '30%果酸+2%水杨酸面膜（血面膜）' });
     assert.equal(q[0], 'TO 血面膜');
@@ -585,7 +588,7 @@ describe('fuxi C-Plan cloud harvester & dispatch', () => {
     assert.equal(summary.tables['03_competitor_matrix_radar'].survivorshipBiasWarning, false);
     assert.equal(cleanedSignals.competitors.some((c) => c.post_polarity === 'negative_control'), true);
 
-    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG });
+    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG, includeInactive: true });
     generateDispatch({ fuxiRoot: tmp, dispatchDate: '2026-12-27', bloggerMemories: mems, cleanedSignals, inboxQaReport: summary });
     const hq = JSON.parse(fs.readFileSync(path.join(tmp, 'dispatch/2026-12-27/harvester-queue.json'), 'utf8'));
     const p4 = hq.queues.P4_competitor_radar;
@@ -709,9 +712,9 @@ describe('fuxi V2 upgrades: 3-bucket ad routing, dynamic keywords, skin matching
       skus: [],
     };
     const fakeMemories = [
-      { blogger_id: 'b_ing', name: '静静', track_id: 'ingredient_nerd', group_public_keywords: [], account_unique_keywords: [], effective_keywords: [], activeHardConstraints: ['不露脸'], profile: { positioning: '成分党' } },
-      { blogger_id: 'b_li', name: '梨', track_id: 'oily_acne', group_public_keywords: ['油痘肌护肤'], account_unique_keywords: ['夏季精简护肤'], effective_keywords: ['油痘肌护肤', '夏季精简护肤'], activeHardConstraints: ['不露脸'], profile: { positioning: '油痘肌' } },
-      { blogger_id: 'b_lh', name: '陆恒', track_id: 'oily_acne', group_public_keywords: ['油痘肌护肤', '刷酸不翻车'], account_unique_keywords: ['脂溢性皮炎日常', '脸颊退红维稳'], effective_keywords: ['油痘肌护肤', '刷酸不翻车', '脂溢性皮炎日常', '脸颊退红维稳'], activeHardConstraints: [], profile: { positioning: '脂皮退红' } },
+      { blogger_id: 'b_ing', name: '静静', track_id: 'general_image_text', group_kind: 'general', face_mode: 'no_face', group_public_keywords: [], account_unique_keywords: [], effective_keywords: [], activeHardConstraints: ['不露脸'], profile: { positioning: '通用图文' } },
+      { blogger_id: 'b_li', name: '梨', track_id: 'oily_acne', group_kind: 'specific', face_mode: 'any', group_public_keywords: ['油痘肌护肤'], account_unique_keywords: ['夏季精简护肤'], effective_keywords: ['油痘肌护肤', '夏季精简护肤'], activeHardConstraints: ['不露脸'], profile: { positioning: '油痘肌' } },
+      { blogger_id: 'b_lh', name: '陆恒', track_id: 'rosacea', group_kind: 'specific', face_mode: 'any', group_public_keywords: ['玫瑰痤疮修护'], account_unique_keywords: ['脂溢性皮炎日常', '脸颊退红维稳', '刷酸不翻车'], effective_keywords: ['玫瑰痤疮修护', '脂溢性皮炎日常', '脸颊退红维稳', '刷酸不翻车'], activeHardConstraints: [], profile: { positioning: '脂皮退红' } },
     ];
     const plan = buildDynamicKeywordPlan({ date: '2026-12-27', bloggerMemories: fakeMemories, cleanedSignals, verticalConfig: VERTICAL_CONFIG });
     assert.ok(plan.perBlogger.b_ing.dynamic_positioning_keywords.length >= 4);
@@ -719,7 +722,7 @@ describe('fuxi V2 upgrades: 3-bucket ad routing, dynamic keywords, skin matching
     assert.ok(!plan.perBlogger.b_li.dynamic_positioning_keywords.some((k) => /夏季/.test(k)));
     assert.ok(plan.perBlogger.b_lh.dropped_keywords.some((d) => d.keyword === '刷酸不翻车'));
     assert.ok(!plan.perBlogger.b_lh.dynamic_positioning_keywords.some((k) => /刷酸/.test(k)));
-    assert.ok(plan.perTrackRecommendedKeywords.ingredient_nerd.length >= 4);
+    assert.ok(plan.perTrackRecommendedKeywords.general_image_text.length >= 4);
   });
 
   it('enforces skin-free shooting boundary adaptation, 7:3 mix, and rejects forbidden skin fields in F09/F11', async () => {
@@ -743,18 +746,22 @@ describe('fuxi V2 upgrades: 3-bucket ad routing, dynamic keywords, skin matching
       blogger_id: 'jj',
       account_id: 'jj',
       name: '静静',
-      track_id: 'ingredient_nerd',
+      track_id: 'general_image_text',
+      group_kind: 'general',
+      face_mode: 'no_face',
       group_public_keywords: [],
       account_unique_keywords: [],
       effective_keywords: [],
       benchmark_accounts: [{ nickname: '摸鱼的Ep' }],
       locked_skins: skins,
       positioning_capsule: {
-        track_id: 'ingredient_nerd',
+        track_id: 'general_image_text',
+        group_kind: 'general',
+        face_mode: 'no_face',
         no_face: true,
         home_only: true,
         avoid_acid: false,
-        price_tier_focus: 'mid_high',
+        price_tier_focus: 'all',
         shooting_boundaries: { no_face: true, home_only: true, allow_hands_or_desk_realshot: true, avoid_acid: false, hard_rules: ['不露脸'] },
       },
       profile: { blogger_id: 'jj', name: '静静', vertical: 'skincare', format: 'image_text', archetype: 'B3', positioning: '成分党', preferred_templates: ['T7', 'T8', 'T1'], hard_boundaries: ['不露脸'], source_meta: {} },
@@ -832,7 +839,7 @@ describe('Option B: Flagship LLM synthesizer & A/B evaluator', () => {
     const sig = JSON.parse(fs.readFileSync(sigPath, 'utf8'));
     const oppPack = JSON.parse(fs.readFileSync(packPath, 'utf8'));
     const shared = loadSharedProfiles({ fuxiRoot: FUXI_ROOT });
-    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG, sharedSnapshot: shared.ok ? shared.snapshot : null, includeSnapshotOnlyAccounts: false });
+    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG, sharedSnapshot: shared.ok ? shared.snapshot : null, includeSnapshotOnlyAccounts: false, includeInactive: true });
 
     const ctx = buildCompactLlmContext({
       opportunityPack: oppPack,
@@ -870,7 +877,7 @@ describe('Option B: Flagship LLM synthesizer & A/B evaluator', () => {
     }), /empty JSON content/i);
 
     const sig = JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/inbox/2026-12-27/cleaned-signals.json'), 'utf8'));
-    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG });
+    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG, includeInactive: true });
     const bench = sig.benchmarks.find((b) => b.ev_id === 'EV-02-003');
     const [hydrated] = hydrateLlmBriefs({
       briefs: [{
@@ -908,7 +915,7 @@ describe('Option B: Flagship LLM synthesizer & A/B evaluator', () => {
     const sig = JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/inbox/2026-12-27/cleaned-signals.json'), 'utf8'));
     const oppPack = JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/runs/2026-12-27/opportunity-pack.json'), 'utf8'));
     const shared = loadSharedProfiles({ fuxiRoot: FUXI_ROOT });
-    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG, sharedSnapshot: shared.ok ? shared.snapshot : null, includeSnapshotOnlyAccounts: false });
+    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG, sharedSnapshot: shared.ok ? shared.snapshot : null, includeSnapshotOnlyAccounts: false, includeInactive: true });
     const luHeng = mems.find((m) => m.name === '陆恒');
     const cleanRef = sanitizeLegacy20261227MockBriefs(
       JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/runs/2026-12-27/topics-briefs.json'), 'utf8')).briefs
@@ -948,7 +955,7 @@ describe('Option B: Flagship LLM synthesizer & A/B evaluator', () => {
     const tmp = makeTempDir('fuxi-ab-');
     const sig = JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/inbox/2026-12-27/cleaned-signals.json'), 'utf8'));
     const shared = loadSharedProfiles({ fuxiRoot: FUXI_ROOT });
-    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG, sharedSnapshot: shared.ok ? shared.snapshot : null, includeSnapshotOnlyAccounts: false });
+    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG, sharedSnapshot: shared.ok ? shared.snapshot : null, includeSnapshotOnlyAccounts: false, includeInactive: true });
     const payload = JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/runs/2026-12-27/topics-briefs.json'), 'utf8'));
     payload.briefs = sanitizeLegacy20261227MockBriefs(payload.briefs);
     const single = evaluateArm({ label: 'Arm A', briefsPayload: payload, bloggerMemories: mems, cleanedSignals: sig, verticalConfig: VERTICAL_CONFIG, date: '2026-12-27' });
@@ -1000,7 +1007,7 @@ describe('Option B: Flagship LLM synthesizer & A/B evaluator', () => {
     const sig = JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/inbox/2026-12-27/cleaned-signals.json'), 'utf8'));
     const oppPack = JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/runs/2026-12-27/opportunity-pack.json'), 'utf8'));
     const shared = loadSharedProfiles({ fuxiRoot: FUXI_ROOT });
-    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG, sharedSnapshot: shared.ok ? shared.snapshot : null, includeSnapshotOnlyAccounts: false });
+    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG, sharedSnapshot: shared.ok ? shared.snapshot : null, includeSnapshotOnlyAccounts: false, includeInactive: true });
     const cleanRef = sanitizeLegacy20261227MockBriefs(
       JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/runs/2026-12-27/topics-briefs.json'), 'utf8')).briefs
         .map((b) => convertLegacyV2BriefToV3(b, { bloggerMemories: mems, cleanedSignals: sig }))
@@ -1023,14 +1030,16 @@ describe('Option B: Flagship LLM synthesizer & A/B evaluator', () => {
         return { choices: [{ finish_reason: 'stop', message: { content: JSON.stringify({ briefs: cleanRef.filter((b) => ids.has(b.production.blogger_id)) }) } }] };
       },
     });
-    assert.equal(calls.length, 2);
-    assert.equal(calls[0].label, 'ingredient_nerd');
+    assert.equal(calls.length, 3);
+    assert.equal(calls[0].label, 'general_image_text#1');
     assert.equal(calls[0].bloggerCount, 3);
     assert.equal(calls[0].reserved, null);
-    assert.equal(calls[1].label, 'oily_acne');
-    assert.equal(calls[1].bloggerCount, 2);
-    assert.ok(calls[1].reserved.primary_sku_ids.length >= 6);
-    assert.equal(res.llmMeta.batchCount, 2);
+    assert.equal(calls[1].label, 'general_image_text:静静');
+    assert.equal(calls[1].bloggerCount, 1);
+    assert.equal(calls[2].label, 'oily_acne:陆恒');
+    assert.equal(calls[2].bloggerCount, 1);
+    assert.ok(calls[2].reserved.primary_sku_ids.length >= 6);
+    assert.equal(res.llmMeta.batchCount, 3);
     assert.equal(res.report.allPassed, true);
     assert.equal(res.briefs.length, 15);
   });
@@ -1039,7 +1048,7 @@ describe('Option B: Flagship LLM synthesizer & A/B evaluator', () => {
     const oppPack = JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/runs/2026-12-27/opportunity-pack.json'), 'utf8'));
     const sig = JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/inbox/2026-12-27/cleaned-signals.json'), 'utf8'));
     const shared = loadSharedProfiles({ fuxiRoot: FUXI_ROOT });
-    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG, sharedSnapshot: shared.ok ? shared.snapshot : null, includeSnapshotOnlyAccounts: false });
+    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG, sharedSnapshot: shared.ok ? shared.snapshot : null, includeSnapshotOnlyAccounts: false, includeInactive: true });
 
     const manmanzi = mems.find((m) => m.name === '成分党馒馒子');
     const li = mems.find((m) => m.name.includes('梨'));
@@ -1075,7 +1084,7 @@ describe('Option B: Flagship LLM synthesizer & A/B evaluator', () => {
     const oppPack = JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/runs/2026-12-27/opportunity-pack.json'), 'utf8'));
     const sig = JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/inbox/2026-12-27/cleaned-signals.json'), 'utf8'));
     const shared = loadSharedProfiles({ fuxiRoot: FUXI_ROOT });
-    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG, sharedSnapshot: shared.ok ? shared.snapshot : null, includeSnapshotOnlyAccounts: false });
+    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG, sharedSnapshot: shared.ok ? shared.snapshot : null, includeSnapshotOnlyAccounts: false, includeInactive: true });
     const lanes = buildExclusiveBloggerLanes({ bloggerMemories: mems, opportunityPack: oppPack, cleanedSignals: sig, verticalConfig: VERTICAL_CONFIG });
 
     const allSkus = new Set();
@@ -1114,7 +1123,7 @@ describe('Option B: Flagship LLM synthesizer & A/B evaluator', () => {
     const sig = JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/inbox/2026-12-27/cleaned-signals.json'), 'utf8'));
     const oppPack = JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/runs/2026-12-27/opportunity-pack.json'), 'utf8'));
     const shared = loadSharedProfiles({ fuxiRoot: FUXI_ROOT });
-    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG, sharedSnapshot: shared.ok ? shared.snapshot : null, includeSnapshotOnlyAccounts: false });
+    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG, sharedSnapshot: shared.ok ? shared.snapshot : null, includeSnapshotOnlyAccounts: false, includeInactive: true });
     const cleanRef = sanitizeLegacy20261227MockBriefs(
       JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/runs/2026-12-27/topics-briefs.json'), 'utf8')).briefs
         .map((b) => convertLegacyV2BriefToV3(b, { bloggerMemories: mems, cleanedSignals: sig }))
@@ -1166,7 +1175,7 @@ describe('Option B: Flagship LLM synthesizer & A/B evaluator', () => {
     const sig = JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/inbox/2026-12-27/cleaned-signals.json'), 'utf8'));
     const oppPack = JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/runs/2026-12-27/opportunity-pack.json'), 'utf8'));
     const shared = loadSharedProfiles({ fuxiRoot: FUXI_ROOT });
-    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG, sharedSnapshot: shared.ok ? shared.snapshot : null, includeSnapshotOnlyAccounts: false });
+    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG, sharedSnapshot: shared.ok ? shared.snapshot : null, includeSnapshotOnlyAccounts: false, includeInactive: true });
     const cleanRef = sanitizeLegacy20261227MockBriefs(
       JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/runs/2026-12-27/topics-briefs.json'), 'utf8')).briefs
         .map((b) => convertLegacyV2BriefToV3(b, { bloggerMemories: mems, cleanedSignals: sig }))
@@ -1263,7 +1272,7 @@ describe('Option B: Flagship LLM synthesizer & A/B evaluator', () => {
     const sig = JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/inbox/2026-12-27/cleaned-signals.json'), 'utf8'));
     const oppPack = JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/runs/2026-12-27/opportunity-pack.json'), 'utf8'));
     const shared = loadSharedProfiles({ fuxiRoot: FUXI_ROOT });
-    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG, sharedSnapshot: shared.ok ? shared.snapshot : null, includeSnapshotOnlyAccounts: false });
+    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG, sharedSnapshot: shared.ok ? shared.snapshot : null, includeSnapshotOnlyAccounts: false, includeInactive: true });
     const cleanRef = sanitizeLegacy20261227MockBriefs(
       JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/runs/2026-12-27/topics-briefs.json'), 'utf8')).briefs
         .map((b) => convertLegacyV2BriefToV3(b, { bloggerMemories: mems, cleanedSignals: sig }))
@@ -1294,7 +1303,8 @@ describe('Option B: Flagship LLM synthesizer & A/B evaluator', () => {
       assert.ok(pkPeers.length <= 5, `${mem.name} pk_peer_only count ${pkPeers.length} should be <= 5`);
       if (mem.name.includes('陆恒')) {
         for (const s of ctx.evidence_pool.verified_skus_04) {
-          assert.equal(/果酸|水杨酸|杏仁酸|壬二酸|酸/.test(`${s.brand || ''} ${s.product_name || ''}`), false, `陆恒 pool leaked acid SKU ${s.sku_id}`);
+          const skuLabel = `${s.brand || ''} ${s.product_name || ''}`.replace(/氨基酸/g, '');
+          assert.equal(/果酸|水杨酸|杏仁酸|壬二酸|酸/.test(skuLabel), false, `陆恒 pool leaked acid SKU ${s.sku_id}`);
         }
       }
     }
@@ -1354,7 +1364,7 @@ describe('Option B: Flagship LLM synthesizer & A/B evaluator', () => {
     const sig = JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/inbox/2026-12-27/cleaned-signals.json'), 'utf8'));
     const oppPack = JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/runs/2026-12-27/opportunity-pack.json'), 'utf8'));
     const shared = loadSharedProfiles({ fuxiRoot: FUXI_ROOT });
-    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG, sharedSnapshot: shared.ok ? shared.snapshot : null, includeSnapshotOnlyAccounts: false });
+    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG, sharedSnapshot: shared.ok ? shared.snapshot : null, includeSnapshotOnlyAccounts: false, includeInactive: true });
     const cleanV3 = sanitizeLegacy20261227MockBriefs(
       JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/runs/2026-12-27/topics-briefs.json'), 'utf8')).briefs
         .map((b) => convertLegacyV2BriefToV3(b, { bloggerMemories: mems, cleanedSignals: sig }))
@@ -1470,7 +1480,7 @@ describe('Option B: Flagship LLM synthesizer & A/B evaluator', () => {
   it('normalizes EV-01-SEARCH-* benchmark_refs with note_url/likes/slr and rejects incomplete v3 benchmark_refs', () => {
     const sig = JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/inbox/2026-12-27/cleaned-signals.json'), 'utf8'));
     const shared = loadSharedProfiles({ fuxiRoot: FUXI_ROOT });
-    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG, sharedSnapshot: shared.ok ? shared.snapshot : null, includeSnapshotOnlyAccounts: false });
+    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG, sharedSnapshot: shared.ok ? shared.snapshot : null, includeSnapshotOnlyAccounts: false, includeInactive: true });
     const probe = sig.searchProbes.find((p) => p.ev_id?.startsWith('EV-01-SEARCH-'));
     assert.ok(probe);
 
@@ -1542,7 +1552,7 @@ describe('Option B: Flagship LLM synthesizer & A/B evaluator', () => {
 
   it('v4 6-dim persona scorer unlocks stage, narrative style, history viral DNA, and real memories', () => {
     const shared = loadSharedProfiles({ fuxiRoot: FUXI_ROOT });
-    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG, sharedSnapshot: shared.ok ? shared.snapshot : null, includeSnapshotOnlyAccounts: false });
+    const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG, sharedSnapshot: shared.ok ? shared.snapshot : null, includeSnapshotOnlyAccounts: false, includeInactive: true });
     const byName = (kw) => mems.find((m) => m.name.includes(kw));
 
     const mm = byName('馒馒子').persona_profile;

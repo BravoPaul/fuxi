@@ -1,9 +1,18 @@
-export const SHARED_SNAPSHOT_SCHEMA_VERSION = '1.0.0';
+export const SHARED_SNAPSHOT_SCHEMA_VERSION = '2.2.0';
+
+export const ALLOWED_GROUP_KINDS = ['general', 'specific'];
+export const ALLOWED_FACE_MODES = ['face', 'no_face', 'any'];
 
 export const ALLOWED_TRACK_IDS = [
-  'ingredient_nerd',
+  'general_image_text',
+  'general_face_shot',
   'oily_acne',
+  'rosacea',
   'dry_skin',
+];
+
+export const LEGACY_TRACK_IDS = [
+  'ingredient_nerd',
   'antiaging',
   'luxury_skincare',
   'fat_loss',
@@ -21,6 +30,8 @@ export const ALLOWED_NATIVE_SKIN_TYPES = [
   'single_image_short',
 ];
 
+const GROUP_KIND_SET = new Set(ALLOWED_GROUP_KINDS);
+const FACE_MODE_SET = new Set(ALLOWED_FACE_MODES);
 const TRACK_ID_SET = new Set(ALLOWED_TRACK_IDS);
 const TRACK_STATUS_SET = new Set(ALLOWED_TRACK_STATUSES);
 const ACCOUNT_TIER_SET = new Set(ALLOWED_ACCOUNT_TIERS);
@@ -88,13 +99,19 @@ export function validateSharedProfileSnapshot(snapshot) {
         errors.push(`${prefix}.track_id must be a non-empty string`);
       } else {
         if (!TRACK_ID_SET.has(g.track_id)) {
-          errors.push(`${prefix}.track_id "${g.track_id}" is not in allowed 5+1+1 tracks: ${ALLOWED_TRACK_IDS.join(', ')}`);
+          errors.push(`${prefix}.track_id "${g.track_id}" is not in allowed account groups: ${ALLOWED_TRACK_IDS.join(', ')}`);
         }
         if (trackMap.has(g.track_id)) {
           errors.push(`${prefix}.track_id "${g.track_id}" is duplicated`);
         } else {
           trackMap.set(g.track_id, g);
         }
+      }
+      if (!GROUP_KIND_SET.has(g.group_kind)) {
+        errors.push(`${prefix}.group_kind must be one of ${ALLOWED_GROUP_KINDS.join(' | ')}, got "${g.group_kind}"`);
+      }
+      if (!FACE_MODE_SET.has(g.face_mode)) {
+        errors.push(`${prefix}.face_mode must be one of ${ALLOWED_FACE_MODES.join(' | ')}, got "${g.face_mode}"`);
       }
       if (typeof g.name !== 'string' || !g.name.trim()) {
         errors.push(`${prefix}.name must be a non-empty string`);

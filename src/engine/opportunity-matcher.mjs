@@ -203,24 +203,25 @@ export function extractStructuredSecondarySkus(seed, primarySku, skus = [], caps
 }
 
 const TRACK_TAXONOMY_RULES = {
-  ingredient_nerd: /成分|配方|浓度|备案|烟酰胺|水杨酸|果酸|a醇|早c|玻色因|二裂酵母|胜肽|vc|传明酸|the\s*ordinary|\bto\b|hfp|珀莱雅|修丽可|原料/i,
-  oily_acne: /油皮|油痘|痘肌|痘印|闭口|黑头|毛孔|控油|刷酸|水杨酸|杏仁酸|壬二酸|祛痘|b5|博乐达|宝拉|olay|小白瓶|脂皮|脂溢|玫瑰痤疮|屏障|泛红|敏肌|敏感|修护|特护霜|玉泽|薇诺娜|珂润|绽妍|可复美|舒缓|湿疹|红血丝/i,
+  oily_acne: /油皮|油痘|痘肌|痘印|闭口|黑头|毛孔|控油|刷酸|水杨酸|杏仁酸|壬二酸|祛痘|b5|博乐达|宝拉/i,
+  rosacea: /脂皮|脂溢|玫瑰痤疮|屏障|泛红|敏肌|敏感|修护|特护霜|玉泽|薇诺娜|珂润|绽妍|可复美|舒缓|湿疹|红血丝/i,
   dry_skin: /干皮|起皮|卡粉|保湿|滋润|精华油|以油养肤|秋冬保湿|面霜|沙漠干皮/i,
-  antiaging: /抗老|抗衰|淡纹|紧致|垮脸|颈纹|a醇|视黄醇|玻色因|胜肽|紫熨斗|胶原|初老|抗皱/i,
-  luxury_skincare: /贵妇|赫莲娜|黑绷带|白绷带|海蓝之谜|lamer|sk-?ii|神仙水|小灯泡|雅诗兰黛|小棕瓶|兰蔻|小黑瓶|极光水|娇韵诗|双萃|科兰黎|cpb|千元|专柜|奢护/i,
-  fat_loss: /减脂|减肥|掉秤|热量|碳水|轻断食|代谢|体脂|瘦身|大基数|控糖/i,
-  wellness_internal: /内调|鱼油|补剂|益生菌|护肝|胶原蛋白|叶黄素|辅酶|维d|养生|气血|抗炎饮食|口服/i,
 };
 
 export function inferSeedTrackIds(textBlob, trackGroups = []) {
   const nt = normalizeZhText(textBlob);
-  const matched = new Set();
+  // General groups open the entire skincare pool regardless of niche keywords
+  const matched = new Set(['general_image_text', 'general_face_shot']);
 
   for (const [trackId, re] of Object.entries(TRACK_TAXONOMY_RULES)) {
     if (re.test(textBlob)) matched.add(trackId);
   }
 
   for (const tg of trackGroups || []) {
+    if (tg.group_kind === 'general') {
+      matched.add(tg.track_id);
+      continue;
+    }
     const kws = tg.group_public_keywords || [];
     if (kws.some((k) => {
       const nk = normalizeZhText(k);
@@ -230,7 +231,6 @@ export function inferSeedTrackIds(textBlob, trackGroups = []) {
     }
   }
 
-  if (matched.size === 0) matched.add('ingredient_nerd');
   return [...matched];
 }
 
@@ -1227,7 +1227,10 @@ export function buildOpportunityPack({
       const matchedEffectiveKeywords = [...new Set([...effHit.exact, ...effHit.partial])];
       const matchedDynamicKeywords = [...new Set([...dynHit.exact, ...dynHit.partial])];
 
-      if (strictTrackPool && mem.track_id && !trackMatch && matchedEffectiveKeywords.length === 0 && matchedDynamicKeywords.length === 0) {
+      const isGeneralGroup = mem.group_kind === 'general'
+        || mem.track_group?.group_kind === 'general'
+        || String(mem.track_id || '').startsWith('general_');
+      if (strictTrackPool && !isGeneralGroup && mem.track_id && !trackMatch && matchedEffectiveKeywords.length === 0 && matchedDynamicKeywords.length === 0) {
         if (ledger) ledger.decisions_by_blogger[mem.blogger_id] = { decision: 'rejected_strict_track_gate', reasons: ['track_and_keywords_missed'] };
         continue;
       }

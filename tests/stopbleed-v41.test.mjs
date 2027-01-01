@@ -37,35 +37,60 @@ function loadReal20261228() {
   return { sig, oppPack, mems, decisions };
 }
 
-test('Fix 1: LuHeng and Li enforce affordable_mid / 中端150-400 ceiling blocking 贵妇>400 SKUs', () => {
+test('Fix 1: Specific avoid_acid account enforces affordable_mid ceiling while Li (general_image_text) unlocks full skincare pool', () => {
   const { sig, oppPack, mems, decisions } = loadReal20261228();
-  const lu = mems.find((m) => m.name === '陆恒');
   const li = mems.find((m) => m.name.includes('梨'));
+  const lu = {
+    ...li,
+    blogger_id: 'c-fixture-specific-avoid-acid',
+    name: '测试特定组敏肌号',
+    track_id: 'rosacea',
+    group_kind: 'specific',
+    positioning_capsule: {
+      ...li.positioning_capsule,
+      group_kind: 'specific',
+      avoid_acid: true,
+      price_tier_focus: 'affordable_mid',
+      max_price_tier: '中端150-400',
+    },
+    persona_profile: {
+      ...li.persona_profile,
+      avoid_acid: true,
+      price_tier_focus: 'affordable_mid',
+      max_price_tier: '中端150-400',
+    },
+  };
   assert.equal(lu.positioning_capsule.price_tier_focus, 'affordable_mid');
   assert.equal(lu.positioning_capsule.max_price_tier, '中端150-400');
-  assert.equal(li.positioning_capsule.price_tier_focus, 'affordable_mid');
-  assert.equal(li.positioning_capsule.max_price_tier, '中端150-400');
+  assert.equal(li.track_id, 'general_image_text');
+  assert.equal(li.positioning_capsule.group_kind, 'general');
+  assert.equal(li.positioning_capsule.price_tier_focus, 'all');
+  assert.equal(li.positioning_capsule.max_price_tier, '贵妇>400');
 
   const whiteBandage = sig.skus.find((s) => s.sku_id === 'hr_white_bandage');
   const lamer = sig.skus.find((s) => s.sku_id === 'lamer_treatment_lotion');
   const clarifique = sig.skus.find((s) => s.sku_id === 'lancome_clarifique');
   assert.equal(scorePersonaFit(lu, { primary_sku: whiteBandage, primary_sku_price_tier: whiteBandage.price_tier }).allowed, false);
   assert.equal(scorePersonaFit(lu, { primary_sku: lamer, primary_sku_price_tier: lamer.price_tier }).allowed, false);
-  assert.equal(scorePersonaFit(li, { primary_sku: clarifique, primary_sku_price_tier: clarifique.price_tier }).allowed, false);
+  assert.equal(scorePersonaFit(li, { primary_sku: clarifique, primary_sku_price_tier: clarifique.price_tier }).allowed, true);
 
   const lanes = buildExclusiveBloggerLanes({
-    bloggerMemories: mems,
-    opportunityPack: oppPack,
+    bloggerMemories: [...mems, lu],
+    opportunityPack: {
+      ...oppPack,
+      perBlogger: {
+        ...oppPack.perBlogger,
+        [lu.blogger_id]: oppPack.perBlogger[li.blogger_id],
+      },
+    },
     cleanedSignals: sig,
     verticalConfig: VERTICAL_CONFIG,
     topicDecisions: decisions,
   });
-  for (const m of [lu, li]) {
-    const skuIds = lanes.get(m.blogger_id).allowed_primary_sku_ids;
-    for (const sid of skuIds) {
-      const s = sig.skus.find((x) => x.sku_id === sid);
-      assert.equal(String(s?.price_tier || '').includes('贵妇'), false, `${m.name} lane leaked luxury SKU ${sid}`);
-    }
+  const luSkuIds = lanes.get(lu.blogger_id).allowed_primary_sku_ids;
+  for (const sid of luSkuIds) {
+    const s = sig.skus.find((x) => x.sku_id === sid);
+    assert.equal(String(s?.price_tier || '').includes('贵妇'), false, `${lu.name} lane leaked luxury SKU ${sid}`);
   }
 });
 

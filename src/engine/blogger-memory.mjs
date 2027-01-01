@@ -68,48 +68,76 @@ function normalizeBenchmarkAccounts(rawBenchmarks = []) {
     .filter((b) => b && (b.nickname || b.handle || b.id));
 }
 
-function inferTrackFallback(profile) {
+function inferTrackFallback(profile, activeHardConstraints = []) {
   if (profile.track_id) return profile.track_id;
-  const text = `${profile.positioning || ''} ${(profile.source_meta?.monitor_keywords || []).join(' ')}`;
-  if (/脂皮|玫瑰|油痘|刷酸|闭口|痘肌/.test(text)) return 'oily_acne';
-  if (/干皮|起皮|卡粉|保湿/.test(text)) return 'dry_skin';
-  if (/抗老|抗衰|淡纹|垮脸/.test(text)) return 'antiaging';
-  if (/贵妇|高端/.test(text)) return 'luxury_skincare';
-  if (/减脂/.test(text)) return 'fat_loss';
-  if (/鱼油|内调|补剂/.test(text)) return 'wellness_internal';
-  return 'ingredient_nerd';
+  const hardNoFace = [...(profile.hard_boundaries || []), ...(activeHardConstraints || [])]
+    .some((b) => /不露脸/.test(String(b || '')));
+  return hardNoFace ? 'general_image_text' : 'general_face_shot';
+}
+
+function inferGroupKind(trackId, trackGroup = null) {
+  if (trackGroup?.group_kind === 'general' || trackGroup?.group_kind === 'specific') {
+    return trackGroup.group_kind;
+  }
+  return String(trackId || '').startsWith('general_') ? 'general' : 'specific';
+}
+
+function inferFaceMode(trackId, trackGroup = null) {
+  if (trackGroup?.face_mode === 'face' || trackGroup?.face_mode === 'no_face' || trackGroup?.face_mode === 'any') {
+    return trackGroup.face_mode;
+  }
+  if (trackId === 'general_face_shot') return 'face';
+  if (trackId === 'general_image_text') return 'no_face';
+  return 'any';
 }
 
 /**
  * Loads all active bloggers' long-term memory profiles, historical notes,
  * collision indexes, active hard constraints, open subjective hypotheses,
- * and Stage 0 shared track / 3+3=6 effective_keywords / benchmark / locked_skins context.
+ * and Stage 0 shared account-group / 3+3=6 effective_keywords / benchmark / locked_skins context.
  */
-export function buildPositioningCapsule({ trackId, activeHardConstraints = [], profile = {}, accountUniqueKeywords = [] }) {
+export function buildPositioningCapsule({
+  trackId,
+  trackGroup = null,
+  activeHardConstraints = [],
+  profile = {},
+  accountUniqueKeywords = [],
+}) {
+  const groupKind = inferGroupKind(trackId, trackGroup);
+  const faceMode = inferFaceMode(trackId, trackGroup);
   const constraintBlob = activeHardConstraints.join(' ');
   const kwBlob = [
     profile.positioning || '',
     ...accountUniqueKeywords,
     ...(profile.source_meta?.monitor_keywords || []),
   ].join(' ');
-  const noFace = /不露脸/.test(constraintBlob);
+  const noFace = faceMode === 'no_face' || /不露脸/.test(constraintBlob);
   const homeOnly = /不拍门店|仅居家/.test(constraintBlob);
   const allowHandsOrDesk = !/不拍手|不拍桌面|禁止实拍/.test(constraintBlob);
-  const avoidAcid = /脂溢性皮炎|脂皮|玫瑰痤疮|退红|屏障修护|屏障受损/.test(`${kwBlob} ${constraintBlob}`);
+  const avoidAcid = trackId === 'rosacea'
+    || /脂溢性皮炎|脂皮|玫瑰痤疮|退红|屏障修护|屏障受损/.test(
+      groupKind === 'general' ? constraintBlob : `${kwBlob} ${constraintBlob}`
+    );
+
+  // General groups open the full skincare price spectrum (no accidental <=400 ceiling).
+  // Specific groups preserve explicit price signals or avoid_acid mid-ceiling safety.
   let priceTierFocus = 'all';
   let maxPriceTier = '贵妇>400';
-  if (/百元|平价|替代|学生党/.test(kwBlob)) {
-    priceTierFocus = 'affordable';
-    maxPriceTier = '中端150-400';
-  } else if (/贵妇|高端|千元|专柜/.test(kwBlob)) {
-    priceTierFocus = 'luxury';
-    maxPriceTier = '贵妇>400';
-  } else if (avoidAcid || trackId === 'oily_acne') {
-    priceTierFocus = 'affordable_mid';
-    maxPriceTier = '中端150-400';
-  } else if (trackId === 'ingredient_nerd') {
-    priceTierFocus = 'mid_high';
-    maxPriceTier = '贵妇>400';
+  if (profile.max_price_tier) {
+    maxPriceTier = profile.max_price_tier;
+    if (String(maxPriceTier).includes('中端')) priceTierFocus = 'affordable_mid';
+    else if (String(maxPriceTier).includes('平价')) priceTierFocus = 'affordable';
+  } else if (groupKind === 'specific') {
+    if (/百元|平价|替代|学生党/.test(kwBlob)) {
+      priceTierFocus = 'affordable';
+      maxPriceTier = '中端150-400';
+    } else if (/贵妇|高端|千元|专柜/.test(kwBlob)) {
+      priceTierFocus = 'luxury';
+      maxPriceTier = '贵妇>400';
+    } else if (avoidAcid || trackId === 'oily_acne') {
+      priceTierFocus = 'affordable_mid';
+      maxPriceTier = '中端150-400';
+    }
   }
 
   const shootingBoundaries = {
@@ -122,6 +150,9 @@ export function buildPositioningCapsule({ trackId, activeHardConstraints = [], p
 
   return {
     track_id: trackId,
+    group_kind: groupKind,
+    face_mode: faceMode,
+    style_source: 'benchmark_accounts',
     no_face: noFace,
     home_only: homeOnly,
     avoid_acid: avoidAcid,
@@ -136,6 +167,7 @@ export function loadBloggerMemories({
   verticalConfig,
   sharedSnapshot = null,
   includeSnapshotOnlyAccounts = true,
+  includeInactive = false,
   orgIdFilter = null,
 }) {
   const bloggersDir = path.join(fuxiRoot, 'data/bloggers');
@@ -158,7 +190,7 @@ export function loadBloggerMemories({
   const seenBloggerIds = new Set();
 
   for (const r of roster.bloggers || []) {
-    if (r.active === false) continue;
+    if (r.active === false && !includeInactive) continue;
     const bDir = path.join(bloggersDir, r.blogger_id);
     const profile = readJson(path.join(bDir, 'profile.json'));
     if (!profile) continue;
@@ -207,8 +239,10 @@ export function loadBloggerMemories({
       .sort((a, b) => (b.wcm ?? 0) - (a.wcm ?? 0) || b.likes - a.likes)
       .slice(0, 8);
 
-    const trackId = snapAcc?.track_id || inferTrackFallback(profile);
+    const trackId = snapAcc?.track_id || inferTrackFallback(profile, activeHardConstraints);
     const trackGroup = trackGroupsById.get(trackId) || null;
+    const groupKind = inferGroupKind(trackId, trackGroup);
+    const faceMode = inferFaceMode(trackId, trackGroup);
     const groupPublicKeywords = Array.isArray(snapAcc?.group_public_keywords)
       ? snapAcc.group_public_keywords
       : (Array.isArray(profile.group_public_keywords)
@@ -237,6 +271,8 @@ export function loadBloggerMemories({
       operator_id: snapAcc?.operator_id || profile.operator_id || null,
       account_tier: snapAcc?.account_tier || profile.account_tier || 'L1_REAL_OLD_ACCOUNT',
       track_id: trackId,
+      group_kind: groupKind,
+      face_mode: faceMode,
       group_public_keywords: [...groupPublicKeywords],
       account_unique_keywords: [...accountUniqueKeywords],
       effective_keywords: [...effectiveKeywords],
@@ -251,6 +287,7 @@ export function loadBloggerMemories({
 
     const positioningCapsule = buildPositioningCapsule({
       trackId,
+      trackGroup,
       activeHardConstraints,
       profile: enrichedProfile,
       accountUniqueKeywords,
@@ -262,6 +299,8 @@ export function loadBloggerMemories({
       account_id: enrichedProfile.account_id,
       name: snapAcc?.name || profile.name,
       track_id: trackId,
+      group_kind: groupKind,
+      face_mode: faceMode,
       track_group: trackGroup,
       group_public_keywords: [...groupPublicKeywords],
       account_unique_keywords: [...accountUniqueKeywords],
@@ -297,6 +336,8 @@ export function loadBloggerMemories({
     for (const acc of sharedSnapshot.account_profiles || []) {
       if (seenBloggerIds.has(acc.blogger_id) || seenBloggerIds.has(acc.account_id)) continue;
       const trackGroup = trackGroupsById.get(acc.track_id) || null;
+      const groupKind = inferGroupKind(acc.track_id, trackGroup);
+      const faceMode = inferFaceMode(acc.track_id, trackGroup);
       const effectiveKeywords = dedupKeywords([
         ...(acc.group_public_keywords || []),
         ...(acc.account_unique_keywords || []),
@@ -312,16 +353,18 @@ export function loadBloggerMemories({
         operator_id: acc.operator_id,
         account_tier: acc.account_tier,
         track_id: acc.track_id,
+        group_kind: groupKind,
+        face_mode: faceMode,
         group_public_keywords: [...(acc.group_public_keywords || [])],
         account_unique_keywords: [...(acc.account_unique_keywords || [])],
         effective_keywords: effectiveKeywords,
         benchmark_accounts: benchmarkAccounts,
         locked_skins: acc.locked_skins || [],
         monthly_review_due: acc.monthly_review_due,
-        vertical: acc.track_id === 'fat_loss' || acc.track_id === 'wellness_internal' ? acc.track_id : 'skincare',
+        vertical: 'skincare',
         format: 'image_text',
-        archetype: acc.track_id === 'ingredient_nerd' ? 'B1' : acc.track_id === 'luxury_skincare' ? 'B5' : 'B4',
-        positioning: `${trackGroup?.name || acc.track_id}赛道账号（${acc.account_tier}）`,
+        archetype: acc.track_id === 'general_image_text' ? 'B1' : acc.track_id === 'oily_acne' ? 'B4' : 'B3',
+        positioning: `${trackGroup?.name || acc.track_id}账号（${acc.account_tier}）`,
         content_pillars: effectiveKeywords.slice(0, 3),
         preferred_templates: ['T1', 'T2', 'T5', 'T6'],
         hard_boundaries: [...(acc.hard_boundaries || [])],
@@ -339,6 +382,7 @@ export function loadBloggerMemories({
       }
       const positioningCapsule = buildPositioningCapsule({
         trackId: acc.track_id,
+        trackGroup,
         activeHardConstraints: [...(acc.hard_boundaries || [])],
         profile: syntheticProfile,
         accountUniqueKeywords: acc.account_unique_keywords || [],
@@ -349,6 +393,8 @@ export function loadBloggerMemories({
         account_id: acc.account_id,
         name: acc.name,
         track_id: acc.track_id,
+        group_kind: groupKind,
+        face_mode: faceMode,
         track_group: trackGroup,
         group_public_keywords: [...(acc.group_public_keywords || [])],
         account_unique_keywords: [...(acc.account_unique_keywords || [])],

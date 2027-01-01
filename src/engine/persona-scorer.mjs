@@ -208,6 +208,8 @@ export function buildBloggerPersonaProfile(mem = {}) {
     narrative_style: narrativeStyle,
     narrative_style_label: NARRATIVE_STYLE_CONFIG[narrativeStyle]?.label || narrativeStyle,
     positioning_summary: positioning.slice(0, 120),
+    group_kind: capsule.group_kind || mem.group_kind || (String(mem.track_id || '').startsWith('general_') ? 'general' : 'specific'),
+    face_mode: capsule.face_mode || mem.face_mode || (mem.track_id === 'general_face_shot' ? 'face' : mem.track_id === 'general_image_text' ? 'no_face' : 'any'),
     content_pillars: Array.isArray(mem.content_pillars) ? mem.content_pillars : (profile.content_pillars || []),
     price_tier_focus: capsule.price_tier_focus || 'all',
     max_price_tier: capsule.max_price_tier || '贵妇>400',

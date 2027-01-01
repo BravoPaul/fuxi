@@ -491,6 +491,13 @@ case "${CMD}" in
       echo "ERROR: Missing inbox dir ${FUXI_ROOT}/data/inbox/${TARGET_DATE}" >&2
       exit 4
     fi
+    SHARED_PROFILES_FILE="${FUXI_SHARED_PROFILES_PATH:-/root/apps/showme/server/data/shared/account-profiles.json}"
+    if [[ -f "${SHARED_PROFILES_FILE}" ]]; then
+      echo "[fuxi-ops] Syncing shared profiles from ${SHARED_PROFILES_FILE}"
+      if ! node "${FUXI_ROOT}/bin/fuxi.mjs" sync-shared-profiles --snapshot "${SHARED_PROFILES_FILE}"; then
+        echo "[fuxi-ops] WARNING: sync-shared-profiles failed; continuing with existing blogger profiles" >&2
+      fi
+    fi
     echo "[fuxi-ops] Running audit-inbox for ${TARGET_DATE}"
     node "${FUXI_ROOT}/bin/fuxi.mjs" audit-inbox --date "${TARGET_DATE}"
     echo "[fuxi-ops] Running plan-pool for ${TARGET_DATE}"

@@ -68,6 +68,7 @@ function loadFixture20261227() {
     verticalConfig: VERTICAL_CONFIG,
     sharedSnapshot: shared.ok ? shared.snapshot : null,
     includeSnapshotOnlyAccounts: false,
+    includeInactive: true,
   });
   const cleanV3 = sanitizeLegacy20261227MockBriefs(
     JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/runs/2026-12-27/topics-briefs.json'), 'utf8')).briefs

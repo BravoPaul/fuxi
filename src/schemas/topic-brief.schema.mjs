@@ -1,4 +1,7 @@
-import { ALLOWED_TRACK_IDS } from './shared-profile-snapshot.schema.mjs';
+import {
+  ALLOWED_TRACK_IDS,
+  LEGACY_TRACK_IDS,
+} from './shared-profile-snapshot.schema.mjs';
 import {
   CONTENT_ARCHETYPES,
   INTERACTION_GOALS,
@@ -52,6 +55,7 @@ const LEGACY_STAGE0_REQUIRED_KEYS = [
 const VALID_BUCKETS = new Set(VALID_MIX_BUCKETS);
 const VALID_TEMPLATES = new Set(['V1', 'V2', 'V3', 'T1', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'T8', 'T9']);
 const VALID_TRACKS = new Set(ALLOWED_TRACK_IDS);
+const VALID_TRACKS_WITH_LEGACY = new Set([...ALLOWED_TRACK_IDS, ...LEGACY_TRACK_IDS]);
 const VALID_PRIORITIES = new Set(['P0', 'P1', 'P2']);
 const VALID_ASSET_STATUS = new Set(['complete', 'partial', 'missing']);
 const VALID_AD_RISK_LEVELS = new Set(['clean', 'gray_zone', 'hard_ad_rejected']);
@@ -66,7 +70,8 @@ function isNonEmptyStr(v) {
   return typeof v === 'string' && v.trim().length > 0;
 }
 
-function validateV3BriefShape(brief) {
+function validateV3BriefShape(brief, { allowLegacyTracks = false } = {}) {
+  const trackSet = allowLegacyTracks ? VALID_TRACKS_WITH_LEGACY : VALID_TRACKS;
   const errors = [];
   if (brief.schema_version !== '3.0') {
     errors.push(`schema_version must be "3.0", got ${JSON.stringify(brief.schema_version)}`);
@@ -89,7 +94,7 @@ function validateV3BriefShape(brief) {
     for (const k of ['date', 'blogger_id', 'blogger_name', 'vertical', 'format', 'commercial_mode']) {
       if (!isNonEmptyStr(prod[k])) errors.push(`production.${k} must be a non-empty string`);
     }
-    if (!VALID_TRACKS.has(prod.track_id)) errors.push(`invalid production.track_id: ${prod.track_id}`);
+    if (!trackSet.has(prod.track_id)) errors.push(`invalid production.track_id: ${prod.track_id}`);
     if (!VALID_PRIORITIES.has(prod.priority)) errors.push(`invalid production.priority: ${prod.priority}`);
     if (!VALID_SLOT_ROLE_SET.has(prod.slot_role)) errors.push(`invalid production.slot_role: ${prod.slot_role}`);
     if (!Array.isArray(prod.effective_keywords) || !prod.effective_keywords.every(isNonEmptyStr)) {
@@ -391,15 +396,15 @@ function validateLegacyV2BriefShape(brief, { requireStage0Fields = false } = {})
   return { ok: errors.length === 0, errors };
 }
 
-export function validateTopicBriefShape(brief, { requireStage0Fields = false, allowLegacyV2 = false } = {}) {
+export function validateTopicBriefShape(brief, { requireStage0Fields = false, allowLegacyV2 = false, allowLegacyTracks = false } = {}) {
   if (!brief || typeof brief !== 'object' || Array.isArray(brief)) {
     return { ok: false, errors: ['brief must be an object'] };
   }
   if (isV3Brief(brief)) {
-    return validateV3BriefShape(brief);
+    return validateV3BriefShape(brief, { allowLegacyTracks });
   }
   if (allowLegacyV2) {
     return validateLegacyV2BriefShape(brief, { requireStage0Fields });
   }
-  return validateV3BriefShape(brief);
+  return validateV3BriefShape(brief, { allowLegacyTracks });
 }

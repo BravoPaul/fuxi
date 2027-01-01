@@ -220,10 +220,10 @@ export async function renderOutbox({
   const b30 = tpsValidation?.sets?.baseline30?.comparison;
 
   const slotLabel = (r) => r === 'wild_viral_breakout' ? '野生追爆(30%)' : r === 'commercial_shell_borrow' ? '商单借壳(30%)' : '主阵地卡位(70%)';
-  const trackGroupsOrder = [...new Set(views.map((b) => b.track_id || 'ingredient_nerd'))];
+  const trackGroupsOrder = [...new Set(views.map((b) => b.track_id || 'general_image_text'))];
   const trackAssignmentLines = [];
   for (const tid of trackGroupsOrder) {
-    const groupBriefs = views.filter((b) => (b.track_id || 'ingredient_nerd') === tid);
+    const groupBriefs = views.filter((b) => (b.track_id || 'general_image_text') === tid);
     const recKws = (dynamicKeywordPlan?.perTrackRecommendedKeywords?.[tid] || []).map((x) => `\`${x.keyword}\``).join(' ');
     trackAssignmentLines.push(
       `### 赛道组：\`${tid}\`（${groupBriefs.length} 条）${recKws ? `｜ 建议组公共词：${recKws}` : ''}`,

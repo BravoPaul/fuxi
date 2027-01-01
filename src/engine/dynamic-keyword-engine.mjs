@@ -33,13 +33,11 @@ const BROAD_STOP_WORDS = new Set([
 ]);
 
 const TRACK_DEFAULT_FALLBACK_KEYWORDS = {
-  ingredient_nerd: ['精华成分拆解', '防晒成分避雷', '烟酰胺传明酸搭配', '面霜成分红黑榜', '温和刷酸浓度', '敏感肌成分避坑'],
-  oily_acne: ['油皮秋冬去黑头', '红黑痘印淡化', '油敏肌秋冬水乳', '闭口粉刺精简护理', '脂皮退红修护', '秋冬温和洁面'],
-  dry_skin: ['干皮秋冬面霜', '起皮卡粉急救', '以油养肤实测', '修护屏障精华油', '秋冬保湿不闷痘', '身体乳成分避雷'],
-  antiaging: ['25岁初抗老面霜', '熬夜垮脸修护', '温和淡纹精华', 'A醇耐受建立', '紧致面霜横评', '颈纹护理实测'],
-  luxury_skincare: ['贵妇面霜实测', '大牌精华值不值', '高端护肤避坑', '黑绷带替代对比', '专柜小样怎么选', '大牌空瓶复盘'],
-  fat_loss: ['大基数减脂饮食', '掉秤不掉肌肉', '减脂期零食避坑', '控糖餐单实测', '代谢提升习惯', '外卖减脂搭配'],
-  wellness_internal: ['鱼油成分怎么选', '熬夜内调补剂', '抗炎饮食清单', '口服美容避雷', '益生菌实测', '气血内调攻略'],
+  general_image_text: ['精华成分拆解', '防晒成分避雷', '烟酰胺传明酸搭配', '面霜成分红黑榜', '温和刷酸浓度', '敏感肌成分避坑'],
+  general_face_shot: ['上脸肤感实测', '换季修护对比', '早C晚A跟练', '面霜秋冬保湿', '正确洗脸误区', '护肤精简流程'],
+  oily_acne: ['油皮秋冬去黑头', '红黑痘印淡化', '油敏肌秋冬水乳', '闭口粉刺精简护理', '控油洁面横评', '温和刷酸建立耐受'],
+  rosacea: ['玫瑰痤疮修护', '脂皮泛红维稳', '屏障舒缓面霜', '秋冬温和洁面', '敏肌精简护肤', '泛红避坑清单'],
+  dry_skin: ['干皮秋冬面霜', '起皮卡粉急救', '以油养肤实测', '修护屏障精华油', '秋冬保湿不闷痘', '水油霜封层法'],
 };
 
 const PAINPOINT_PHRASES = [
@@ -204,6 +202,11 @@ function extractCandidates({ cleanedSignals, verticalConfig, trackGroups, season
 }
 
 function inferPriceFocus(mem) {
+  if (mem.positioning_capsule?.price_tier_focus) {
+    return mem.positioning_capsule.price_tier_focus;
+  }
+  const groupKind = mem.group_kind || (String(mem.track_id || '').startsWith('general_') ? 'general' : 'specific');
+  if (groupKind === 'general') return 'all';
   const blob = [
     mem.profile?.positioning || '',
     ...(mem.account_unique_keywords || []),
@@ -211,7 +214,6 @@ function inferPriceFocus(mem) {
   ].join(' ');
   if (/百元|平价|替代|学生党/.test(blob)) return 'affordable';
   if (/贵妇|高端|千元|专柜/.test(blob)) return 'luxury';
-  if (mem.track_id === 'ingredient_nerd' && !/百元|平价/.test(blob)) return 'mid_high';
   return 'all';
 }
 
@@ -244,7 +246,7 @@ export function buildDynamicKeywordPlan({
   const searchMetaMap = getSearchMetaMap(cleanedSignals);
   const candidates = extractCandidates({ cleanedSignals, verticalConfig, trackGroups, seasonRule });
 
-  // 1. Track-level recommended public keywords (fixes empty ingredient_nerd group!)
+  // 1. Track-level recommended public keywords (supports empty general_* groups too)
   const trackIds = [...new Set([
     ...bloggerMemories.map((m) => m.track_id).filter(Boolean),
     ...trackGroups.map((g) => g.track_id).filter(Boolean),
@@ -293,7 +295,7 @@ export function buildDynamicKeywordPlan({
   const globalUsedCount = new Map();
 
   for (const mem of bloggerMemories) {
-    const tid = mem.track_id || 'ingredient_nerd';
+    const tid = mem.track_id || 'general_image_text';
     const avoidAcid = inferAvoidAcid(mem);
     const priceFocus = inferPriceFocus(mem);
     const rawOriginalKws = [...new Set([

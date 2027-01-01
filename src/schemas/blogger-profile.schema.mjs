@@ -1,5 +1,7 @@
 import {
   ALLOWED_ACCOUNT_TIERS,
+  ALLOWED_FACE_MODES,
+  ALLOWED_GROUP_KINDS,
   ALLOWED_NATIVE_SKIN_TYPES,
   ALLOWED_TRACK_IDS,
   dedupKeywords,
@@ -24,6 +26,8 @@ const REQUIRED_KEYS = [
 const VALID_ARCHETYPES = new Set(['B1', 'B2', 'B3', 'B4', 'B5', 'B6']);
 const VALID_TEMPLATES = new Set(['T1', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'T8', 'T9']);
 const VALID_TRACKS = new Set(ALLOWED_TRACK_IDS);
+const VALID_GROUP_KINDS = new Set(ALLOWED_GROUP_KINDS);
+const VALID_FACE_MODES = new Set(ALLOWED_FACE_MODES);
 const VALID_TIERS = new Set(ALLOWED_ACCOUNT_TIERS);
 const VALID_SKINS = new Set(ALLOWED_NATIVE_SKIN_TYPES);
 
@@ -66,6 +70,12 @@ export function validateBloggerProfile(profile) {
   // Optional Stage 0 shared profile fields validation
   if (profile.track_id !== undefined && !VALID_TRACKS.has(profile.track_id)) {
     errors.push(`invalid track_id: ${profile.track_id}`);
+  }
+  if (profile.group_kind !== undefined && !VALID_GROUP_KINDS.has(profile.group_kind)) {
+    errors.push(`invalid group_kind: ${profile.group_kind}`);
+  }
+  if (profile.face_mode !== undefined && !VALID_FACE_MODES.has(profile.face_mode)) {
+    errors.push(`invalid face_mode: ${profile.face_mode}`);
   }
   if (profile.account_tier !== undefined && !VALID_TIERS.has(profile.account_tier)) {
     errors.push(`invalid account_tier: ${profile.account_tier}`);

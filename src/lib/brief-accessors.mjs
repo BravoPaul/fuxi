@@ -422,7 +422,7 @@ export function convertLegacyV2BriefToV3(v2Brief, { bloggerMemories = [], cleane
       date: r.date,
       blogger_id: r.blogger_id,
       blogger_name: r.blogger_name,
-      track_id: r.track_id || mem?.track_id || 'ingredient_nerd',
+      track_id: r.track_id || mem?.track_id || 'general_image_text',
       priority: ['P0', 'P1', 'P2'].includes(r.priority) ? r.priority : 'P1',
       slot_role: VALID_SLOT_ROLES.includes(r.slot_role) ? r.slot_role : 'positioning_anchor',
       vertical: r.vertical || 'skincare',

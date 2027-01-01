@@ -97,26 +97,22 @@ export function loadSharedProfiles({
 
 function inferDefaultArchetypeFromTrack(trackId) {
   const map = {
-    ingredient_nerd: 'B1',
+    general_image_text: 'B1',
+    general_face_shot: 'B3',
     oily_acne: 'B4',
+    rosacea: 'B3',
     dry_skin: 'B3',
-    antiaging: 'B3',
-    luxury_skincare: 'B5',
-    fat_loss: 'B4',
-    wellness_internal: 'B1',
   };
   return map[trackId] || 'B3';
 }
 
 function inferDefaultTemplatesFromTrack(trackId) {
   const map = {
-    ingredient_nerd: ['T2', 'T1', 'T4', 'T7'],
+    general_image_text: ['T1', 'T2', 'T5', 'T6'],
+    general_face_shot: ['T1', 'T4', 'T5', 'T6'],
     oily_acne: ['T9', 'T6', 'T2', 'T5'],
+    rosacea: ['T2', 'T1', 'T6', 'T5'],
     dry_skin: ['T1', 'T4', 'T5', 'T6'],
-    antiaging: ['T1', 'T4', 'T5', 'T6'],
-    luxury_skincare: ['T3', 'T6', 'T7', 'T5'],
-    fat_loss: ['T1', 'T2', 'T9', 'T5'],
-    wellness_internal: ['T2', 'T1', 'T8', 'T7'],
   };
   return map[trackId] || ['T1', 'T2', 'T5', 'T6'];
 }
@@ -158,6 +154,8 @@ export function syncSharedProfiles({
           account_tier: acc.account_tier,
           track_id: acc.track_id,
           track_name: trackGroup?.name || acc.track_id,
+          group_kind: trackGroup?.group_kind || (acc.track_id.startsWith('general_') ? 'general' : 'specific'),
+          face_mode: trackGroup?.face_mode || (acc.track_id === 'general_face_shot' ? 'face' : acc.track_id === 'general_image_text' ? 'no_face' : 'any'),
           group_public_keywords: [...acc.group_public_keywords],
           account_unique_keywords: [...acc.account_unique_keywords],
           effective_keywords: effKeywords,
@@ -185,16 +183,18 @@ export function syncSharedProfiles({
           account_tier: acc.account_tier,
           track_id: acc.track_id,
           track_name: trackGroup?.name || acc.track_id,
+          group_kind: trackGroup?.group_kind || (acc.track_id.startsWith('general_') ? 'general' : 'specific'),
+          face_mode: trackGroup?.face_mode || (acc.track_id === 'general_face_shot' ? 'face' : acc.track_id === 'general_image_text' ? 'no_face' : 'any'),
           group_public_keywords: [...acc.group_public_keywords],
           account_unique_keywords: [...acc.account_unique_keywords],
           effective_keywords: effKeywords,
           benchmark_accounts: acc.benchmark_accounts,
           locked_skins: acc.locked_skins,
           monthly_review_due: acc.monthly_review_due,
-          vertical: acc.track_id === 'fat_loss' || acc.track_id === 'wellness_internal' ? acc.track_id : 'skincare',
+          vertical: 'skincare',
           format: 'image_text',
           archetype: inferDefaultArchetypeFromTrack(acc.track_id),
-          positioning: `${trackGroup?.name || acc.track_id}赛道账号（${acc.account_tier}）`,
+          positioning: `${trackGroup?.name || acc.track_id}账号（${acc.account_tier}）`,
           content_pillars: effKeywords.slice(0, 3),
           preferred_templates: inferDefaultTemplatesFromTrack(acc.track_id),
           hard_boundaries: mergedHardBoundaries,

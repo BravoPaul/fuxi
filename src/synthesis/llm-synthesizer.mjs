@@ -289,6 +289,7 @@ export function buildExclusiveBloggerLanes({
     let s = (br.isBench ? 8 : 5) + Math.min(8, Math.log10(br.likes + 10) * 2) + Math.min(6, br.slr * 4) + Math.min(5, br.wcm * 0.7) + pf.scoreDelta;
     if (br.hookMeta?.tier === 'L1_UNIVERSAL_FRAME') s += 3;
     if (cap.avoid_acid && ACID_CONFLICT_RE.test(t)) return -100;
+    if (cap.avoid_acid && /脂皮|脂溢|玫瑰痤疮|泛红|屏障|退红|敏肌/.test(t)) s += 12;
     const topIds = new Set((opportunityPack?.perBlogger?.[mem.blogger_id]?.top_opportunities || []).flatMap((o) => o.evidence_refs || []));
     if (topIds.has(br.ev_id)) s += 5;
     return s;
@@ -332,9 +333,17 @@ export function buildExclusiveBloggerLanes({
 
   // Step 0: Atomically reserve top high-impact L2 breakout nukes paired with a compatible SKU
   // so 95-point organic bombs (e.g., EV-02-003 防晒放一年致癌 + anessa_gold_milk) are NEVER split across lanes.
+  const hasSpecificAvoidAcid = mems.some((m) => m.positioning_capsule?.avoid_acid);
   const topL2Nukes = breakouts
     .filter((br) => br.hookMeta?.tier === 'L2_MECHANISM_BOUND' && ((br.isBench && br.likes >= 1000) || br.wcm >= 6))
-    .sort((a, b) => (b.likes || 0) - (a.likes || 0) || (b.wcm || 0) - (a.wcm || 0))
+    .sort((a, b) => {
+      if (hasSpecificAvoidAcid) {
+        const aSpec = /脂皮|脂溢|玫瑰痤疮|泛红|屏障|退红/.test(a.text) ? 1 : 0;
+        const bSpec = /脂皮|脂溢|玫瑰痤疮|泛红|屏障|退红/.test(b.text) ? 1 : 0;
+        if (bSpec !== aSpec) return bSpec - aSpec;
+      }
+      return (b.likes || 0) - (a.likes || 0) || (b.wcm || 0) - (a.wcm || 0);
+    })
     .slice(0, Math.min(5, mems.length));
 
   for (const br of topL2Nukes) {
@@ -548,7 +557,7 @@ export function buildCompactLlmContext({
       : !/不拍手|不拍桌面|禁止实拍/.test(constraints.join(' '));
     const avoidAcid = Boolean(capsule.avoid_acid ?? kwEntry.avoid_acid ?? false);
     const priceTierFocus = capsule.price_tier_focus || kwEntry.price_tier_focus || 'all';
-    const trackId = mem.track_id || pb.track_id || 'ingredient_nerd';
+    const trackId = mem.track_id || pb.track_id || 'general_image_text';
     const globalIdx = bloggerGlobalIndexMap?.get(mem.blogger_id) ?? (localIdx + 1);
     const suggestedTopicIdPrefix = `FX-${dateCompact}-B${String(globalIdx).padStart(2, '0')}`;
 
@@ -579,9 +588,9 @@ export function buildCompactLlmContext({
         vbs_total: o.vbs_v3?.total ?? null,
       }));
 
-    let priceTierRule = '贴合博主赛道核心面部护肤刚需';
+    let priceTierRule = '护肤全池放开，可跨价位大牌与平价横评（以对标账号风格为准）';
     if (avoidAcid) {
-      priceTierRule = '聚焦脂溢性皮炎日常维稳/脸颊退红/屏障修护/温和洁面，严禁刷酸、严禁贵妇>400单品与护手霜凑数';
+      priceTierRule = '聚焦玫瑰痤疮/脂皮日常维稳/脸颊退红/屏障修护/温和洁面，严禁刷酸、严禁贵妇>400单品与护手霜凑数';
     } else if (priceTierFocus === 'affordable_mid') {
       priceTierRule = '主推平价<150或中端150-400药妆修护/控油洁面/刷酸单品，严禁选贵妇>400单品当主SKU';
     } else if (priceTierFocus === 'mid_high') {
@@ -589,7 +598,9 @@ export function buildCompactLlmContext({
     } else if (priceTierFocus === 'affordable') {
       priceTierRule = '主推平价<150或百元高性价比替代，严禁主推贵妇高价单品';
     } else if (trackId === 'oily_acne') {
-      priceTierRule = '聚焦油痘肌控油/去黑头/去闭口/温和刷酸/祛痘点涂，不抢脂皮专场题，严禁选贵妇>400单品';
+      priceTierRule = '聚焦油皮/油痘肌控油/去黑头/去闭口/温和刷酸/祛痘点涂，严禁选贵妇>400单品';
+    } else if (trackId === 'dry_skin') {
+      priceTierRule = '聚焦干皮保湿/起皮卡粉急救/以油养肤/屏障修护，不强锁单一价位段';
     }
 
     const diversityRule = `每人 ${minPerBlogger} 条必须覆盖 >=2 种不同 content_archetype、>=2 种不同 interaction_goal、>=2 种不同 mix_bucket`;
@@ -863,7 +874,7 @@ export function buildFlagshipSystemPrompt({ minPerBlogger = 3, date } = {}) {
       date: d,
       blogger_id: 'blogger_id',
       blogger_name: '昵称',
-      track_id: 'ingredient_nerd',
+      track_id: 'general_image_text',
       priority: 'P0',
       slot_role: 'wild_viral_breakout',
       vertical: 'skincare',
@@ -1375,7 +1386,7 @@ export function hydrateLlmBriefs({ briefs, bloggerMemories, cleanedSignals, date
         date: prod.date || date,
         blogger_id: prod.blogger_id || '',
         blogger_name: prod.blogger_name || mem?.name || '',
-        track_id: prod.track_id || mem?.track_id || 'ingredient_nerd',
+        track_id: mem?.track_id || prod.track_id || 'general_image_text',
         priority: prod.priority || 'P1',
         slot_role: slotRole,
         vertical: prod.vertical || mem?.profile?.vertical || 'skincare',
@@ -2151,7 +2162,7 @@ function buildBriefFromOpportunity({
       date,
       blogger_id: mem.blogger_id,
       blogger_name: mem.name,
-      track_id: mem.track_id || 'ingredient_nerd',
+      track_id: mem.track_id || 'general_image_text',
       priority: computePriority(opp),
       slot_role: slotRole,
       vertical: mem.profile.vertical || verticalConfig.vertical || 'skincare',
@@ -2242,7 +2253,7 @@ function buildSynthesizedFallbackOpp(mem, slotIdx, cleanedSignals) {
   return {
     seed_id: `SEED-SYN-${mem.blogger_id}-${slotIdx}`,
     source_kind: 'huitun_sweet_spot',
-    track_ids: [mem.track_id || 'ingredient_nerd'],
+    track_ids: [mem.track_id || 'general_image_text'],
     track_match: true,
     matched_effective_keywords: [kw],
     keyword_hit_count: 1,
@@ -2594,7 +2605,7 @@ export function repairBriefsWithQaReport({
         date: r.date || date,
         blogger_id: r.blogger_id,
         blogger_name: r.blogger_name || mem.name,
-        track_id: r.track_id || mem.track_id || 'ingredient_nerd',
+        track_id: r.track_id || mem.track_id || 'general_image_text',
         priority: ['P0', 'P1', 'P2'].includes(r.priority) ? r.priority : 'P1',
         slot_role: VALID_SLOT_ROLES.includes(r.slot_role) ? r.slot_role : 'positioning_anchor',
         vertical: r.vertical || mem.profile.vertical || 'skincare',
@@ -2731,7 +2742,7 @@ function buildLlmBatches({ bloggerMemories, batchStrategy, maxBloggersPerBatch =
   }
   const byTrack = new Map();
   for (const mem of bloggerMemories || []) {
-    const tk = mem.track_id || 'ingredient_nerd';
+    const tk = mem.track_id || 'general_image_text';
     if (!byTrack.has(tk)) byTrack.set(tk, []);
     byTrack.get(tk).push(mem);
   }
@@ -3253,7 +3264,7 @@ export async function synthesizeWithLlm({
       topicDecisions,
     });
     batches = (bloggerMemories || []).map((mem) => ({
-      label: `${mem.track_id || 'ingredient_nerd'}:${mem.name}`,
+      label: `${mem.track_id || 'general_image_text'}:${mem.name}`,
       memories: [mem],
     }));
 
