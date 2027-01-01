@@ -699,8 +699,8 @@ async function main() {
     }
 
     case 'catalog-prune': {
-      const res = pruneCatalogNoise(FUXI_ROOT);
-      console.log('=== CATALOG PRUNED ===');
+      const res = pruneCatalogNoise(FUXI_ROOT, { dryRun: Boolean(flags['dry-run']) });
+      console.log(res.dryRun ? '=== CATALOG PRUNE DRY-RUN ===' : '=== CATALOG PRUNED ===');
       console.log(JSON.stringify(res, null, 2));
       return;
     }

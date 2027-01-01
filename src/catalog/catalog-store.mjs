@@ -114,17 +114,21 @@ export function saveDiscoveryStaging(fuxiRoot, doc) {
   return out;
 }
 
-export function pruneCatalogNoise(fuxiRoot) {
+export function pruneCatalogNoise(fuxiRoot, { dryRun = false } = {}) {
   const skuDoc = loadSkuMaster(fuxiRoot);
   const overrides = loadPriceOverrides(fuxiRoot);
   const blacklistSet = new Set(overrides.blacklisted_skus || []);
 
   const kept = [];
-  const removedIds = [];
-  let renamedCount = 0;
+  const removedItems = [];
+  const renamedItems = [];
+  const mergedDuplicates = [];
+  const seenBrandCanonical = new Map();
 
   for (const r of skuDoc.records || []) {
     if (r.discovered_from === 'manual') {
+      const k = `${String(r.brand || '').toLowerCase()}::${String(r.canonical_name || '').toLowerCase()}`;
+      seenBrandCanonical.set(k, r);
       kept.push(r);
       continue;
     }
@@ -132,50 +136,78 @@ export function pruneCatalogNoise(fuxiRoot) {
     const isHexBrand = /^(?:[a-f0-9]{16,}|\d+)$/i.test(String(r.brand || '').trim());
     const isNonSkincare = RE_NON_SKINCARE_EXCLUDE.test(text);
     const isGiveaway = RE_GIVEAWAY_CHALLENGE.test(text) || /惊喜派送|🎁/.test(text);
+    const hasHardNameNoise = /扒一扒|消耗面膜|大牌精华|值不值|踩雷|红黑榜|合集|真假/.test(String(r.canonical_name || ''));
     if (isHexBrand || isNonSkincare || isGiveaway) {
-      removedIds.push(r.sku_id);
+      removedItems.push({ sku_id: r.sku_id, brand: r.brand, canonical_name: r.canonical_name, reason: isHexBrand ? 'hex_brand' : isNonSkincare ? 'non_skincare' : 'giveaway' });
       if (isNonSkincare || isGiveaway) blacklistSet.add(r.sku_id);
       continue;
     }
+    if (hasHardNameNoise) {
+      const stripped = String(r.canonical_name || '')
+        .replace(/扒一扒|消耗|大牌|值不值|踩雷|红黑榜|合集|真假/g, '')
+        .trim();
+      const reclean = cleanCandidateName(stripped, r.brand || '');
+      if (!reclean) {
+        removedItems.push({ sku_id: r.sku_id, brand: r.brand, canonical_name: r.canonical_name, reason: 'colloquial_name_noise' });
+        continue;
+      }
+      renamedItems.push({ sku_id: r.sku_id, from: r.canonical_name, to: reclean });
+      r.canonical_name = reclean;
+    }
     const cleaned = cleanCandidateName(r.canonical_name || '', r.brand || '');
     if (!cleaned) {
-      removedIds.push(r.sku_id);
+      removedItems.push({ sku_id: r.sku_id, brand: r.brand, canonical_name: r.canonical_name, reason: 'failed_clean_candidate' });
       continue;
     }
     if (cleaned !== r.canonical_name) {
+      renamedItems.push({ sku_id: r.sku_id, from: r.canonical_name, to: cleaned });
       r.canonical_name = cleaned;
-      renamedCount++;
     }
+    // Alias merge duplicate (same brand + canonical_name)
+    const dedupKey = `${String(r.brand || '').toLowerCase()}::${String(r.canonical_name || '').toLowerCase()}`;
+    const prev = seenBrandCanonical.get(dedupKey);
+    if (prev) {
+      prev.aliases = [...new Set([...(prev.aliases || []), ...(r.aliases || []), r.canonical_name])];
+      mergedDuplicates.push({ dropped_sku_id: r.sku_id, merged_into: prev.sku_id, name: `${r.brand} ${r.canonical_name}` });
+      continue;
+    }
+    seenBrandCanonical.set(dedupKey, r);
     kept.push(r);
   }
 
-  saveSkuMaster(fuxiRoot, { records: kept });
-  savePriceOverrides(fuxiRoot, {
-    ...overrides,
-    blacklisted_skus: [...blacklistSet],
-  });
-
-  // Also purge matching noise from staging if present
   const staging = loadDiscoveryStaging(fuxiRoot);
   let stagingRemoved = 0;
   const cleanStagingSkus = {};
   for (const [k, v] of Object.entries(staging.skus || {})) {
     const t = `${v.brand || ''} ${v.canonical_name || ''}`;
     const isHex = /^(?:[a-f0-9]{16,}|\d+)$/i.test(String(v.brand || '').trim());
-    if (isHex || RE_NON_SKINCARE_EXCLUDE.test(t) || RE_GIVEAWAY_CHALLENGE.test(t)) {
+    if (isHex || RE_NON_SKINCARE_EXCLUDE.test(t) || RE_GIVEAWAY_CHALLENGE.test(t) || /扒一扒|消耗面膜|大牌精华|值不值|踩雷|红黑榜/.test(t)) {
       stagingRemoved++;
       continue;
     }
     cleanStagingSkus[k] = v;
   }
-  if (stagingRemoved > 0) {
-    saveDiscoveryStaging(fuxiRoot, { ...staging, skus: cleanStagingSkus });
+
+  if (!dryRun) {
+    saveSkuMaster(fuxiRoot, { records: kept });
+    savePriceOverrides(fuxiRoot, {
+      ...overrides,
+      blacklisted_skus: [...blacklistSet],
+    });
+    if (stagingRemoved > 0) {
+      saveDiscoveryStaging(fuxiRoot, { ...staging, skus: cleanStagingSkus });
+    }
   }
 
   return {
-    removedCount: removedIds.length,
-    removedIds,
-    renamedCount,
+    dryRun,
+    removedCount: removedItems.length,
+    removedIds: removedItems.map((x) => x.sku_id),
+    removedItems,
+    renamedCount: renamedItems.length,
+    renamedItems,
+    mergedCount: mergedDuplicates.length,
+    mergedDuplicates,
     stagingRemoved,
     remainingTotal: kept.length,
   };
