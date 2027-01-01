@@ -151,21 +151,21 @@ export function saveAngleBank(fuxiRoot, doc, { angleBankPath = null } = {}) {
  * brittle single-character regex collisions.
  */
 const CONCEPT_MATCH_TERMS = Object.freeze({
-  price_value: ['越贵越好', '平价', '贵价', '性价比', '大牌', '平替', '值不值', '智商税', '混搭', '省钱', '专柜', '贵妇', '价位'],
-  cleanse_method: ['洗脸', '洁面', '洗面奶', '清洁', '氨基酸', '皂基', '过度清洁', '毛孔', '洗卸', '早晚洁面'],
-  barrier_repair: ['屏障', '修护', '烂脸', '泛红', '刺痛', '维稳', '舒缓', '精简', '干敏', '敏感肌', '敏感', '换季', '神经酰胺', 'b5', '绷带', '面霜'],
-  rosacea_seborrheic: ['玫瑰痤疮', '脂皮', '脂溢', '退红', '红血丝', '脸颊泛红', '壬二酸'],
-  retinoid_tolerance: ['a醇', '视黄醇', '视黄醛', 'a酯', 'a酸', '建立耐受', '刷a', '早c晚a', '翻车', '脱皮', '浓度', '抗老', '淡纹'],
-  azelaic_acid: ['壬二酸', '杜鹃花酸', '痘印', '红痘印', '闭口', '祛痘', '黑头', '油痘'],
-  anti_aging: ['抗老', '抗衰', '淡纹', '垮脸', '紧致', '胶原', '玻色因', '胜肽', 'a醇', '视黄醇', '面霜', '精华'],
-  brighten_dull: ['美白', '淡斑', '提亮', '暗沉', '去黄', '黄气', '烟酰胺', 'vc', '传明酸', '安白瓶', '小白瓶', '发光', '冷白皮', '黑黄皮'],
-  formula_ratio: ['配方', '浓度', '比例', '神经酰胺', '成分表', '复配', '协同', '胆固醇', '游离脂肪酸', '渗透', '工艺'],
+  price_value: ['越贵越好', '平价', '贵价', '性价比', '大牌', '平替', '值不值', '智商税', '混搭', '省钱', '专柜', '贵妇', '价位', 'worth the hype'],
+  cleanse_method: ['洗脸', '洁面', '洗面奶', '清洁', '氨基酸', '皂基', '过度清洁', '毛孔', '洗卸', '早晚洁面', 'face wash', 'cleanser'],
+  barrier_repair: ['屏障', '修护', '烂脸', '泛红', '刺痛', '维稳', '舒缓', '精简', '干敏', '敏感肌', '敏感', '换季', '神经酰胺', 'b5', '绷带', '面霜', 'skin barrier', 'barrier repair', 'irritated skin', 'damaged barrier', 'ceramide'],
+  rosacea_seborrheic: ['玫瑰痤疮', '脂皮', '脂溢', '退红', '红血丝', '脸颊泛红', '壬二酸', 'rosacea'],
+  retinoid_tolerance: ['a醇', '视黄醇', '视黄醛', 'a酯', 'a酸', '建立耐受', '刷a', '早c晚a', '翻车', '脱皮', '浓度', '抗老', '淡纹', 'retinol', 'retinoid', 'tretinoin'],
+  azelaic_acid: ['壬二酸', '杜鹃花酸', '痘印', '红痘印', '闭口', '祛痘', '黑头', '油痘', 'azelaic'],
+  anti_aging: ['抗老', '抗衰', '淡纹', '垮脸', '紧致', '胶原', '玻色因', '胜肽', 'a醇', '视黄醇', '面霜', '精华', 'anti aging', 'anti-aging'],
+  brighten_dull: ['美白', '淡斑', '提亮', '暗沉', '去黄', '黄气', '烟酰胺', 'vc', '传明酸', '安白瓶', '小白瓶', '发光', '冷白皮', '黑黄皮', 'brightening', 'dark spot', 'dark mark', 'pigmentation', 'niacinamide', 'dull skin', 'txa'],
+  formula_ratio: ['配方', '浓度', '比例', '神经酰胺', '成分表', '复配', '协同', '胆固醇', '游离脂肪酸', '渗透', '工艺', 'science-backed'],
   oil_skincare: ['以油养肤', '精华油', '护肤油', '干皮', '起皮', '卡粉', '秋冬季', '秋冬', '保湿'],
-  routine_minimal: ['精简', '沉浸式', '流程', '步骤', '水乳霜', '成套', '早晚', '顺序', '叠加', '叠涂', '搓泥'],
-  version_audit: ['新版', '旧版', '升级', '改版', '新旧版', '对比', '成分核查'],
-  k_beauty_filter: ['韩女', '水光肌', '韩妆', '跟风', '网红', 'olive', '爆款', '值不值'],
-  sunscreen_safety: ['防晒', '隔年', '光老化', '致癌', '补涂', '防晒霜', '防晒乳'],
-  acid_exfoliation: ['刷酸', '水杨酸', '果酸', '杏仁酸', '闭口', '黑头', '去角质', '抛光', '湿敷'],
+  routine_minimal: ['精简', '沉浸式', '流程', '步骤', '水乳霜', '成套', '早晚', '顺序', '叠加', '叠涂', '搓泥', 'skincare routine'],
+  version_audit: ['新版', '旧版', '升级', '改版', '新旧版', '对比', '成分核查', '2.0', '3.0', '4代', '二代', '三代'],
+  k_beauty_filter: ['韩女', '水光肌', '韩妆', '跟风', '网红', 'olive', '爆款', '值不值', 'k-beauty', 'korean skincare', 'glass skin'],
+  sunscreen_safety: ['防晒', '隔年', '光老化', '致癌', '补涂', '防晒霜', '防晒乳', 'sunscreen'],
+  acid_exfoliation: ['刷酸', '水杨酸', '果酸', '杏仁酸', '闭口', '黑头', '去角质', '抛光', '湿敷', 'salicylic', 'glycolic', 'exfoliant'],
 });
 
 export function inferConceptKeysFromText(text = '') {
@@ -180,14 +180,14 @@ export function inferConceptKeysFromText(text = '') {
 }
 
 const DOMAIN_TERM_MAP = Object.freeze({
-  barrier_repair: ['屏障', '修护', '泛红', '维稳', '舒缓', '神经酰胺', '玫瑰痤疮', '脂皮', '敏肌'],
-  anti_aging: ['抗老', '抗衰', '淡纹', '紧致', '胶原', '玻色因', 'a醇', '视黄醇', '胜肽'],
-  brightening: ['美白', '淡斑', '提亮', '去黄', '暗沉', '烟酰胺', 'vc', '传明酸', '安白瓶', '冷白皮'],
-  acne_pore: ['油痘', '闭口', '黑头', '毛孔', '祛痘', '控油', '水杨酸', '果酸', '壬二酸'],
-  cleansing: ['洗脸', '洁面', '洗面奶', '卸妆', '皂基', '氨基酸'],
-  hydration: ['保湿', '补水', '干皮', '起皮', '卡粉', '以油养肤', '面霜'],
-  sunscreen: ['防晒', 'spf', 'pa', '紫外线'],
-  general_decision: ['越贵越好', '平价', '贵价', '性价比', '混搭', '成套', '精简', '配方', '新版', '旧版', '升级'],
+  barrier_repair: ['屏障', '修护', '泛红', '维稳', '舒缓', '神经酰胺', '玫瑰痤疮', '脂皮', '敏肌', 'barrier', 'irritated'],
+  anti_aging: ['抗老', '抗衰', '淡纹', '紧致', '胶原', '玻色因', 'a醇', '视黄醇', '胜肽', 'retinol', 'retinoid', 'anti aging', 'anti-aging'],
+  brightening: ['美白', '淡斑', '提亮', '去黄', '暗沉', '烟酰胺', 'vc', '传明酸', '安白瓶', '冷白皮', 'brightening', 'dark spot', 'dark mark', 'pigmentation', 'niacinamide'],
+  acne_pore: ['油痘', '闭口', '黑头', '毛孔', '祛痘', '控油', '水杨酸', '果酸', '壬二酸', 'azelaic', 'acne', 'salicylic'],
+  cleansing: ['洗脸', '洁面', '洗面奶', '卸妆', '皂基', '氨基酸', 'face wash', 'cleanser'],
+  hydration: ['保湿', '补水', '干皮', '起皮', '卡粉', '以油养肤', '面霜', 'moisturizer'],
+  sunscreen: ['防晒', 'spf', 'pa', '紫外线', 'sunscreen'],
+  general_decision: ['越贵越好', '平价', '贵价', '性价比', '混搭', '成套', '精简', '配方', '新版', '旧版', '升级', '2.0', '3.0', 'science-backed'],
 });
 
 export function inferMechanismDomainsFromText(text = '') {
