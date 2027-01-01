@@ -87,28 +87,42 @@ if (fs.existsSync(trDb)) {
   summary.skipped.push(`trendradar:${trDb}(not_found)`);
 }
 
-// 2. we-mp-rss (SQLite, skip cleanly if empty)
+// 2. we-mp-rss (SQLite — value-gated: skip empty/diary/low-signal posts without proven metrics or structured skincare value)
+const RE_VALUE_ARTICLE = /对比|横评|盘点|怎么选|区别|误区|辟谣|成分|配方|浓度|避雷|避坑|测评|实测|指南|清单|教程|步骤|逻辑|真相|值不值|新版|旧版|改版|假货|违禁|召回|防晒|美白|抗老|修护|屏障|刷酸|a醇|视黄醇|壬二酸|烟酰胺|玻色因|神经酰胺|洁面|卸妆|面霜|精华/i;
 const rssDb = String(args['wemprss-db'] || '/Users/kun/antigravity/opensource/we-mp-rss/data/db.db');
 if (fs.existsSync(rssDb)) {
   const tables = readSqliteJson(rssDb, "SELECT name FROM sqlite_master WHERE type='table'");
   if (tables.some((t) => t.name === 'articles')) {
-    const rows = readSqliteJson(rssDb, "SELECT title, description, url, publish_time FROM articles ORDER BY publish_time DESC LIMIT 60");
-    const items = rows
-      .filter((r) => r.title)
-      .map((r, i) => ({
-        signal_id: `EXT-RSS-${date.replace(/-/g, '')}-${String(i + 1).padStart(3, '0')}`,
-        title: String(r.title || '').trim(),
-        summary: String(r.description || '').slice(0, 220),
+    const rows = readSqliteJson(rssDb, "SELECT title, description, content, url, publish_time FROM articles ORDER BY publish_time DESC LIMIT 120");
+    let skippedLowValue = 0;
+    const items = [];
+    for (const r of rows) {
+      const title = String(r.title || '').trim();
+      const desc = String(r.description || '').trim();
+      const bodyLen = String(r.content || '').trim().length;
+      if (!title) continue;
+      // Without read/like counts from WeRead cover API, reject short diary-like posts lacking skincare value cues & body text
+      if (!RE_VALUE_ARTICLE.test(`${title} ${desc}`) && bodyLen < 200) {
+        skippedLowValue++;
+        continue;
+      }
+      items.push({
+        signal_id: `EXT-RSS-${date.replace(/-/g, '')}-${String(items.length + 1).padStart(3, '0')}`,
+        title,
+        summary: desc.slice(0, 220),
         url: String(r.url || ''),
         published_at: String(r.publish_time || date),
         signal_type: 'specialist_article',
-      }));
+      });
+    }
     if (items.length) {
       writeIfNonEmpty(path.join(outDir, 'we-mp-rss.json'), items);
       summary.written.we_mp_rss = items.length;
     } else {
-      summary.skipped.push('we_mp_rss:0_articles_subscribed');
+      if (fs.existsSync(path.join(outDir, 'we-mp-rss.json'))) fs.unlinkSync(path.join(outDir, 'we-mp-rss.json'));
+      summary.skipped.push(skippedLowValue ? `we_mp_rss:filtered_low_value(${skippedLowValue})` : 'we_mp_rss:0_articles_subscribed');
     }
+    if (skippedLowValue && items.length) summary.skipped.push(`we_mp_rss:filtered_low_value(${skippedLowValue})`);
   } else {
     summary.skipped.push('we_mp_rss:no_articles_table');
   }
