@@ -43,7 +43,9 @@ const CLUSTER_RULES = [
     signal_class: 'pain_method_trend',
     match: /以油养肤|油养肤|以油养|油养/,
     query_hint: '以油养肤面油怎么选',
-    companion_categories: ['精华油/精油', '乳液/面霜'],
+    companion_categories: ['精华油/精油', '乳液/面霜', '面部精华'],
+    strict_mechanism: true,
+    requires_oil_texture: true,
   },
   {
     cluster_id: 'hc_yellow_to_fair',
@@ -52,7 +54,8 @@ const CLUSTER_RULES = [
     signal_class: 'pain_method_trend',
     match: /黑黄皮逆袭冷白皮|从黑黄皮逆袭冷白皮|黄皮逆袭冷白皮|黑黄皮逆袭|黄皮逆袭|逆袭冷白皮|黑黄皮|如何白到发光|白到发光|变美变白|变白变漂亮/,
     query_hint: '黑黄皮去黄提亮美白怎么选',
-    companion_categories: ['面部精华', '身体/手足护理'],
+    companion_categories: ['面部精华', '化妆水/爽肤水', '身体/手足护理'],
+    strict_mechanism: true,
   },
   {
     cluster_id: 'hc_body_brightening',
@@ -62,6 +65,7 @@ const CLUSTER_RULES = [
     match: /美白身体护理|美白身体|身体美白|全身美白|手部美白/,
     query_hint: '身体美白提亮护理怎么选',
     companion_categories: ['身体/手足护理'],
+    strict_mechanism: true,
   },
   {
     cluster_id: 'hc_rough_dull_skin',
@@ -71,6 +75,7 @@ const CLUSTER_RULES = [
     match: /皮肤粗糙暗沉|粗糙暗沉|皮肤粗糙|暗沉蜡黄|皮肤暗沉蜡黄/,
     query_hint: '皮肤粗糙暗沉怎么护理',
     companion_categories: ['面部精华', '化妆水/爽肤水'],
+    strict_mechanism: true,
   },
   {
     cluster_id: 'hc_immersive_routine',
@@ -108,6 +113,7 @@ const CLUSTER_RULES = [
     match: /抗初老howto|抗初老|抗老垮脸|护肤抗老|初老精华/,
     query_hint: '抗初老精华面霜怎么选',
     companion_categories: ['面部精华', '乳液/面霜'],
+    strict_mechanism: true,
   },
   {
     cluster_id: 'hc_oil_mask',
@@ -127,6 +133,7 @@ const CLUSTER_RULES = [
     match: /不堵塞毛孔|收毛孔去闭口|去黑头闭口|去黑头how|去黑头|毛孔清洁/,
     query_hint: '去黑头闭口不堵塞毛孔步骤',
     companion_categories: ['面膜', '化妆水/爽肤水', '面部精华'],
+    strict_mechanism: true,
   },
   {
     cluster_id: 'hc_firm_bright_mask',
@@ -145,6 +152,7 @@ const CLUSTER_RULES = [
     match: /精华修护|修复精华|修护精华|修护面霜|护肤修护/,
     query_hint: '敏肌修护精华怎么选',
     companion_categories: ['面部精华', '乳液/面霜'],
+    strict_mechanism: true,
   },
   {
     cluster_id: 'hc_lrp_b5',
@@ -454,6 +462,8 @@ export function buildHotwordClusters(hotwords = [], { minSkincareShare = 25, max
         companion_categories: rule?.companion_categories || (category && category !== '其他护肤' ? [category] : []),
         brand_hint: brandHint,
         image_text_note: rule?.image_text_note || '',
+        strict_mechanism: Boolean(rule?.strict_mechanism),
+        requires_oil_texture: Boolean(rule?.requires_oil_texture),
         mechanism_domains: inferMechanismDomains(`${canonicalKeyword} ${repaired} ${rule?.query_hint || ''}`),
         max_heat: heat,
         max_delta_pct: delta,

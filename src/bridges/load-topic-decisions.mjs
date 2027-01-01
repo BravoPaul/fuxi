@@ -13,7 +13,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { readJson } from '../lib/csv.mjs';
-import { normalizeZhText } from '../lib/text-similarity.mjs';
+import { normalizeQueryKey, normalizeZhText } from '../lib/text-similarity.mjs';
 import { readBrief } from '../lib/brief-accessors.mjs';
 
 function shiftDate(dateStr, deltaDays) {
@@ -193,4 +193,81 @@ export function checkBloggerTopicCooldown(decisions, bloggerId, { primarySkuId =
   }
 
   return { blocked: false, reason: null, cooldownType: null };
+}
+
+/**
+ * 3-day per-blogger concept / query_key / hotword_cluster_id / seed_id cooldown.
+ * Reads prior `data/runs/<prior>/selection-trace.json` first, falling back to
+ * `outbox/<prior>/topics-briefs.json` when selection-trace is absent.
+ */
+export function loadConceptCooldown({
+  fuxiRoot,
+  date,
+  windowDays = 3,
+  queryAliases = {},
+} = {}) {
+  const byBlogger = new Map();
+  const scannedDates = [];
+  const ensure = (bid) => {
+    if (!byBlogger.has(bid)) {
+      byBlogger.set(bid, { seedIds: new Set(), queryKeys: new Set(), clusterIds: new Set() });
+    }
+    return byBlogger.get(bid);
+  };
+
+  for (let delta = 1; delta <= windowDays; delta++) {
+    const priorDate = shiftDate(date, -delta);
+    if (!priorDate) continue;
+    const tracePath = path.join(fuxiRoot, 'data/runs', priorDate, 'selection-trace.json');
+    if (fs.existsSync(tracePath)) {
+      const trace = readJson(tracePath, null);
+      const decs = trace?.per_blogger_decisions || {};
+      if (Object.keys(decs).length > 0) {
+        scannedDates.push(priorDate);
+        for (const [bid, info] of Object.entries(decs)) {
+          const b = ensure(bid);
+          for (const t of info.selected_top3 || []) {
+            if (t.seed_id) b.seedIds.add(String(t.seed_id));
+            if (t.query) b.queryKeys.add(normalizeQueryKey(t.query, queryAliases));
+            const cid = t.selection_signals?.hotword_cluster_id
+              || (String(t.seed_id || '').startsWith('SEED-H-') ? String(t.seed_id).slice(7) : null);
+            if (cid) b.clusterIds.add(String(cid));
+          }
+        }
+        continue;
+      }
+    }
+    const outboxPath = path.join(fuxiRoot, 'outbox', priorDate, 'topics-briefs.json');
+    if (fs.existsSync(outboxPath)) {
+      const doc = readJson(outboxPath, null);
+      const briefs = Array.isArray(doc) ? doc : (Array.isArray(doc?.briefs) ? doc.briefs : []);
+      if (briefs.length > 0) {
+        scannedDates.push(priorDate);
+        for (const raw of briefs) {
+          const v = readBrief(raw);
+          if (!v || !v.blogger_id) continue;
+          const b = ensure(v.blogger_id);
+          if (v.search_core_query) b.queryKeys.add(normalizeQueryKey(v.search_core_query, queryAliases));
+        }
+      }
+    }
+  }
+
+  return { windowDays, scannedDates, byBlogger };
+}
+
+export function checkConceptCooldown(cooldown, bloggerId, { seedId = null, queryKey = '', clusterId = null } = {}) {
+  if (!cooldown || !bloggerId) return { cooled: false, reason: null };
+  const b = cooldown.byBlogger?.get?.(bloggerId);
+  if (!b) return { cooled: false, reason: null };
+  if (seedId && b.seedIds.has(String(seedId))) {
+    return { cooled: true, reason: `cooldown_${cooldown.windowDays}d_seed:${seedId}` };
+  }
+  if (clusterId && b.clusterIds.has(String(clusterId))) {
+    return { cooled: true, reason: `cooldown_${cooldown.windowDays}d_cluster:${clusterId}` };
+  }
+  if (queryKey && b.queryKeys.has(String(queryKey))) {
+    return { cooled: true, reason: `cooldown_${cooldown.windowDays}d_query:${queryKey}` };
+  }
+  return { cooled: false, reason: null };
 }

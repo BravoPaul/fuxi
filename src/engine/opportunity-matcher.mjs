@@ -4,7 +4,8 @@ import { buildSearchIndex, findHotwordSignal, lookupSearchSignal, scoreTopicTPSv
 import { buildDynamicKeywordPlan } from './dynamic-keyword-engine.mjs';
 import { classifyHookTransferability, evaluateHookSubjectCompatibility, inferSkuMechanismDomains } from './hook-taxonomy.mjs';
 import { buildBloggerPersonaProfile, scorePersonaFit } from './persona-scorer.mjs';
-import { checkBloggerTopicCooldown, getBlockedSkusForBlogger } from '../bridges/load-topic-decisions.mjs';
+import { checkBloggerTopicCooldown, checkConceptCooldown, getBlockedSkusForBlogger } from '../bridges/load-topic-decisions.mjs';
+import { inferMechanismDomains } from '../catalog/skincare-taxonomy.mjs';
 import { buildHotwordClusters } from './hotword-cluster.mjs';
 import { buildBrandPulse, extractCanonicalBrandsFromText, normalizeBrandAlias } from './brand-pulse.mjs';
 import { buildTopicSignalHub } from './topic-signal-hub.mjs';
@@ -322,36 +323,50 @@ function assembleMultiSkus({
   categories = [],
   brandHint = '',
   mechanismDomains = [],
+  strictMechanism = false,
+  requiresOilTexture = false,
   sameBrandMode = false,
   excludeSkuIds = new Set(),
   capsule = {},
   maxCount = 4,
 } = {}) {
   const normBrandHint = brandHint ? normalizeBrandAlias(brandHint) : '';
-  const scored = [];
-  for (const s of skus || []) {
-    if (s.evidence_tier !== 'verified_real') continue;
-    if (excludeSkuIds.has(s.sku_id)) continue;
-    // Skip dirty scout-extracted product names (e.g., "扒一扒特护霜", "消耗面膜")
-    if (/扒一扒|消耗面膜|到底怎么|值不值|避雷|踩雷|测评|真假/.test(String(s.product_name || ''))) continue;
-    if (!isSkuAllowedForCapsule(s, capsule)) continue;
-    const cb = normalizeBrandAlias(s.brand);
-    if (sameBrandMode && normBrandHint && cb !== normBrandHint) continue;
-    if (!sameBrandMode && normBrandHint && cb === normBrandHint && maxCount > 1 && scored.some((x) => x.canonicalBrand === cb)) continue;
-    const catOk = !categories.length || categories.includes(s.category);
-    if (!sameBrandMode && categories.length && !catOk) continue;
-    const bp = brandPulse?.byBrand?.[cb] || null;
-    const skuMechs = inferSkuMechanismDomains(s);
-    const mechOverlap = mechanismDomains.length
-      ? mechanismDomains.filter((m) => skuMechs.includes(m)).length
-      : 0;
-    const heat = (bp?.brand_heat_score || 0)
-      + mechOverlap * 28
-      + (s.hot1000_rank ? Math.max(0, 30 - Math.floor(Number(s.hot1000_rank) / 10)) : 0)
-      + (s.has_version_controversy ? 6 : 0)
-      + (bp?.tier_label === 'big_evergreen' ? 12 : 0)
-      - (bp?.pulse_state === 'cold_no_signal' ? 15 : 0);
-    scored.push({ sku: s, canonicalBrand: cb, heat });
+  const buildPool = (enforceMech) => {
+    const out = [];
+    for (const s of skus || []) {
+      if (s.evidence_tier !== 'verified_real') continue;
+      if (excludeSkuIds.has(s.sku_id)) continue;
+      // Skip dirty scout-extracted product names (e.g., "扒一扒特护霜", "消耗面膜")
+      if (/扒一扒|消耗面膜|到底怎么|值不值|避雷|踩雷|测评|真假/.test(String(s.product_name || ''))) continue;
+      if (!isSkuAllowedForCapsule(s, capsule)) continue;
+      const cb = normalizeBrandAlias(s.brand);
+      if (sameBrandMode && normBrandHint && cb !== normBrandHint) continue;
+      if (!sameBrandMode && normBrandHint && cb === normBrandHint && maxCount > 1 && out.some((x) => x.canonicalBrand === cb)) continue;
+      const skuText = `${s.brand || ''} ${s.product_name || ''} ${s.category || ''}`;
+      if (requiresOilTexture && !/油|角鲨烷|山茶花|双萃/i.test(skuText)) continue;
+      const catOk = !categories.length || categories.includes(s.category);
+      if (!sameBrandMode && categories.length && !catOk) continue;
+      // Unified skincare-taxonomy enum namespace (matches hotword-cluster.mjs!)
+      const skuMechs = [...new Set([...inferMechanismDomains(skuText), ...(Array.isArray(s.mechanism_domains) ? s.mechanism_domains : [])])];
+      const mechOverlap = mechanismDomains.length
+        ? mechanismDomains.filter((m) => skuMechs.includes(m)).length
+        : 0;
+      if (enforceMech && mechanismDomains.length && mechOverlap === 0) continue;
+      const bp = brandPulse?.byBrand?.[cb] || null;
+      const heat = (bp?.brand_heat_score || 0)
+        + mechOverlap * 32
+        + (s.hot1000_rank ? Math.max(0, 30 - Math.floor(Number(s.hot1000_rank) / 10)) : 0)
+        + (s.has_version_controversy ? 6 : 0)
+        + (bp?.tier_label === 'big_evergreen' ? 12 : 0)
+        - (bp?.pulse_state === 'cold_no_signal' ? 15 : 0);
+      out.push({ sku: s, canonicalBrand: cb, heat });
+    }
+    return out;
+  };
+  let scored = buildPool(Boolean(strictMechanism && mechanismDomains.length));
+  // Fallback only if strict efficacy filter leaves fewer than 2 SKUs
+  if (scored.length < 2 && strictMechanism && mechanismDomains.length) {
+    scored = buildPool(false);
   }
   scored.sort((a, b) => b.heat - a.heat);
   const out = [];
@@ -518,6 +533,7 @@ export function buildOpportunityPack({
   strictTrackPool = false,
   dynamicKeywordPlan = null,
   rollingBenchmarks = [],
+  conceptCooldown = null,
   externalSignals = null,
   fuxiRoot = null,
   topicDecisions = null,
@@ -846,6 +862,8 @@ export function buildOpportunityPack({
       categories: hc.companion_categories || [],
       brandHint: hc.brand_hint || '',
       mechanismDomains: hc.mechanism_domains || [],
+      strictMechanism: Boolean(hc.strict_mechanism),
+      requiresOilTexture: Boolean(hc.requires_oil_texture),
       sameBrandMode: false,
       maxCount: 4,
     });
@@ -1191,6 +1209,7 @@ export function buildOpportunityPack({
       .filter(Boolean);
 
     const scoredForBlogger = [];
+    const cooledFallback = [];
     const bloggerGrayReview = [];
     const skuById = new Map(skus.map((x) => [x.sku_id, x]));
 
@@ -1518,11 +1537,37 @@ export function buildOpportunityPack({
         continue;
       }
 
+      // 3-day soft concept / query_key / hotword_cluster_id cooldown (keeps daily rotation fresh without starving small pools)
+      if (conceptCooldown) {
+        const cd3 = checkConceptCooldown(conceptCooldown, mem.blogger_id, {
+          seedId: oppObj.seed_id,
+          queryKey: oppObj.query_key,
+          clusterId: oppObj.selection_signals?.hotword_cluster_id || null,
+        });
+        if (cd3.cooled) {
+          cooledFallback.push(oppObj);
+          if (ledger) {
+            ledger.decisions_by_blogger[mem.blogger_id] = {
+              decision: 'cooldown_3d_concept',
+              score_v45: v45.total,
+              rank_score: personalizedRankScore,
+              reasons: [cd3.reason],
+            };
+          }
+          continue;
+        }
+      }
+
       scoredForBlogger.push(oppObj);
     }
 
     scoredForBlogger.sort((a, b) => b.personalized_rank_score - a.personalized_rank_score);
+    cooledFallback.sort((a, b) => b.personalized_rank_score - a.personalized_rank_score);
     bloggerGrayReview.sort((a, b) => b.personalized_rank_score - a.personalized_rank_score);
+    // Only backfill from 3-day cooled pool if fewer than 3 fresh clean candidates exist
+    const activeCleanPool = scoredForBlogger.length >= 3
+      ? scoredForBlogger
+      : [...scoredForBlogger, ...cooledFallback];
 
     // 3-Slot Quota Picker with cross-blogger seed/concept/SKU deduplication
     const picked = [];
@@ -1558,10 +1603,10 @@ export function buildOpportunityPack({
     };
 
     const pickByPred = (slotLabel, pred) => {
-      const first = scoredForBlogger.find((o) => canPickStrict(o, false) && pred(o))
-        || scoredForBlogger.find((o) => canPickStrict(o, true) && pred(o))
-        || scoredForBlogger.find((o) => canPickStrict(o, false))
-        || scoredForBlogger.find((o) => canPickStrict(o, true));
+      const first = activeCleanPool.find((o) => canPickStrict(o, false) && pred(o))
+        || activeCleanPool.find((o) => canPickStrict(o, true) && pred(o))
+        || activeCleanPool.find((o) => canPickStrict(o, false))
+        || activeCleanPool.find((o) => canPickStrict(o, true));
       if (first) commitPick(first, slotLabel, true);
     };
 
@@ -1571,11 +1616,11 @@ export function buildOpportunityPack({
       || ['brand_full_line', 'category_roundup', 'huitun_sweet_spot', 'dual_sku_pk'].includes(o.source_kind)
     ));
     // Slot 2: Prioritize strong organic hotword trend clusters / boost windows (v45 >= 65) before action_method
-    const slot2Picked = scoredForBlogger.find((o) => canPickStrict(o, false) && ['hotword_trend_cluster', 'brand_boost_window'].includes(o.source_kind) && o.topic_score_v45.total >= 65)
-      || scoredForBlogger.find((o) => canPickStrict(o, false) && ['hotword_trend_cluster', 'brand_boost_window', 'action_method', 'category_roundup'].includes(o.source_kind))
-      || scoredForBlogger.find((o) => canPickStrict(o, true) && ['hotword_trend_cluster', 'brand_boost_window', 'action_method', 'category_roundup'].includes(o.source_kind))
-      || scoredForBlogger.find((o) => canPickStrict(o, false))
-      || scoredForBlogger.find((o) => canPickStrict(o, true));
+    const slot2Picked = activeCleanPool.find((o) => canPickStrict(o, false) && ['hotword_trend_cluster', 'brand_boost_window'].includes(o.source_kind) && o.topic_score_v45.total >= 65)
+      || activeCleanPool.find((o) => canPickStrict(o, false) && ['hotword_trend_cluster', 'brand_boost_window', 'action_method', 'category_roundup'].includes(o.source_kind))
+      || activeCleanPool.find((o) => canPickStrict(o, true) && ['hotword_trend_cluster', 'brand_boost_window', 'action_method', 'category_roundup'].includes(o.source_kind))
+      || activeCleanPool.find((o) => canPickStrict(o, false))
+      || activeCleanPool.find((o) => canPickStrict(o, true));
     if (slot2Picked) commitPick(slot2Picked, 'slot2_hotword_or_boost_window', true);
     // Slot 3: Viral breakout / cross-source external / comment painpoint / full-line fallback
     pickByPred('slot3_viral_or_cross_source', (o) => (
@@ -1583,7 +1628,7 @@ export function buildOpportunityPack({
     ));
 
     // Fill slots 4..14 cleanly
-    for (const item of scoredForBlogger) {
+    for (const item of activeCleanPool) {
       if (picked.length >= 14) break;
       if (seenSeedLocal.has(item.seed_id)) continue;
       if (item.primary_sku_id && seenSkuLocal.has(item.primary_sku_id) && picked.length < 10) continue;
@@ -1606,7 +1651,7 @@ export function buildOpportunityPack({
         };
       }
     }
-    for (const o of scoredForBlogger) {
+    for (const o of activeCleanPool) {
       if (seenSeedLocal.has(o.seed_id)) continue;
       const ledger = seedLedgerMap.get(o.seed_id);
       if (ledger && !ledger.decisions_by_blogger[mem.blogger_id]) {
@@ -1641,6 +1686,7 @@ export function buildOpportunityPack({
       blogger_name: mem.name,
       track_id: mem.track_id || null,
       total_clean_candidates: scoredForBlogger.length,
+      total_cooled_3d_skipped: cooledFallback.length,
       total_gray_zone_blocked: bloggerGrayReview.length,
       selected_top3: picked.slice(0, 3).map(fmtSummary),
       runner_ups_4_to_6: picked.slice(3, 6).map(fmtSummary),

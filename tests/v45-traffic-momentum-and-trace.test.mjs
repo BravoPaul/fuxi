@@ -154,3 +154,57 @@ test('v4.5 opportunity-matcher blocks gray_zone from Top 3, emits Pool H/M/W, de
     }
   }
 });
+
+test('v4.5 3-day concept cooldown rotates repeated hotword clusters & strict mechanism filters brightening SKUs', async () => {
+  const { loadConceptCooldown } = await import('../src/bridges/load-topic-decisions.mjs');
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'fuxi-cd3-'));
+  const run28 = path.join(tmp, 'data/runs/2026-12-28');
+  fs.mkdirSync(run28, { recursive: true });
+  fs.writeFileSync(path.join(run28, 'selection-trace.json'), JSON.stringify({
+    per_blogger_decisions: {
+      'c-ob-1797862535617-00ebfd6a': {
+        selected_top3: [
+          { seed_id: 'SEED-H-hc_yellow_to_fair', query: '黑黄皮去黄提亮美白怎么选', selection_signals: { hotword_cluster_id: 'hc_yellow_to_fair' } },
+        ],
+      },
+    },
+  }));
+  const cd = loadConceptCooldown({ fuxiRoot: tmp, date: '2026-12-30', windowDays: 3 });
+  assert.deepEqual(cd.scannedDates, ['2026-12-28']);
+
+  const sig = JSON.parse(fs.readFileSync(path.join(FUXI_ROOT, 'data/inbox/2026-12-28/cleaned-signals.json'), 'utf8'));
+  const mems = loadBloggerMemories({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG });
+  const oppPack = buildOpportunityPack({
+    cleanedSignals: sig,
+    bloggerMemories: mems,
+    b50: null,
+    weights: VERTICAL_CONFIG.defaultWeightsV2_1,
+    weightsV3: VERTICAL_CONFIG.defaultWeightsV3_0,
+    verticalConfig: VERTICAL_CONFIG,
+    date: '2026-12-30',
+    conceptCooldown: cd,
+  });
+  const manmanzi = oppPack.perBlogger['c-ob-1797862535617-00ebfd6a'];
+  assert.ok(!manmanzi.top_opportunities.slice(0, 3).some((o) => o.selection_signals?.hotword_cluster_id === 'hc_yellow_to_fair'), '3-day cooled cluster must rotate out of Top 3');
+
+  // Verify strict mechanism filtering for hc_yellow_to_fair never picks 修丽可色修精华/小黑瓶/小棕瓶
+  const oppNoCd = buildOpportunityPack({
+    cleanedSignals: sig,
+    bloggerMemories: mems,
+    b50: null,
+    weights: VERTICAL_CONFIG.defaultWeightsV2_1,
+    weightsV3: VERTICAL_CONFIG.defaultWeightsV3_0,
+    verticalConfig: VERTICAL_CONFIG,
+    date: '2026-12-28',
+  });
+  const yellowSeed = Object.values(oppNoCd.perBlogger)
+    .flatMap((b) => b.top_opportunities)
+    .find((o) => o.selection_signals?.hotword_cluster_id === 'hc_yellow_to_fair');
+  if (yellowSeed) {
+    const names = [yellowSeed.primary_sku_name, ...(yellowSeed.candidate_secondary_skus || []).map((s) => s.name)].filter(Boolean).join(' | ');
+    assert.ok(!names.includes('色修'), `Brightening cluster should not pick 修丽可色修: ${names}`);
+    assert.ok(!names.includes('小黑瓶'), `Brightening cluster should not pick 小黑瓶: ${names}`);
+    assert.ok(!names.includes('小棕瓶'), `Brightening cluster should not pick 小棕瓶: ${names}`);
+  }
+  fs.rmSync(tmp, { recursive: true, force: true });
+});

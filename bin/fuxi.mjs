@@ -7,7 +7,7 @@ import { VERTICAL_CONFIG } from '../verticals/skincare-image-text/config.mjs';
 import { importXiujianBaseline } from '../src/bridges/import-xiujian-baseline.mjs';
 import { importShowmeYayou } from '../src/bridges/import-showme-yayou.mjs';
 import { loadSharedProfiles, syncSharedProfiles } from '../src/bridges/load-shared-profiles.mjs';
-import { loadTopicDecisions } from '../src/bridges/load-topic-decisions.mjs';
+import { loadTopicDecisions, loadConceptCooldown } from '../src/bridges/load-topic-decisions.mjs';
 import { auditInbox } from '../src/qa/inbox-auditor.mjs';
 import { loadBloggerMemories } from '../src/engine/blogger-memory.mjs';
 import { loadOrInitWeights, loadOrInitWeightsV3, validateVBSv3DualSet } from '../src/engine/tps-scorer.mjs';
@@ -175,6 +175,9 @@ async function main() {
             decisionsPath: flags.decisions ? String(flags.decisions) : null,
           });
       const rollingBenchmarks = loadRollingPriorBenchmarks(FUXI_ROOT, date, 7);
+      const conceptCooldown = flags['no-t1-cooldown']
+        ? null
+        : loadConceptCooldown({ fuxiRoot: FUXI_ROOT, date, windowDays: 3, queryAliases: VERTICAL_CONFIG.queryAliases });
       const oppPack = buildOpportunityPack({
         cleanedSignals,
         bloggerMemories,
@@ -186,6 +189,7 @@ async function main() {
         sharedSnapshot,
         strictTrackPool: Boolean(flags['strict-track']),
         rollingBenchmarks,
+        conceptCooldown,
         fuxiRoot: FUXI_ROOT,
         topicDecisions,
       });
@@ -257,6 +261,9 @@ async function main() {
         const weights = loadOrInitWeights({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG });
         const weightsV3 = loadOrInitWeightsV3({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG });
         const rollingBenchmarks = loadRollingPriorBenchmarks(FUXI_ROOT, date, 7);
+        const conceptCooldown = flags['no-t1-cooldown']
+          ? null
+          : loadConceptCooldown({ fuxiRoot: FUXI_ROOT, date, windowDays: 3, queryAliases: VERTICAL_CONFIG.queryAliases });
         opportunityPack = buildOpportunityPack({
           cleanedSignals,
           bloggerMemories,
@@ -268,6 +275,7 @@ async function main() {
           sharedSnapshot,
           strictTrackPool: Boolean(flags['strict-track']),
           rollingBenchmarks,
+          conceptCooldown,
           fuxiRoot: FUXI_ROOT,
           topicDecisions,
         });
