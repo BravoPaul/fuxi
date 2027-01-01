@@ -454,7 +454,7 @@ export function buildHotwordClusters(hotwords = [], { minSkincareShare = 25, max
         companion_categories: rule?.companion_categories || (category && category !== '其他护肤' ? [category] : []),
         brand_hint: brandHint,
         image_text_note: rule?.image_text_note || '',
-        mechanism_domains: inferMechanismDomains(`${canonicalKeyword} ${repaired}`),
+        mechanism_domains: inferMechanismDomains(`${canonicalKeyword} ${repaired} ${rule?.query_hint || ''}`),
         max_heat: heat,
         max_delta_pct: delta,
         max_skincare_share_pct: share ?? 0,

@@ -321,6 +321,7 @@ function assembleMultiSkus({
   brandPulse = null,
   categories = [],
   brandHint = '',
+  mechanismDomains = [],
   sameBrandMode = false,
   excludeSkuIds = new Set(),
   capsule = {},
@@ -340,7 +341,12 @@ function assembleMultiSkus({
     const catOk = !categories.length || categories.includes(s.category);
     if (!sameBrandMode && categories.length && !catOk) continue;
     const bp = brandPulse?.byBrand?.[cb] || null;
+    const skuMechs = inferSkuMechanismDomains(s);
+    const mechOverlap = mechanismDomains.length
+      ? mechanismDomains.filter((m) => skuMechs.includes(m)).length
+      : 0;
     const heat = (bp?.brand_heat_score || 0)
+      + mechOverlap * 28
       + (s.hot1000_rank ? Math.max(0, 30 - Math.floor(Number(s.hot1000_rank) / 10)) : 0)
       + (s.has_version_controversy ? 6 : 0)
       + (bp?.tier_label === 'big_evergreen' ? 12 : 0)
@@ -839,20 +845,24 @@ export function buildOpportunityPack({
       brandPulse,
       categories: hc.companion_categories || [],
       brandHint: hc.brand_hint || '',
+      mechanismDomains: hc.mechanism_domains || [],
       sameBrandMode: false,
       maxCount: 4,
     });
+    // If a hotword cluster names a specific brand not in catalog (e.g. YSL), never substitute an unrelated brand!
     const primarySku = hc.brand_hint
-      ? (assembled.find((s) => normalizeBrandAlias(s.brand) === normalizeBrandAlias(hc.brand_hint)) || assembled[0] || null)
+      ? (assembled.find((s) => normalizeBrandAlias(s.brand) === normalizeBrandAlias(hc.brand_hint)) || null)
       : (assembled[0] || null);
-    const secondaryPrebound = assembled
-      .filter((s) => !primarySku || s.sku_id !== primarySku.sku_id)
-      .slice(0, 3)
-      .map((s) => ({
-        sku_id: s.sku_id,
-        name: `${s.brand} ${s.product_name}`,
-        role: primarySku?.price_tier && s.price_tier && primarySku.price_tier !== s.price_tier ? 'price_alternative' : 'direct_competitor',
-      }));
+    const secondaryPrebound = (hc.brand_hint && !primarySku)
+      ? []
+      : assembled
+          .filter((s) => !primarySku || s.sku_id !== primarySku.sku_id)
+          .slice(0, 3)
+          .map((s) => ({
+            sku_id: s.sku_id,
+            name: `${s.brand} ${s.product_name}`,
+            role: primarySku?.price_tier && s.price_tier && primarySku.price_tier !== s.price_tier ? 'price_alternative' : 'direct_competitor',
+          }));
     const relBench = findRelatedBenchmarks(
       [hc.canonical_keyword, hc.brand_hint, ...(hc.members || []).slice(0, 2).map((m) => m.repaired_keyword)].filter(Boolean),
       primarySku,
