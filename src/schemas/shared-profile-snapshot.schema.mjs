@@ -190,9 +190,9 @@ export function validateSharedProfileSnapshot(snapshot) {
         }
       }
 
-      // benchmark_accounts: 1-3 items
-      if (!Array.isArray(a.benchmark_accounts) || a.benchmark_accounts.length < 1 || a.benchmark_accounts.length > 3) {
-        errors.push(`${prefix}.benchmark_accounts must contain 1-3 benchmark accounts`);
+      // benchmark_accounts: 0-3 items
+      if (!Array.isArray(a.benchmark_accounts) || a.benchmark_accounts.length > 3) {
+        errors.push(`${prefix}.benchmark_accounts must contain 0-3 benchmark accounts`);
       } else {
         for (let j = 0; j < a.benchmark_accounts.length; j++) {
           const bm = a.benchmark_accounts[j];

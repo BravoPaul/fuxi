@@ -172,6 +172,23 @@ describe('Stage 0: shared account-profiles.json contract & loader', () => {
     assert.equal(tamperedRes.ok, false);
     assert.ok(tamperedRes.errors.some((e) => e.includes('effective_keywords')));
 
+    // Allow empty benchmark_accounts (0-3) and reject >3 benchmark_accounts
+    const emptyBm = makeSampleSnapshot();
+    emptyBm.account_profiles[0].benchmark_accounts = [];
+    const emptyBmRes = validateSharedProfileSnapshot(emptyBm);
+    assert.equal(emptyBmRes.ok, true, emptyBmRes.errors.join('; '));
+
+    const tooManyBm = makeSampleSnapshot();
+    tooManyBm.account_profiles[0].benchmark_accounts = [
+      { id: 'bm_1', nickname: 'A', weight: 1 },
+      { id: 'bm_2', nickname: 'B', weight: 1 },
+      { id: 'bm_3', nickname: 'C', weight: 1 },
+      { id: 'bm_4', nickname: 'D', weight: 1 },
+    ];
+    const tooManyBmRes = validateSharedProfileSnapshot(tooManyBm);
+    assert.equal(tooManyBmRes.ok, false);
+    assert.ok(tooManyBmRes.errors.some((e) => e.includes('0-3 benchmark accounts')));
+
     // Reject dangling track_id
     const badTrack = makeSampleSnapshot();
     badTrack.account_profiles[0].track_id = 'nonexistent_track';
