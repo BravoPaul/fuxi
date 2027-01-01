@@ -5,6 +5,11 @@ import { buildDynamicKeywordPlan } from './dynamic-keyword-engine.mjs';
 import { classifyHookTransferability, evaluateHookSubjectCompatibility, inferSkuMechanismDomains } from './hook-taxonomy.mjs';
 import { buildBloggerPersonaProfile, scorePersonaFit } from './persona-scorer.mjs';
 import { checkBloggerTopicCooldown, getBlockedSkusForBlogger } from '../bridges/load-topic-decisions.mjs';
+import { buildHotwordClusters } from './hotword-cluster.mjs';
+import { buildBrandPulse, extractCanonicalBrandsFromText, normalizeBrandAlias } from './brand-pulse.mjs';
+import { buildTopicSignalHub } from './topic-signal-hub.mjs';
+import { buildSelectionTracePayload } from './selection-trace.mjs';
+import { round } from '../lib/stats.mjs';
 
 const ACID_CONFLICT_RE = /刷酸|水杨酸|果酸|杏仁酸|甘醇酸|高浓度酸|早C晚A/;
 
@@ -293,6 +298,205 @@ function pickHigherRisk(riskA, riskB) {
   return (riskA.ad_risk_score || 0) >= (riskB.ad_risk_score || 0) ? riskA : riskB;
 }
 
+function tagBenchmarkRelation(bench, seedLabel = '', primarySku = null) {
+  const hay = normalizeZhText(`${bench?.title || ''} ${bench?.sku_anchor || ''}`);
+  const tokens = [];
+  if (primarySku?.brand) tokens.push(normalizeBrandAlias(primarySku.brand));
+  if (primarySku?.product_name) tokens.push(String(primarySku.product_name).replace(/[（(].*?[）)]/g, '').slice(0, 4));
+  const cleanLabel = String(seedLabel || '').replace(/^(🔥|🧩|💡).*?：/, '').replace(/[？?！!。、,，\s]/g, '');
+  if (cleanLabel.length >= 2) {
+    for (const kw of ['黑头', '闭口', '毛孔', '水杨酸', '果酸', '壬二酸', '杏仁酸', '油养', '护手', '防晒', '白泥', '唇膏', '小白瓶', '安白瓶', '小棕瓶', '小黑瓶', '白绷带', '黑绷带', '源力', '双抗', '红宝石', '脂皮', 'B5', '色修', '美白', '暗沉', '冷白皮', '漫画手', '沉浸式']) {
+      if (cleanLabel.includes(kw)) tokens.push(kw);
+    }
+  }
+  const matched = tokens.some((t) => {
+    const nt = normalizeZhText(t);
+    return nt.length >= 2 && hay.includes(nt);
+  });
+  return matched ? 'same_topic_or_sku' : 'format_hook_only';
+}
+
+function assembleMultiSkus({
+  skus = [],
+  brandPulse = null,
+  categories = [],
+  brandHint = '',
+  sameBrandMode = false,
+  excludeSkuIds = new Set(),
+  capsule = {},
+  maxCount = 4,
+} = {}) {
+  const normBrandHint = brandHint ? normalizeBrandAlias(brandHint) : '';
+  const scored = [];
+  for (const s of skus || []) {
+    if (s.evidence_tier !== 'verified_real') continue;
+    if (excludeSkuIds.has(s.sku_id)) continue;
+    // Skip dirty scout-extracted product names (e.g., "扒一扒特护霜", "消耗面膜")
+    if (/扒一扒|消耗面膜|到底怎么|值不值|避雷|踩雷|测评|真假/.test(String(s.product_name || ''))) continue;
+    if (!isSkuAllowedForCapsule(s, capsule)) continue;
+    const cb = normalizeBrandAlias(s.brand);
+    if (sameBrandMode && normBrandHint && cb !== normBrandHint) continue;
+    if (!sameBrandMode && normBrandHint && cb === normBrandHint && maxCount > 1 && scored.some((x) => x.canonicalBrand === cb)) continue;
+    const catOk = !categories.length || categories.includes(s.category);
+    if (!sameBrandMode && categories.length && !catOk) continue;
+    const bp = brandPulse?.byBrand?.[cb] || null;
+    const heat = (bp?.brand_heat_score || 0)
+      + (s.hot1000_rank ? Math.max(0, 30 - Math.floor(Number(s.hot1000_rank) / 10)) : 0)
+      + (s.has_version_controversy ? 6 : 0)
+      + (bp?.tier_label === 'big_evergreen' ? 12 : 0)
+      - (bp?.pulse_state === 'cold_no_signal' ? 15 : 0);
+    scored.push({ sku: s, canonicalBrand: cb, heat });
+  }
+  scored.sort((a, b) => b.heat - a.heat);
+  const out = [];
+  const usedBrands = new Set();
+  for (const row of scored) {
+    if (!sameBrandMode && usedBrands.has(row.canonicalBrand)) continue;
+    out.push(row.sku);
+    usedBrands.add(row.canonicalBrand);
+    if (out.length >= maxCount) break;
+  }
+  return out;
+}
+
+function scoreTopicV45({
+  seed,
+  hwCluster,
+  brandPulse,
+  crossSource,
+  skuCount,
+  contentArchetype,
+  interactionGoal,
+  personaFit,
+  boundaryFit,
+  verticalConfig,
+}) {
+  const bNames = [
+    ...(seed.primary_sku?.brand ? [normalizeBrandAlias(seed.primary_sku.brand)] : []),
+    ...extractCanonicalBrandsFromText(`${seed.label || ''} ${seed.query || ''}`),
+  ];
+  const primaryBp = bNames.map((b) => brandPulse?.byBrand?.[b]).filter(Boolean).sort((a, b) => b.brand_heat_score - a.brand_heat_score)[0] || null;
+  const cat = seed.primary_sku?.category || hwCluster?.category || '';
+  const catPulse = cat ? brandPulse?.byCategory?.[cat] || null : null;
+
+  // 1) Hot search demand (0-20)
+  let hotSearch = 4;
+  if (hwCluster) {
+    hotSearch = Math.min(20, Math.round(hwCluster.cluster_score * 0.22) + (hwCluster.distinct_member_count >= 3 ? 2 : 0));
+  } else if (seed.search_signal && !seed.search_signal.mismatchQuarantined) {
+    const n = Number(seed.search_signal.search_note_count_30d || 0);
+    hotSearch = n >= 100 ? 15 : n >= 20 ? 13 : 8;
+    if (primaryBp?.hotword_heat >= 10000) hotSearch = Math.min(20, hotSearch + 4);
+  } else if (primaryBp?.hotword_heat >= 10000) {
+    hotSearch = primaryBp.hotword_heat >= 30000 ? 18 : 14;
+  } else if (seed.source_kind === 'viral_clone_7d' || seed.source_kind === 'external_signal') {
+    hotSearch = 12;
+  }
+  if (verticalConfig?.RE_SEASONAL?.test(`${seed.label || ''} ${seed.query || ''}`)) {
+    hotSearch = Math.min(20, hotSearch + 1);
+  }
+
+  // 2) Brand heat + Category resonance + Boost window (0-20)
+  let brandCatPulse = 6;
+  if (primaryBp) {
+    brandCatPulse = Math.round(primaryBp.brand_heat_score * 0.16);
+    if (primaryBp.boost_window) brandCatPulse += 4;
+  } else if (seed.source_kind === 'hotword_trend_cluster' || seed.source_kind === 'action_method') {
+    brandCatPulse = catPulse?.category_resonance_active ? 14 : 9;
+  }
+  if (catPulse?.category_resonance_active) brandCatPulse += 3;
+  brandCatPulse = Math.max(0, Math.min(20, brandCatPulse));
+
+  // 3) SKU richness / multi-SKU leverage (0-15)
+  let skuLeverage = 6;
+  if (skuCount >= 3 || seed.source_kind === 'category_roundup' || seed.source_kind === 'brand_full_line') {
+    skuLeverage = 15;
+  } else if (skuCount === 2 || contentArchetype === 'dual_sku_pk') {
+    skuLeverage = 12;
+  } else if (seed.source_kind === 'hotword_trend_cluster' || seed.source_kind === 'action_method' || seed.source_kind === 'external_signal') {
+    skuLeverage = 10;
+  } else if (skuCount === 1) {
+    if (primaryBp?.pulse_state === 'cold_no_signal' && !seed.primary_sku?.hot1000_rank && !hwCluster && !seed.search_signal) {
+      skuLeverage = 2; // Soft demotion: cold unverified single SKU sinks naturally (NO hard ban!)
+    } else if (seed.primary_sku?.has_version_controversy && (primaryBp?.brand_heat_score || 0) >= 40) {
+      skuLeverage = 10;
+    } else {
+      skuLeverage = 8;
+    }
+  }
+
+  // 4) Supply sweet spot & breakout efficiency (0-15)
+  let supply = 9;
+  if (seed.search_signal) {
+    if (seed.search_signal.mismatchQuarantined || seed.search_signal.header_list_mismatch) supply = 3;
+    else if (seed.search_signal.supply_band === 'sweet_spot') supply = 15;
+    else if (seed.search_signal.supply_band === 'red_ocean_mid') supply = 10;
+    else if (seed.search_signal.supply_band === 'red_ocean_high') supply = 6;
+    else supply = 4;
+  } else if (seed.source_kind === 'hotword_trend_cluster') {
+    supply = (hwCluster?.max_board_note_count || 0) <= 600 ? 13 : 10;
+  } else if (seed.source_kind === 'viral_clone_7d' && (seed.viral_bench_ref?.follower_count ?? 999999) <= 5000) {
+    supply = 14;
+  } else if (seed.source_kind === 'brand_full_line' || seed.source_kind === 'category_roundup') {
+    supply = 12;
+  }
+
+  // 5) Hook strength & cross-source resonance (0-15)
+  let hook = 8;
+  if (['myth_bust_correction', 'pain_qa_diagnosis', 'curated_rank_list', 'dual_sku_pk'].includes(contentArchetype)) hook += 2;
+  if (verticalConfig?.RE_VIRAL_HOOK?.test(`${seed.label || ''} ${seed.query || ''}`)) hook += 2;
+  if ((seed.real_comment_questions || []).length > 0) hook += 1;
+  if (interactionGoal === 'comment_debate' || interactionGoal === 'save_utility') hook += 1;
+  if (seed.source_kind === 'viral_clone_7d' && (seed.viral_bench_ref?.likes || 0) >= 2000) hook += 2;
+  hook += Math.min(3, Math.round((crossSource?.resonance_bonus || 0) * 0.5));
+  hook = Math.max(0, Math.min(15, hook));
+
+  // 6) Persona fit & organic purity (0-15)
+  let purity = 11;
+  if (seed.ad_risk_level === 'clean') purity += 3;
+  else if (seed.ad_risk_level === 'gray_zone') purity -= 5;
+  if (hwCluster?.suspected_ad_wave) purity -= 3;
+  if (personaFit?.scoreDelta > 0) purity += Math.min(2, Math.round(personaFit.scoreDelta * 0.25));
+  else if (personaFit?.scoreDelta < 0) purity += Math.max(-4, Math.round(personaFit.scoreDelta * 0.5));
+  if (boundaryFit?.needsHomeAdaptation) purity -= 3;
+  purity = Math.max(0, Math.min(15, purity));
+
+  // Soft cold-single-SKU penalty (keeps it recoverable if it spikes!)
+  const isColdUnverifiedSingle = skuCount === 1
+    && !hwCluster
+    && !seed.search_signal
+    && !(seed.source_kind === 'viral_clone_7d')
+    && !primaryBp?.boost_window
+    && primaryBp?.pulse_state === 'cold_no_signal'
+    && !seed.primary_sku?.hot1000_rank;
+  const coldPenalty = isColdUnverifiedSingle ? 14 : 0;
+
+  const total = round(Math.max(0, Math.min(100, hotSearch + brandCatPulse + skuLeverage + supply + hook + purity - coldPenalty)), 1);
+  return {
+    total,
+    hot_search: hotSearch,
+    brand_category_pulse: brandCatPulse,
+    sku_leverage: skuLeverage,
+    supply_sweet_spot: supply,
+    hook_interaction: hook,
+    persona_purity: purity,
+    cold_single_sku_penalty: coldPenalty,
+    primary_brand_pulse: primaryBp ? {
+      brand: primaryBp.brand,
+      tier_label: primaryBp.tier_label,
+      pulse_state: primaryBp.pulse_state,
+      brand_heat_score: primaryBp.brand_heat_score,
+      boost_window: primaryBp.boost_window,
+      boost_reasons: primaryBp.boost_reasons,
+    } : null,
+    category_resonance: catPulse ? {
+      category: catPulse.category,
+      active: catPulse.category_resonance_active,
+      resonance_score: catPulse.resonance_score,
+    } : null,
+  };
+}
+
 /**
  * Dynamic Opportunity Pool Builder + Track-Pooled (5+1+1 & 3+3=6 Keywords) + Anti-Ad/Fraud Pre-Filtered Matcher.
  */
@@ -307,6 +511,9 @@ export function buildOpportunityPack({
   sharedSnapshot = null,
   strictTrackPool = false,
   dynamicKeywordPlan = null,
+  rollingBenchmarks = [],
+  externalSignals = null,
+  fuxiRoot = null,
   topicDecisions = null,
 }) {
   // Ensure signals are annotated by the 4-dimensional ad/fraud detector + 3-bucket router
@@ -330,10 +537,38 @@ export function buildOpportunityPack({
   const hotwords = annotatedSignals.hotwords || [];
   const trackGroups = sharedSnapshot?.track_groups || [];
 
-  const findRelatedBenchmarks = (keywords = []) => {
+  // v4.5: Hotword clustering (non-additive), Brand/Category Pulse & Boost Radar, Unified TopicSignal Hub
+  const hotwordReport = buildHotwordClusters(hotwords);
+  const brandPulse = buildBrandPulse({
+    date,
+    hotwordClusters: hotwordReport.clusters,
+    skus,
+    benchmarks,
+    rollingBenchmarks,
+    competitors,
+    sponsorBudgetRadar,
+  });
+  const signalHub = buildTopicSignalHub({
+    date,
+    hotwordClusters: hotwordReport.clusters,
+    brandPulse,
+    benchmarks,
+    searchProbes: annotatedSignals.searchProbes || [],
+    eligibleActions: annotatedSignals.eligibleActions || [],
+    externalSignals,
+    fuxiRoot,
+  });
+  const rollingBenchMeta = {
+    today_benchmarks: benchmarks.length,
+    rolling_prior_benchmarks: rollingBenchmarks.length,
+    used_rolling_fallback: benchmarks.length === 0 && rollingBenchmarks.length > 0,
+  };
+
+  const findRelatedBenchmarks = (keywords = [], primarySku = null, seedLabel = '') => {
     const tokens = keywords.map((k) => normalizeZhText(k)).filter((k) => k.length >= 2);
     if (!tokens.length) return [];
-    return benchmarks
+    const pool = benchmarks.length > 0 ? benchmarks : rollingBenchmarks;
+    return pool
       .filter((b) => b.ad_risk_level !== 'hard_ad_rejected')
       .filter((b) => {
         const hay = normalizeZhText(`${b.title} ${b.sku_anchor} ${b.hot_comment_question}`);
@@ -350,6 +585,8 @@ export function buildOpportunityPack({
         hot_comment_question: b.hot_comment_question,
         inferred_template: b.inferred_template,
         ad_risk_level: b.ad_risk_level || 'clean',
+        ref_relation: tagBenchmarkRelation(b, seedLabel || keywords.join(' '), primarySku),
+        from_rolling_history: benchmarks.length === 0,
       }));
   };
 
@@ -595,6 +832,207 @@ export function buildOpportunityPack({
     });
   }
 
+  // Pool H (v4.5): Cleaned, non-additive Huitun hotword concept clusters (directly emits trend/method/multi-SKU seeds!)
+  for (const hc of hotwordReport.clusters.slice(0, 18)) {
+    const assembled = assembleMultiSkus({
+      skus,
+      brandPulse,
+      categories: hc.companion_categories || [],
+      brandHint: hc.brand_hint || '',
+      sameBrandMode: false,
+      maxCount: 4,
+    });
+    const primarySku = hc.brand_hint
+      ? (assembled.find((s) => normalizeBrandAlias(s.brand) === normalizeBrandAlias(hc.brand_hint)) || assembled[0] || null)
+      : (assembled[0] || null);
+    const secondaryPrebound = assembled
+      .filter((s) => !primarySku || s.sku_id !== primarySku.sku_id)
+      .slice(0, 3)
+      .map((s) => ({
+        sku_id: s.sku_id,
+        name: `${s.brand} ${s.product_name}`,
+        role: primarySku?.price_tier && s.price_tier && primarySku.price_tier !== s.price_tier ? 'price_alternative' : 'direct_competitor',
+      }));
+    const relBench = findRelatedBenchmarks(
+      [hc.canonical_keyword, hc.brand_hint, ...(hc.members || []).slice(0, 2).map((m) => m.repaired_keyword)].filter(Boolean),
+      primarySku,
+      hc.canonical_keyword
+    );
+    const relSearch = lookupSearchSignal(hc.query_hint, searchIndex, verticalConfig)
+      || lookupSearchSignal(hc.canonical_keyword, searchIndex, verticalConfig);
+    const softWarnings = [];
+    if (hc.suspected_ad_wave) softWarnings.push('HOTWORD_AD_WAVE_SUSPECTED:热词涨幅高且护肤占比极高，疑似品牌集中推词');
+    if (primarySku && brandPulse.byBrand?.[normalizeBrandAlias(primarySku.brand)]?.soft_ad_caution) {
+      softWarnings.push(...(brandPulse.byBrand[normalizeBrandAlias(primarySku.brand)].soft_warnings || []));
+    }
+    rawSeeds.push({
+      seed_id: `SEED-H-${hc.cluster_id}`,
+      source_kind: 'hotword_trend_cluster',
+      query: hc.query_hint || `${hc.canonical_keyword}怎么选`,
+      label: `热词簇：${hc.canonical_keyword}（最高热=${hc.max_heat}/涨幅=${hc.max_delta_pct}%/子词=${hc.distinct_member_count}）`,
+      primary_sku: primarySku,
+      prebound_secondary_skus: secondaryPrebound,
+      hotword_cluster_ref: hc,
+      search_signal: relSearch,
+      angle_hint: `${hc.image_text_note ? `${hc.image_text_note}｜` : ''}非求和热词簇评分=${hc.cluster_score}（主词=${hc.canonical_keyword}，成员=${hc.members.map((m) => m.raw_keyword).slice(0, 4).join('/')}）`,
+      real_comment_questions: relBench.filter((b) => b.has_real_comments).map((b) => b.hot_comment_question),
+      benchmark_refs: relBench,
+      competitor_refs: [],
+      evidence_refs: [...new Set([...(hc.evidence_refs || []), ...(primarySku ? [primarySku.ev_id] : []), ...relBench.filter((b) => !b.from_rolling_history).map((b) => b.ev_id)])],
+      ad_risk_level: hc.suspected_ad_wave ? 'gray_zone' : 'clean',
+      ad_risk_score: hc.suspected_ad_wave ? 55 : 0,
+      ad_risk_reasons: hc.suspected_ad_wave ? [{ rule_id: 'HW-AD-WAVE', detail: '品牌单推热词涨幅>=80%且护肤占比>=90%' }] : [],
+      requires_manual_review: Boolean(hc.suspected_ad_wave),
+      soft_warnings: softWarnings,
+    });
+  }
+
+  // Pool M1 (v4.5): Big evergreen / rising brand full-line guides ("适乐肤全线一篇讲清")
+  for (const bp of brandPulse.brands.filter((b) => (b.tier_label === 'big_evergreen' || b.boost_window || b.pulse_state === 'rising') && b.verified_sku_count >= 2).slice(0, 12)) {
+    const brandSkus = assembleMultiSkus({
+      skus,
+      brandPulse,
+      brandHint: bp.brand,
+      sameBrandMode: true,
+      maxCount: 5,
+    });
+    if (brandSkus.length < 2) continue;
+    const primarySku = brandSkus[0];
+    const secSkus = brandSkus.slice(1, 4).map((s) => ({ sku_id: s.sku_id, name: `${s.brand} ${s.product_name}`, role: 'direct_competitor' }));
+    const relBench = findRelatedBenchmarks([bp.brand, primarySku.category], primarySku, `${bp.brand}全线盘点`);
+    const relSearch = lookupSearchSignal(`${bp.brand}怎么选`, searchIndex, verticalConfig) || lookupSearchSignal(bp.brand, searchIndex, verticalConfig);
+    rawSeeds.push({
+      seed_id: `SEED-M-BRAND-${normalizeZhText(bp.brand)}`,
+      source_kind: 'brand_full_line',
+      query: `${bp.brand}全线怎么选`,
+      label: `大牌全线盘点：${bp.brand}${brandSkus.length}款热门单品对比选型`,
+      primary_sku: primarySku,
+      prebound_secondary_skus: secSkus,
+      search_signal: relSearch,
+      angle_hint: `品牌势能=${bp.brand_heat_score}（${bp.tier_label}/${bp.pulse_state}），${brandSkus.length}款多SKU对比降低广告感并通吃品牌搜索`,
+      real_comment_questions: brandSkus.map((s) => s.top_buying_questions).filter(Boolean).slice(0, 2),
+      benchmark_refs: relBench,
+      competitor_refs: [],
+      evidence_refs: [...new Set([...brandSkus.slice(0, 3).map((s) => s.ev_id), ...(bp.evidence_refs || []).slice(0, 3)])],
+      ad_risk_level: 'clean',
+      ad_risk_score: 0,
+      ad_risk_reasons: [],
+      requires_manual_review: false,
+      soft_warnings: bp.soft_warnings || [],
+    });
+  }
+
+  // Pool M2 (v4.5): Category resonance multi-SKU roundups (3-4 distinct hot brands)
+  for (const cat of brandPulse.categories.filter((c) => c.category_resonance_active && c.category !== '其他护肤').slice(0, 8)) {
+    const catSkus = assembleMultiSkus({
+      skus,
+      brandPulse,
+      categories: [cat.category],
+      sameBrandMode: false,
+      maxCount: 4,
+    });
+    if (catSkus.length < 3) continue;
+    const primarySku = catSkus[0];
+    const secSkus = catSkus.slice(1, 4).map((s) => ({
+      sku_id: s.sku_id,
+      name: `${s.brand} ${s.product_name}`,
+      role: primarySku.price_tier !== s.price_tier ? 'price_alternative' : 'direct_competitor',
+    }));
+    const relBench = findRelatedBenchmarks([cat.category, ...cat.hotword_clusters.map((h) => h.canonical_keyword).slice(0, 2)], primarySku, `${cat.category}横评`);
+    rawSeeds.push({
+      seed_id: `SEED-M-CAT-${normalizeZhText(cat.category)}`,
+      source_kind: 'category_roundup',
+      query: `秋冬${cat.category.replace('/', '')}横评怎么选`,
+      label: `品类共震横评：${cat.category}（${catSkus.map((s) => s.brand).join('/')}）`,
+      primary_sku: primarySku,
+      prebound_secondary_skus: secSkus,
+      search_signal: null,
+      angle_hint: `品类共震分=${cat.resonance_score}，上升品牌=${cat.rising_or_boost_brands.map((b) => b.brand).join('/') || '—'}，热词簇=${cat.hotword_clusters.map((h) => h.canonical_keyword).join('/') || '—'}`,
+      real_comment_questions: catSkus.map((s) => s.top_buying_questions).filter(Boolean).slice(0, 2),
+      benchmark_refs: relBench,
+      competitor_refs: [],
+      evidence_refs: [...new Set(catSkus.slice(0, 3).map((s) => s.ev_id))],
+      ad_risk_level: 'clean',
+      ad_risk_score: 0,
+      ad_risk_reasons: [],
+      requires_manual_review: false,
+      soft_warnings: [],
+    });
+  }
+
+  // Pool W (v4.5): Brand Boost-Window detector (proxy for short-term organic/paid lift — non-blocking!)
+  for (const bp of brandPulse.brands.filter((b) => b.boost_window).slice(0, 8)) {
+    const brandSkus = assembleMultiSkus({
+      skus,
+      brandPulse,
+      brandHint: bp.brand,
+      sameBrandMode: true,
+      maxCount: 3,
+    });
+    const primarySku = brandSkus[0] || null;
+    const cat = primarySku?.category || bp.categories?.[0] || '';
+    // Only attach peer comparison SKUs when the boosted brand itself has a verified primary SKU in catalog;
+    // NEVER bind unrelated brands under the boosted brand's name!
+    const peerSkus = (primarySku && cat)
+      ? assembleMultiSkus({ skus, brandPulse, categories: [cat], brandHint: bp.brand, excludeSkuIds: new Set([primarySku.sku_id]), maxCount: 2 })
+      : [];
+    const relBench = findRelatedBenchmarks([bp.brand, ...bp.categories], primarySku, bp.brand);
+    const evRefs = [...new Set([...(bp.evidence_refs || []).slice(0, 3), ...(primarySku ? [primarySku.ev_id] : []), ...relBench.filter((b) => !b.from_rolling_history).map((b) => b.ev_id)])];
+    if (!evRefs.length) continue;
+    rawSeeds.push({
+      seed_id: `SEED-W-${normalizeZhText(bp.brand)}`,
+      source_kind: 'brand_boost_window',
+      query: `${bp.brand}${cat ? cat.replace('/', '') : '热门品'}值不值`,
+      label: `推流窗口探测：${bp.brand}（boost=${bp.boost_score}分｜${bp.boost_reasons[0] || '近期多号起量'}）`,
+      primary_sku: primarySku,
+      prebound_secondary_skus: peerSkus.map((s) => ({ sku_id: s.sku_id, name: `${s.brand} ${s.product_name}`, role: 'direct_competitor' })),
+      search_signal: lookupSearchSignal(bp.brand, searchIndex, verticalConfig),
+      angle_hint: `阶段性推流/热度窗口：${bp.boost_reasons.join('；')}（建议用对比/祛魅角度切入，发布后验证曝光跃迁）`,
+      real_comment_questions: relBench.filter((b) => b.has_real_comments).map((b) => b.hot_comment_question),
+      benchmark_refs: relBench,
+      competitor_refs: [],
+      evidence_refs: evRefs,
+      ad_risk_level: 'clean',
+      ad_risk_score: 0,
+      ad_risk_reasons: [],
+      requires_manual_review: false,
+      soft_warnings: [...(bp.soft_warnings || []), 'BOOST_WINDOW_PROXY:基于灰豚外部突变探测，非100%确认品牌自投，建议运营复核'],
+    });
+  }
+
+  // Pool X (v4.5): Optional external open-source signals (last30days YouTube, we-mp-rss, TrendRadar, inci-lens, manual refs)
+  for (const ext of signalHub.externalSignals || []) {
+    const extSkus = assembleMultiSkus({
+      skus,
+      brandPulse,
+      categories: ext.category && ext.category !== '其他护肤' ? [ext.category] : [],
+      maxCount: 3,
+    });
+    const primarySku = ext.brands?.length
+      ? (skus.find((s) => ext.brands.includes(normalizeBrandAlias(s.brand)) && s.evidence_tier === 'verified_real') || extSkus[0] || null)
+      : (extSkus[0] || null);
+    rawSeeds.push({
+      seed_id: `SEED-X-${ext.signal_id}`,
+      source_kind: 'external_signal',
+      external_signal_ref: ext,
+      query: ext.keyword_or_title.slice(0, 16),
+      label: `[${ext.source_layer}] ${ext.keyword_or_title.slice(0, 32)}`,
+      primary_sku: primarySku,
+      prebound_secondary_skus: extSkus.filter((s) => !primarySku || s.sku_id !== primarySku.sku_id).slice(0, 2).map((s) => ({ sku_id: s.sku_id, name: `${s.brand} ${s.product_name}`, role: 'direct_competitor' })),
+      search_signal: null,
+      angle_hint: ext.summary || ext.keyword_or_title,
+      real_comment_questions: ext.raw_meta?.comment_insight ? [ext.raw_meta.comment_insight] : [],
+      benchmark_refs: ext.url ? [{ ev_id: ext.signal_id, title: ext.keyword_or_title, note_url: ext.url, likes: ext.heat_raw, slr: null, has_real_comments: false, hot_comment_question: '', inferred_template: '', ad_risk_level: 'clean', ref_relation: 'same_topic_or_sku' }] : [],
+      competitor_refs: [],
+      evidence_refs: [...new Set([ext.signal_id, ...(ext.evidence_refs || []), ...(primarySku ? [primarySku.ev_id] : [])])],
+      ad_risk_level: ext.ad_risk_level || 'clean',
+      ad_risk_score: ext.ad_risk_level === 'gray_zone' ? 50 : 0,
+      ad_risk_reasons: [],
+      requires_manual_review: false,
+      soft_warnings: ext.compliance_notes ? [ext.compliance_notes] : [],
+    });
+  }
+
   // Filter out hard_ad_rejected candidates & assign track_ids
   const seeds = [];
   const rejectedSeeds = [];
@@ -699,8 +1137,32 @@ export function buildOpportunityPack({
     };
   }
 
-  // Personalize & rank Top 14 opportunities per active blogger using track_id + 6 effective_keywords
+  // Personalize & rank Top 14 opportunities per active blogger using v4.5 traffic-momentum scoring,
+  // pre-ranking gray_zone QA gate, 3-slot diversity quotas, cross-blogger concept dedupe, and full provenance trace.
   const perBlogger = {};
+  const perBloggerDecisions = {};
+  const grayZoneQueue = [];
+  const seenGraySeedIds = new Set();
+  const usedGlobalTopSeeds = new Set();
+  const usedGlobalTopConcepts = new Set();
+  const usedGlobalTopPrimarySkus = new Set();
+  const seedLedgerMap = new Map();
+
+  for (const s of seeds) {
+    seedLedgerMap.set(s.seed_id, {
+      seed_id: s.seed_id,
+      source_kind: s.source_kind,
+      query: s.query,
+      label: s.label,
+      primary_sku: s.primary_sku ? `${s.primary_sku.brand} ${s.primary_sku.product_name}` : null,
+      ad_risk_level: s.ad_risk_level || 'clean',
+      ad_risk_score: s.ad_risk_score || 0,
+      soft_warnings: s.soft_warnings || [],
+      evidence_refs: s.evidence_refs || [],
+      decisions_by_blogger: {},
+    });
+  }
+
   for (const mem of bloggerMemories) {
     const p = mem.profile;
     const pubKws = Array.isArray(mem.group_public_keywords)
@@ -719,8 +1181,11 @@ export function buildOpportunityPack({
       .filter(Boolean);
 
     const scoredForBlogger = [];
+    const bloggerGrayReview = [];
+    const skuById = new Map(skus.map((x) => [x.sku_id, x]));
 
     for (const seed of seeds) {
+      const ledger = seedLedgerMap.get(seed.seed_id);
       const textBlob = `${seed.label} ${seed.query} ${seed.angle_hint} ${seed.primary_sku?.brand || ''} ${seed.primary_sku?.product_name || ''} ${seed.primary_sku?.category || ''} ${(seed.real_comment_questions || []).join(' ')}`;
       const nt = normalizeZhText(textBlob);
 
@@ -734,12 +1199,16 @@ export function buildOpportunityPack({
       const matchedDynamicKeywords = [...new Set([...dynHit.exact, ...dynHit.partial])];
 
       if (strictTrackPool && mem.track_id && !trackMatch && matchedEffectiveKeywords.length === 0 && matchedDynamicKeywords.length === 0) {
+        if (ledger) ledger.decisions_by_blogger[mem.blogger_id] = { decision: 'rejected_strict_track_gate', reasons: ['track_and_keywords_missed'] };
         continue;
       }
 
       const coll = mem.checkHistoryCollision({ title: seed.label, query: seed.query });
       const isSelfPost = seed.competitor_refs.some((cr) => normalizeZhText(cr.blogger) === normalizeZhText(p.name));
-      if (isSelfPost) continue;
+      if (isSelfPost) {
+        if (ledger) ledger.decisions_by_blogger[mem.blogger_id] = { decision: 'rejected_self_post', reasons: ['is_self_post'] };
+        continue;
+      }
 
       // Per-blogger T-1 / ShowMe cooldown check
       if (topicDecisions) {
@@ -749,7 +1218,10 @@ export function buildOpportunityPack({
           title: seed.label,
           hookEvId,
         });
-        if (cd.blocked) continue;
+        if (cd.blocked) {
+          if (ledger) ledger.decisions_by_blogger[mem.blogger_id] = { decision: 'rejected_cooldown', reasons: [cd.reason || 't1_or_showme_cooldown'] };
+          continue;
+        }
       }
 
       const contentArchetype = inferContentArchetype(seed, p.archetype);
@@ -761,7 +1233,10 @@ export function buildOpportunityPack({
           contentArchetype,
           hasVersionControversy: Boolean(seed.primary_sku.has_version_controversy),
         });
-        if (!verCompat.compatible) continue;
+        if (!verCompat.compatible) {
+          if (ledger) ledger.decisions_by_blogger[mem.blogger_id] = { decision: 'rejected_version_compat', reasons: [verCompat.reason] };
+          continue;
+        }
       }
       const personaFit = scorePersonaFit(mem, {
         textBlob,
@@ -770,7 +1245,10 @@ export function buildOpportunityPack({
         content_archetype: contentArchetype,
         interaction_goal: interactionGoal,
       });
-      if (!personaFit.allowed) continue;
+      if (!personaFit.allowed) {
+        if (ledger) ledger.decisions_by_blogger[mem.blogger_id] = { decision: 'rejected_persona_disallowed', reasons: personaFit.blockedReasons || personaFit.matchedReasons || ['persona_disallowed'] };
+        continue;
+      }
       const hwSig = findHotwordSignal(textBlob, hotwords);
       const tps = scoreTopicTPSv21({
         title: seed.label,
@@ -808,19 +1286,71 @@ export function buildOpportunityPack({
       });
 
       const boundaryFit = scoreShootingBoundaryFit(mem, seed);
-      const candidateSecondarySkus = extractStructuredSecondarySkus(
-        seed,
-        seed.primary_sku,
-        skus,
-        capsule,
-        contentArchetype,
-        seed.ctr_trigger_type
-      );
+      const preboundSec = (seed.prebound_secondary_skus || []).filter((ps) => {
+        if (!ps.sku_id) return true;
+        const obj = skuById.get(ps.sku_id);
+        return obj ? isSkuAllowedForCapsule(obj, capsule) : true;
+      });
+      // For brand_full_line / category_roundup / prebound multi-SKU seeds, never leak unrelated fallback peers!
+      const skipFallbackPeer = seed.source_kind === 'brand_full_line'
+        || seed.source_kind === 'category_roundup'
+        || (seed.source_kind === 'brand_boost_window' && !seed.primary_sku)
+        || preboundSec.length >= 2;
+      const extractedSec = skipFallbackPeer
+        ? []
+        : extractStructuredSecondarySkus(
+            seed,
+            seed.primary_sku,
+            skus,
+            capsule,
+            contentArchetype,
+            seed.ctr_trigger_type
+          );
+      const secSeen = new Set();
+      const candidateSecondarySkus = [];
+      for (const item of [...preboundSec, ...extractedSec]) {
+        const k = item.sku_id || normalizeZhText(item.name);
+        if (!k || secSeen.has(k)) continue;
+        if (seed.primary_sku && item.sku_id === seed.primary_sku.sku_id) continue;
+        secSeen.add(k);
+        candidateSecondarySkus.push(item);
+        if (candidateSecondarySkus.length >= 3) break;
+      }
+      const skuCount = (seed.primary_sku ? 1 : 0) + candidateSecondarySkus.length;
 
-      // Determine topic slot role (70% positioning_anchor vs 30% wild_viral_breakout / commercial_shell_borrow)
+      // Cross-source resonance & v4.5 traffic-momentum scoring
+      const seedBrands = [
+        ...(seed.primary_sku?.brand ? [normalizeBrandAlias(seed.primary_sku.brand)] : []),
+        ...extractCanonicalBrandsFromText(`${seed.label || ''} ${seed.query || ''}`),
+      ];
+      const crossSource = signalHub.getCrossSourceInfo(textBlob, seedBrands);
+      const v45 = scoreTopicV45({
+        seed,
+        hwCluster: seed.hotword_cluster_ref || null,
+        brandPulse,
+        crossSource,
+        skuCount,
+        contentArchetype,
+        interactionGoal,
+        personaFit,
+        boundaryFit,
+        verticalConfig,
+      });
+
+      // Soft warnings (non-blocking — NO hardcoded bd_protect ban!)
+      const softWarnings = [...new Set([
+        ...(seed.soft_warnings || []),
+        ...(v45.primary_brand_pulse?.brand && brandPulse.byBrand?.[v45.primary_brand_pulse.brand]?.soft_warnings || []),
+        ...((seed.benchmark_refs || []).some((br) => br.ref_relation === 'format_hook_only') ? ['BENCH_FORMAT_ONLY_REF:部分对标链接仅作标题句式参考，非同品'] : []),
+        ...(v45.cold_single_sku_penalty > 0 ? ['SOFT_DEMOTED_COLD_SINGLE_SKU:无热词/搜量/榜单/推流信号的单品，已自动软降权'] : []),
+      ])];
+
+      // Determine topic slot role
       let topicSlotRole = 'positioning_anchor';
       if (seed.signal_bucket === 'commercial_shell_borrow') {
         topicSlotRole = 'commercial_shell_borrow';
+      } else if (['hotword_trend_cluster', 'brand_boost_window', 'external_signal'].includes(seed.source_kind)) {
+        topicSlotRole = 'wild_viral_breakout';
       } else if (seed.source_kind === 'viral_clone_7d' && matchedEffectiveKeywords.length === 0 && matchedDynamicKeywords.length === 0) {
         topicSlotRole = 'wild_viral_breakout';
       } else if (matchedDynamicKeywords.length === 0 && matchedEffectiveKeywords.length === 0 && !trackMatch) {
@@ -838,25 +1368,48 @@ export function buildOpportunityPack({
       const dynBonus = Math.min(10, dynHit.exact.length * 3.5 + dynHit.partial.length * 1.5);
       affinity += uniqBonus + pubBonus + fallbackEffBonus + (effKws.length === 0 ? dynBonus : Math.min(6, dynBonus * 0.6));
 
-      // Pure physical shooting-boundary fit (ZERO skin-name bias) + full 6-dim persona / stage / history DNA fit
       affinity += boundaryFit.score + personaFit.scoreDelta;
-
       if (seed.competitor_refs.some((cr) => bBenchNames.some((bn) => bn && normalizeZhText(cr.blogger).includes(bn)))) {
         affinity += 3;
       }
       if (seed.source_kind === 'viral_clone_7d') {
-        affinity += (seed.viral_bench_ref?.likes || 0) >= 1000 ? 7 : 5;
+        affinity += (seed.viral_bench_ref?.likes || 0) >= 1000 ? 6 : 4;
       }
       if (seed.source_kind === 'huitun_sweet_spot') {
-        affinity += seed.search_signal?.supply_band === 'sweet_spot' ? 5 : 2;
+        affinity += seed.search_signal?.supply_band === 'sweet_spot' ? 6 : 2;
       }
       if (seed.source_kind === 'sku_controversy') {
         affinity += seed.search_signal ? 2 : -2;
       }
-      if (seed.ad_risk_level === 'gray_zone' && seed.signal_bucket !== 'commercial_shell_borrow') affinity -= 4;
+      if (seed.source_kind === 'hotword_trend_cluster' && seed.hotword_cluster_ref && !seed.hotword_cluster_ref.suspected_ad_wave) {
+        if (seed.hotword_cluster_ref.signal_class === 'pain_method_trend' && seed.hotword_cluster_ref.cluster_score >= 60) {
+          affinity += 6;
+        } else if (seed.hotword_cluster_ref.cluster_score >= 55) {
+          affinity += 3;
+        }
+      }
+      if (seed.ad_risk_level === 'gray_zone' && seed.signal_bucket !== 'commercial_shell_borrow') affinity -= 8;
       if (coll.collided) affinity -= 25;
 
-      scoredForBlogger.push({
+      const whyParts = [`来源=${seed.source_kind}`];
+      if (seed.hotword_cluster_ref) {
+        whyParts.push(`热词簇「${seed.hotword_cluster_ref.canonical_keyword}」(最高热${seed.hotword_cluster_ref.max_heat},+${seed.hotword_cluster_ref.max_delta_pct}%,成员${seed.hotword_cluster_ref.distinct_member_count})`);
+      }
+      if (v45.primary_brand_pulse) {
+        whyParts.push(`品牌「${v45.primary_brand_pulse.brand}」(${v45.primary_brand_pulse.tier_label}/${v45.primary_brand_pulse.pulse_state}/热${v45.primary_brand_pulse.brand_heat_score}${v45.primary_brand_pulse.boost_window ? '/推流窗口' : ''})`);
+      }
+      if (v45.category_resonance?.active) {
+        whyParts.push(`品类共震「${v45.category_resonance.category}」(${v45.category_resonance.resonance_score}分)`);
+      }
+      if (skuCount >= 2) whyParts.push(`多SKU杠杆(${skuCount}款)`);
+      if (crossSource.cross_source_count >= 2) whyParts.push(`跨源共振(${crossSource.matched_sources.join('+')})`);
+      if (seed.search_signal?.supply_band === 'sweet_spot') whyParts.push(`甜区(n=${seed.search_signal.search_note_count_30d})`);
+      if (matchedEffectiveKeywords.length) whyParts.push(`命中定位词(${matchedEffectiveKeywords.join('/')})`);
+      if (v45.cold_single_sku_penalty > 0) whyParts.push(`冷门单品软降权(-${v45.cold_single_sku_penalty})`);
+
+      const personalizedRankScore = round(v45.total * 0.72 + vbs.total * 0.28 + affinity + crossSource.resonance_bonus * 0.6, 1);
+
+      const oppObj = {
         seed_id: seed.seed_id,
         source_kind: seed.source_kind,
         signal_bucket: seed.signal_bucket,
@@ -872,6 +1425,7 @@ export function buildOpportunityPack({
         needs_no_face_adaptation: boundaryFit.needsNoFaceAdaptation,
         needs_home_adaptation: boundaryFit.needsHomeAdaptation,
         candidate_secondary_skus: candidateSecondarySkus,
+        sku_count: skuCount,
         track_ids: seed.track_ids,
         track_match: trackMatch,
         matched_public_keywords: [...pubHit.exact, ...pubHit.partial],
@@ -884,6 +1438,16 @@ export function buildOpportunityPack({
         ad_risk_score: seed.ad_risk_score || 0,
         ad_risk_reasons: seed.ad_risk_reasons || [],
         requires_manual_review: Boolean(seed.requires_manual_review),
+        soft_warnings: softWarnings,
+        why_selected: whyParts.join(' × '),
+        selection_signals: {
+          hotword_cluster_id: seed.hotword_cluster_ref?.cluster_id || null,
+          hotword_canonical: seed.hotword_cluster_ref?.canonical_keyword || null,
+          brand_pulse: v45.primary_brand_pulse,
+          category_resonance: v45.category_resonance,
+          cross_source: crossSource,
+          external_source_layer: seed.external_signal_ref?.source_layer || null,
+        },
         query: seed.query,
         query_key: normalizeQueryKey(seed.query, verticalConfig.queryAliases),
         label: seed.label,
@@ -913,26 +1477,165 @@ export function buildOpportunityPack({
         competitor_refs: seed.competitor_refs,
         evidence_refs: seed.evidence_refs,
         history_collision: coll,
+        topic_score_v45: v45,
         vbs_v3: vbs,
         tps_v2_1: tps,
-        personalized_rank_score: Number((vbs.total + affinity).toFixed(1)),
-      });
+        personalized_rank_score: personalizedRankScore,
+      };
+
+      if (coll.collided) {
+        if (ledger) ledger.decisions_by_blogger[mem.blogger_id] = { decision: 'rejected_history_collision', score_v45: v45.total, rank_score: personalizedRankScore, reasons: ['history_collision'] };
+        continue;
+      }
+
+      // Pre-ranking QA gate: gray_zone NEVER enters Slot 1/2/3 — routed to separate review queue!
+      if (oppObj.ad_risk_level === 'gray_zone') {
+        bloggerGrayReview.push(oppObj);
+        if (!seenGraySeedIds.has(oppObj.seed_id)) {
+          seenGraySeedIds.add(oppObj.seed_id);
+          grayZoneQueue.push({
+            seed_id: oppObj.seed_id,
+            source_kind: oppObj.source_kind,
+            label: oppObj.label,
+            query: oppObj.query,
+            ad_risk_score: oppObj.ad_risk_score,
+            ad_risk_reasons: oppObj.ad_risk_reasons,
+            score_v45: oppObj.topic_score_v45.total,
+            reason: 'blocked_from_top3_slots_requires_manual_review',
+          });
+        }
+        if (ledger) ledger.decisions_by_blogger[mem.blogger_id] = { decision: 'blocked_gray_zone_top_slot', score_v45: v45.total, rank_score: personalizedRankScore, reasons: ['gray_zone_routed_to_review_queue'] };
+        continue;
+      }
+
+      scoredForBlogger.push(oppObj);
     }
 
     scoredForBlogger.sort((a, b) => b.personalized_rank_score - a.personalized_rank_score);
+    bloggerGrayReview.sort((a, b) => b.personalized_rank_score - a.personalized_rank_score);
 
+    // 3-Slot Quota Picker with cross-blogger seed/concept/SKU deduplication
     const picked = [];
-    const seenSku = new Set();
-    const seenSeed = new Set();
+    const seenSkuLocal = new Set();
+    const seenSeedLocal = new Set();
+    const seenConceptLocal = new Set();
+
+    const conceptKeyOf = (o) => o.selection_signals?.hotword_cluster_id || o.query_key || o.seed_id;
+    const canPickStrict = (o, ignoreGlobal = false) => {
+      if (seenSeedLocal.has(o.seed_id)) return false;
+      if (o.primary_sku_id && seenSkuLocal.has(o.primary_sku_id)) return false;
+      const ck = conceptKeyOf(o);
+      if (seenConceptLocal.has(ck)) return false;
+      if (!ignoreGlobal) {
+        if (usedGlobalTopSeeds.has(o.seed_id)) return false;
+        if (usedGlobalTopConcepts.has(ck)) return false;
+        if (o.primary_sku_id && usedGlobalTopPrimarySkus.has(o.primary_sku_id)) return false;
+      }
+      return true;
+    };
+    const commitPick = (o, slotLabel = null, reserveGlobal = false) => {
+      const enriched = slotLabel ? { ...o, assigned_slot: slotLabel } : o;
+      picked.push(enriched);
+      seenSeedLocal.add(o.seed_id);
+      if (o.primary_sku_id) seenSkuLocal.add(o.primary_sku_id);
+      const ck = conceptKeyOf(o);
+      seenConceptLocal.add(ck);
+      if (reserveGlobal) {
+        usedGlobalTopSeeds.add(o.seed_id);
+        usedGlobalTopConcepts.add(ck);
+        if (o.primary_sku_id) usedGlobalTopPrimarySkus.add(o.primary_sku_id);
+      }
+    };
+
+    const pickByPred = (slotLabel, pred) => {
+      const first = scoredForBlogger.find((o) => canPickStrict(o, false) && pred(o))
+        || scoredForBlogger.find((o) => canPickStrict(o, true) && pred(o))
+        || scoredForBlogger.find((o) => canPickStrict(o, false))
+        || scoredForBlogger.find((o) => canPickStrict(o, true));
+      if (first) commitPick(first, slotLabel, true);
+    };
+
+    // Slot 1: Main evergreen / effective-keyword match / multi-SKU roundup / sweet spot
+    pickByPred('slot1_main_evergreen_or_roundup', (o) => (
+      (o.matched_effective_keywords || []).length > 0
+      || ['brand_full_line', 'category_roundup', 'huitun_sweet_spot', 'dual_sku_pk'].includes(o.source_kind)
+    ));
+    // Slot 2: Prioritize strong organic hotword trend clusters / boost windows (v45 >= 65) before action_method
+    const slot2Picked = scoredForBlogger.find((o) => canPickStrict(o, false) && ['hotword_trend_cluster', 'brand_boost_window'].includes(o.source_kind) && o.topic_score_v45.total >= 65)
+      || scoredForBlogger.find((o) => canPickStrict(o, false) && ['hotword_trend_cluster', 'brand_boost_window', 'action_method', 'category_roundup'].includes(o.source_kind))
+      || scoredForBlogger.find((o) => canPickStrict(o, true) && ['hotword_trend_cluster', 'brand_boost_window', 'action_method', 'category_roundup'].includes(o.source_kind))
+      || scoredForBlogger.find((o) => canPickStrict(o, false))
+      || scoredForBlogger.find((o) => canPickStrict(o, true));
+    if (slot2Picked) commitPick(slot2Picked, 'slot2_hotword_or_boost_window', true);
+    // Slot 3: Viral breakout / cross-source external / comment painpoint / full-line fallback
+    pickByPred('slot3_viral_or_cross_source', (o) => (
+      ['external_signal', 'viral_clone_7d', 'benchmark_real_comment', 'competitor_breakout', 'brand_full_line', 'hotword_trend_cluster'].includes(o.source_kind)
+    ));
+
+    // Fill slots 4..14 cleanly
     for (const item of scoredForBlogger) {
-      if (item.history_collision.collided) continue;
-      if (item.primary_sku_id && seenSku.has(item.primary_sku_id) && picked.length < 10) continue;
-      if (seenSeed.has(item.seed_id)) continue;
-      picked.push(item);
-      if (item.primary_sku_id) seenSku.add(item.primary_sku_id);
-      seenSeed.add(item.seed_id);
       if (picked.length >= 14) break;
+      if (seenSeedLocal.has(item.seed_id)) continue;
+      if (item.primary_sku_id && seenSkuLocal.has(item.primary_sku_id) && picked.length < 10) continue;
+      commitPick(item, null, false);
     }
+
+    // Record exact per-blogger selection ledger
+    for (let i = 0; i < picked.length; i++) {
+      const o = picked[i];
+      const ledger = seedLedgerMap.get(o.seed_id);
+      if (ledger) {
+        ledger.decisions_by_blogger[mem.blogger_id] = {
+          decision: i < 3 ? `selected_slot_${i + 1}` : `ranked_backup_${i + 1}`,
+          assigned_slot: o.assigned_slot || null,
+          score_v45: o.topic_score_v45.total,
+          vbs_v3: o.vbs_v3.total,
+          rank_score: o.personalized_rank_score,
+          why_selected: o.why_selected,
+          soft_warnings: o.soft_warnings,
+        };
+      }
+    }
+    for (const o of scoredForBlogger) {
+      if (seenSeedLocal.has(o.seed_id)) continue;
+      const ledger = seedLedgerMap.get(o.seed_id);
+      if (ledger && !ledger.decisions_by_blogger[mem.blogger_id]) {
+        ledger.decisions_by_blogger[mem.blogger_id] = {
+          decision: 'candidate_not_top14',
+          score_v45: o.topic_score_v45.total,
+          rank_score: o.personalized_rank_score,
+          reasons: [o.topic_score_v45.cold_single_sku_penalty > 0 ? 'outscored_cold_single_sku' : 'outscored_by_slot_quota_or_higher_rank'],
+        };
+      }
+    }
+
+    const fmtSummary = (o) => ({
+      seed_id: o.seed_id,
+      assigned_slot: o.assigned_slot || null,
+      source_kind: o.source_kind,
+      query: o.query,
+      label: o.label,
+      primary_sku_name: o.primary_sku_name,
+      secondary_skus: (o.candidate_secondary_skus || []).map((s) => s.name),
+      sku_count: o.sku_count,
+      score_v45: o.topic_score_v45,
+      vbs_v3: o.vbs_v3.total,
+      rank_score: o.personalized_rank_score,
+      why_selected: o.why_selected,
+      soft_warnings: o.soft_warnings,
+      evidence_refs: o.evidence_refs,
+      benchmark_refs: (o.benchmark_refs || []).map((br) => ({ ev_id: br.ev_id, title: br.title, ref_relation: br.ref_relation, likes: br.likes, slr: br.slr })),
+    });
+
+    perBloggerDecisions[mem.blogger_id] = {
+      blogger_name: mem.name,
+      track_id: mem.track_id || null,
+      total_clean_candidates: scoredForBlogger.length,
+      total_gray_zone_blocked: bloggerGrayReview.length,
+      selected_top3: picked.slice(0, 3).map(fmtSummary),
+      runner_ups_4_to_6: picked.slice(3, 6).map(fmtSummary),
+      gray_zone_blocked_samples: bloggerGrayReview.slice(0, 5).map(fmtSummary),
+    };
 
     perBlogger[mem.blogger_id] = {
       blogger_id: mem.blogger_id,
@@ -960,13 +1663,14 @@ export function buildOpportunityPack({
       archived_notes: mem.notes.length,
       ad_risk_summary: {
         clean: picked.filter((o) => o.ad_risk_level === 'clean').length,
-        gray_zone: picked.filter((o) => o.ad_risk_level === 'gray_zone').length,
+        gray_zone_blocked_from_top3: bloggerGrayReview.length,
       },
       slot_role_summary: {
         positioning_anchor: picked.filter((o) => o.topic_slot_role === 'positioning_anchor').length,
         wild_viral_breakout: picked.filter((o) => o.topic_slot_role === 'wild_viral_breakout').length,
         commercial_shell_borrow: picked.filter((o) => o.topic_slot_role === 'commercial_shell_borrow').length,
       },
+      gray_zone_review: bloggerGrayReview.slice(0, 10),
       top_opportunities: picked,
     };
   }
@@ -995,15 +1699,32 @@ export function buildOpportunityPack({
     };
   }
 
+  const selectionTrace = buildSelectionTracePayload({
+    date,
+    engineVersion: 'fuxi-v4.5',
+    hotwordReport,
+    brandPulse,
+    signalHub,
+    rawSeedCount: rawSeeds.length,
+    rejectedSeeds,
+    grayZoneQueue,
+    perBloggerDecisions,
+    seedLedger: [...seedLedgerMap.values()],
+    rollingBenchMeta,
+  });
+
   return {
     generatedAt: new Date().toISOString(),
+    engineVersion: 'fuxi-v4.5',
     date,
     totalSeedsGenerated: seeds.length,
     filteredHardAdCount: rejectedSeeds.length,
     rejectedHardAdSeeds: rejectedSeeds,
+    grayZoneReviewQueue: grayZoneQueue,
     adRiskStats: {
       cleanSeeds: seeds.filter((s) => s.ad_risk_level === 'clean').length,
       grayZoneSeeds: seeds.filter((s) => s.ad_risk_level === 'gray_zone').length,
+      grayZoneBlockedFromTop3: grayZoneQueue.length,
       hardAdRejectedSeeds: rejectedSeeds.length,
     },
     bucketStats: {
@@ -1016,6 +1737,22 @@ export function buildOpportunityPack({
       acc[s.source_kind] = (acc[s.source_kind] || 0) + 1;
       return acc;
     }, {}),
+    hotwordClusters: {
+      totalRaw: hotwordReport.totalRaw,
+      totalDropped: hotwordReport.totalDropped,
+      clusters: hotwordReport.clusters,
+      droppedNoise: hotwordReport.droppedNoise,
+    },
+    brandPulse,
+    signalHub: {
+      date: signalHub.date,
+      loadedExternalSources: signalHub.loadedExternalSources,
+      layerCounts: signalHub.layerCounts,
+      totalSignals: signalHub.totalSignals,
+      crossSourceConcepts: signalHub.crossSourceConcepts,
+      crossSourceBrands: signalHub.crossSourceBrands,
+    },
+    selectionTrace,
     perTrackPool,
     perTrackAssignmentPlan,
     dynamicKeywordPlan: resolvedDynamicPlan,

@@ -61,6 +61,32 @@ function parseFlags(argv) {
   return flags;
 }
 
+function loadRollingPriorBenchmarks(fuxiRoot, currentDate, windowDays = 7) {
+  const inboxRoot = path.join(fuxiRoot, 'data/inbox');
+  if (!fs.existsSync(inboxRoot)) return [];
+  const curMs = Date.parse(currentDate);
+  const dirs = fs.readdirSync(inboxRoot)
+    .filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d) && d < currentDate)
+    .filter((d) => {
+      const ms = Date.parse(d);
+      return Number.isFinite(curMs) && Number.isFinite(ms) ? ((curMs - ms) / 86400000 <= windowDays) : true;
+    })
+    .sort()
+    .reverse();
+  const out = [];
+  const seen = new Set();
+  for (const d of dirs) {
+    const cs = readJson(path.join(inboxRoot, d, 'cleaned-signals.json'), null);
+    for (const b of cs?.benchmarks || []) {
+      const key = b.note_id || b.note_url || b.title;
+      if (!key || seen.has(key)) continue;
+      seen.add(key);
+      out.push({ ...b, date: b.date || d });
+    }
+  }
+  return out;
+}
+
 const [cmd, ...rest] = process.argv.slice(2);
 const flags = parseFlags(rest);
 const date = String(flags.date || '2026-12-25');
@@ -148,6 +174,7 @@ async function main() {
             date,
             decisionsPath: flags.decisions ? String(flags.decisions) : null,
           });
+      const rollingBenchmarks = loadRollingPriorBenchmarks(FUXI_ROOT, date, 7);
       const oppPack = buildOpportunityPack({
         cleanedSignals,
         bloggerMemories,
@@ -158,17 +185,34 @@ async function main() {
         date,
         sharedSnapshot,
         strictTrackPool: Boolean(flags['strict-track']),
+        rollingBenchmarks,
+        fuxiRoot: FUXI_ROOT,
         topicDecisions,
       });
       writeJson(path.join(runsDir, 'opportunity-pack.json'), oppPack);
       if (oppPack.dynamicKeywordPlan) {
         writeJson(path.join(runsDir, 'dynamic-keywords-proposal.json'), oppPack.dynamicKeywordPlan);
       }
+      if (oppPack.hotwordClusters) {
+        writeJson(path.join(runsDir, 'hotword-clusters.json'), oppPack.hotwordClusters);
+      }
+      if (oppPack.brandPulse) {
+        writeJson(path.join(runsDir, 'brand-pulse.json'), oppPack.brandPulse);
+      }
+      if (oppPack.signalHub) {
+        writeJson(path.join(runsDir, 'topic-signals.json'), oppPack.signalHub);
+      }
+      if (oppPack.selectionTrace) {
+        writeJson(path.join(runsDir, 'selection-trace.json'), oppPack.selectionTrace);
+      }
 
-      console.log('=== PLAN POOL & VBS v3.0 (唯爆论) VALIDATION COMPLETE ===');
+      console.log('=== PLAN POOL & v4.5 TRAFFIC-MOMENTUM + VBS v3.0 VALIDATION COMPLETE ===');
       console.log('Seeds:', oppPack.totalSeedsGenerated, JSON.stringify(oppPack.seedsByKind));
       console.log('Buckets:', JSON.stringify(oppPack.bucketStats));
       console.log('Ad/Fraud stats:', JSON.stringify(oppPack.adRiskStats));
+      if (oppPack.selectionTrace?.summary) {
+        console.log('v4.5 Trace Summary:', JSON.stringify(oppPack.selectionTrace.summary));
+      }
       console.log('Sponsor radar brands:', (oppPack.sponsorBudgetRadar || []).length);
       console.log('Track pools:', Object.keys(oppPack.perTrackPool || {}).join(', '));
       for (const [k, s] of Object.entries(validation.sets)) {
@@ -212,6 +256,7 @@ async function main() {
         const b50 = readJson(path.join(FUXI_ROOT, 'verticals/skincare-image-text/baseline/bloggers-50.json'));
         const weights = loadOrInitWeights({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG });
         const weightsV3 = loadOrInitWeightsV3({ fuxiRoot: FUXI_ROOT, verticalConfig: VERTICAL_CONFIG });
+        const rollingBenchmarks = loadRollingPriorBenchmarks(FUXI_ROOT, date, 7);
         opportunityPack = buildOpportunityPack({
           cleanedSignals,
           bloggerMemories,
@@ -222,11 +267,25 @@ async function main() {
           date,
           sharedSnapshot,
           strictTrackPool: Boolean(flags['strict-track']),
+          rollingBenchmarks,
+          fuxiRoot: FUXI_ROOT,
           topicDecisions,
         });
         writeJson(packOutPath, opportunityPack);
         if (opportunityPack.dynamicKeywordPlan && !flags['pack-out']) {
           writeJson(path.join(runsDir, 'dynamic-keywords-proposal.json'), opportunityPack.dynamicKeywordPlan);
+        }
+        if (opportunityPack.hotwordClusters && !flags['pack-out']) {
+          writeJson(path.join(runsDir, 'hotword-clusters.json'), opportunityPack.hotwordClusters);
+        }
+        if (opportunityPack.brandPulse && !flags['pack-out']) {
+          writeJson(path.join(runsDir, 'brand-pulse.json'), opportunityPack.brandPulse);
+        }
+        if (opportunityPack.signalHub && !flags['pack-out']) {
+          writeJson(path.join(runsDir, 'topic-signals.json'), opportunityPack.signalHub);
+        }
+        if (opportunityPack.selectionTrace && !flags['pack-out']) {
+          writeJson(path.join(runsDir, 'selection-trace.json'), opportunityPack.selectionTrace);
         }
       }
 
@@ -318,6 +377,7 @@ async function main() {
           verticalConfig: VERTICAL_CONFIG,
           dynamicKeywordPlan: opportunityPack?.dynamicKeywordPlan || readJson(path.join(runsDir, 'dynamic-keywords-proposal.json'), null),
           sponsorBudgetRadar: opportunityPack?.sponsorBudgetRadar || cleanedSignals?.sponsorBudgetRadar || [],
+          selectionTrace: opportunityPack?.selectionTrace || readJson(path.join(runsDir, 'selection-trace.json'), null),
         });
         console.log('=== OUTBOX RENDERED ===', rendered.outDir);
       }
@@ -388,6 +448,7 @@ async function main() {
         verticalConfig: VERTICAL_CONFIG,
         dynamicKeywordPlan: readJson(path.join(runsDirVal, 'dynamic-keywords-proposal.json'), null),
         sponsorBudgetRadar: cleanedSignals?.sponsorBudgetRadar || [],
+        selectionTrace: readJson(path.join(runsDirVal, 'selection-trace.json'), null),
       });
       console.log('=== OUTBOX RENDERED ===', rendered.outDir);
       console.log('=== MATRIX XLSX ===', rendered.xlsxPath);

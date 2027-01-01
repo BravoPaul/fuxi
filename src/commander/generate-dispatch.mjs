@@ -3,6 +3,7 @@ import path from 'node:path';
 import { writeCsv, writeJson } from '../lib/csv.mjs';
 import { isOnCooldown } from '../harvester/runtime.mjs';
 import { buildDynamicKeywordPlan } from '../engine/dynamic-keyword-engine.mjs';
+import { buildHotwordClusters } from '../engine/hotword-cluster.mjs';
 
 const DUAL_WORD_PROBE_BANK = [
   // B1 成分/酸油/配方（成分党馒馒子）
@@ -11,11 +12,11 @@ const DUAL_WORD_PROBE_BANK = [
   '杏仁酸刷酸脱皮', '壬二酸爆痘耐受', 'A醇和酸怎么叠', 'VC精华氧化发黄', '依克多因修护精华', '蓝铜胜肽搭配禁忌',
   // B4 干皮/敏皮/油霜实测（可可爱护肤、梨的护肤日常）
   '干皮秋冬用油', '脂皮面霜推荐', '智妍面霜用法', '小棕瓶干皮实测', '源力2.0和3.0', '娇韵诗双萃混油',
-  '林清轩山茶花油', '海蓝之谜经典vsSoft', '可复美敷料怎么选', '敷尔佳白膜改版', '玉泽红白罐区别', '珂润面霜闷痘',
+  '林清轩山茶花油', '海蓝之谜经典vsSoft', '可复美敷料怎么选', '敷尔佳白膜改版', '适乐肤全线怎么选', '珂润面霜闷痘',
   '薇诺娜特护霜新版', '干敏皮精简护肤', '玫瑰痤疮护肤避雷', '秋冬卡粉用什么油', '雅顿金胶粉胶区别', '至本面霜油敏皮',
   // B3 热门单品/版本争议/快问快答（静静、陆恒）
   '双抗3.0和4代', '小黑瓶超修搓泥', '科颜氏白泥一代二代', 'Mistine泰版国版', '海蓝之谜精萃水改版', 'DUO+M和旧版区别',
-  '安热沙假货怎么辨', '珀莱雅早C晚A套组', '逐本卸妆油乳化', '适乐肤C乳大白罐', '丝塔芙大白罐变稀', '露得清A醇爆皮',
+  '安热沙假货怎么辨', '珀莱雅早C晚A套组', '以油养肤精华油对比', '适乐肤C乳大白罐', '丝塔芙大白罐变稀', '露得清A醇爆皮',
   '珀莱雅红宝石3.0', '欧莱雅小蜜罐显黄', 'OLAY超红瓶搓泥', 'HBN发光水避雷', '理肤泉B5厚敷闷痘', '达尔肤杏仁酸浓度',
   // 换季/爆品/品类扩张双词
   '面部精油闷闭口', '收毛孔去闭口', '去黑头闭口溶解剂', '熬夜黄气急救精华', '油痘肌精简护肤', '敏感肌防晒不闷痘',
@@ -165,8 +166,9 @@ export function generateDispatch({
       if (k && !seenDyn.has(k)) { seenDyn.add(k); dynamicSeedWords.push(k); }
     }
   }
-  for (const hw of (cleanedSignals?.hotwords || []).filter((h) => !h.broad_category_root).slice(0, 12)) {
-    const k = String(hw.keyword || '').trim();
+  const clusterReport = buildHotwordClusters(cleanedSignals?.hotwords || [], { maxClusters: 24 });
+  for (const hc of clusterReport.clusters.slice(0, 18)) {
+    const k = String(hc.query_hint || hc.canonical_keyword || '').trim();
     if (k && k.length >= 3 && !seenDyn.has(k)) { seenDyn.add(k); dynamicSeedWords.push(k); }
   }
   const rotatedProbes = rotateArray(DUAL_WORD_PROBE_BANK, dateSeedOffset(dispatchDate));

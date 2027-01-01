@@ -24,6 +24,7 @@ export async function renderOutbox({
   verticalConfig,
   dynamicKeywordPlan = null,
   sponsorBudgetRadar = [],
+  selectionTrace = null,
 }) {
   const outDir = outDirOverride ? path.resolve(outDirOverride) : path.join(fuxiRoot, 'outbox', date);
   const bloggersOutDir = path.join(outDir, 'bloggers');
@@ -35,7 +36,7 @@ export async function renderOutbox({
     schema_version: '3.0',
     generatedAt: new Date().toISOString(),
     date,
-    engineVersion: 'fuxi-v3.0 / VBS-v3.0',
+    engineVersion: 'fuxi-v4.5 / VBS-v3.0',
     vertical: verticalConfig.vertical,
     format: verticalConfig.format,
     commercialMode: 'organic_only',
@@ -48,6 +49,9 @@ export async function renderOutbox({
   writeJson(path.join(outDir, 'qa-gate-report.json'), qaReport);
   if (dynamicKeywordPlan) {
     writeJson(path.join(outDir, 'dynamic-keywords-proposal.json'), dynamicKeywordPlan);
+  }
+  if (selectionTrace) {
+    writeJson(path.join(outDir, 'selection-trace.json'), selectionTrace);
   }
 
   const csvCols = [
