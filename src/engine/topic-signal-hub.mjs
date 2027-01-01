@@ -3,11 +3,10 @@
  *
  * Normalizes signals from Fuxi (Huitun) AND optional external open-source layers
  * dropped under `data/signals/<date>/` or `data/signals/latest/`:
- *   - last30days-youtube.json  (overseas derm/pro videos + comment hooks)
- *   - we-mp-rss.json           (domestic derm/formulator/NMPA articles)
+ *   - last30days-youtube.json  (evergreen proven hits + overseas derm/pro videos)
  *   - trendradar-events.json   (breaking regulatory/safety/myth-bust events)
  *   - inci-lens-cards.json     (local INCI compatibility/comedogenic/regulatory cards)
- *   - xhs-spotcheck.json       (low-frequency XHS MCP spot check comments)
+ *   - xhs-spotcheck.json       (low-frequency XHS MCP evergreen hits & spot check comments)
  *   - manual-seed-refs.json    (operator-fed viral reference notes to clone)
  *
  * Computes cross-source resonance across ALL loaded layers.
@@ -21,7 +20,6 @@ import { extractCanonicalBrandsFromText } from './brand-pulse.mjs';
 
 const EXTERNAL_SOURCE_FILES = [
   { file: 'last30days-youtube.json', source_layer: 'last30days_youtube', signal_type: 'overseas_early_trend' },
-  { file: 'we-mp-rss.json', source_layer: 'we_mp_rss', signal_type: 'specialist_article' },
   { file: 'trendradar-events.json', source_layer: 'trendradar_event', signal_type: 'breaking_event' },
   { file: 'inci-lens-cards.json', source_layer: 'inci_lens', signal_type: 'ingredient_fact_card' },
   { file: 'xhs-spotcheck.json', source_layer: 'xhs_mcp_spotcheck', signal_type: 'live_comment_check' },

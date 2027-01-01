@@ -433,6 +433,10 @@ case "${CMD}" in
       if [[ "${URGENT_RC}" != "0" ]]; then
         echo "[fuxi-ops] WARNING: catalog-urgent-enrich exited rc=${URGENT_RC}; continuing ingest" >&2
       fi
+      if [[ -f "${FUXI_ROOT}/scripts/fetch-breaking-skincare.mjs" ]]; then
+        echo "[fuxi-ops] Running login-free breaking skincare radar for ${TARGET_DATE}"
+        node "${FUXI_ROOT}/scripts/fetch-breaking-skincare.mjs" --date "${TARGET_DATE}" || echo "[fuxi-ops] WARNING: fetch-breaking-skincare skipped" >&2
+      fi
     fi
     INGEST_RC=0
     if [[ -d "${RAW_DIR}" ]] && [[ -n "$(ls -A "${RAW_DIR}" 2>/dev/null || true)" ]]; then

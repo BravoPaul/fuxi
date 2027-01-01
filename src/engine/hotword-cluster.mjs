@@ -8,6 +8,8 @@
  *   - Every raw hotword has an explicit provenance decision (`kept` / `merged` / `dropped`).
  */
 
+import fs from 'node:fs';
+import path from 'node:path';
 import { normalizeZhText } from '../lib/text-similarity.mjs';
 import {
   canonicalizeBrand,
@@ -15,24 +17,38 @@ import {
   inferMechanismDomains,
 } from '../catalog/skincare-taxonomy.mjs';
 
-const TRUNCATION_REPAIR_MAP = [
-  { match: /^老面$/, canonical: '抗老面霜', note: '截断词修复：抗老面霜→老面' },
-  { match: /^皮肤粗糙暗$/, canonical: '皮肤粗糙暗沉', note: '截断词修复：皮肤粗糙暗沉→皮肤粗糙暗' },
-  { match: /^修护面$/, canonical: '修护面霜', note: '截断词修复：修护面霜→修护面' },
-  { match: /^hb$/i, canonical: 'HBN', note: '分词截断修复：HBN→HB' },
-  { match: /^pdr$/i, canonical: 'PDRN', note: '分词截断修复：PDRN→PDR' },
-  { match: /^anu$/i, canonical: 'ANUA', note: '分词截断修复：ANUA→ANU' },
-  { match: /^farm$/i, canonical: 'Farmacy', note: '分词截断修复：Farmacy→farm' },
-  { match: /^howto发现小众好$/i, canonical: 'howto发现小众好物', note: '截断词修复' },
-  { match: /^去黄提$/, canonical: '去黄提亮', note: '截断词修复：去黄提亮→去黄提' },
-  { match: /^护肤好$/, canonical: '护肤好物', note: '截断词修复：护肤好物→护肤好' },
-];
+const DICT_PATH = path.resolve(
+  path.dirname(new URL(import.meta.url).pathname),
+  '../../verticals/skincare-image-text/dictionaries/hotword-rules.json'
+);
 
-const RE_FRAGMENT_OR_NOISE = /^(na|ry|theo|john|jeff|young|old|to护肤|but护肤|or精华|be洗面奶|be水乳|beauty|old|老去|别怪我说实话|好用的|我的变美|素颜好|var|howto|howto护肤|变美|变美小|变美小技巧|变美干货|逆袭变美|冷门|鲜活|清晰|细腻|晚间|面部|脸部|皮肤管理|护肤品|护肤分享|护肤日常|个护选购经验|当代年轻人的手|同款美貌|严冬越狠年轻要稳|与时光共续神话|让肌肤记住田园鲜活|惊喜盒子|柠檬水|茶花|田栩宁|李佳|李佳琦|李佳琦直播间|佳琦直播间|天猫双|天猫双11|天猫双十一攻略|185大帅哥|万物皆可淘|高端局|互联网的意义|拉宏徒步计划|和nana一起好好生活|狮心向光一往无前|特价全能猫|拿货|倒计时礼盒|自来水分享|双11|双十一|双12|618)$/i;
+function loadHotwordRulesDict() {
+  try {
+    if (fs.existsSync(DICT_PATH)) {
+      return JSON.parse(fs.readFileSync(DICT_PATH, 'utf8'));
+    }
+  } catch {
+    // fallback to defaults below
+  }
+  return null;
+}
 
-const RE_PROMO_OR_SPOKESPERSON = /代言人|全球代言|新年礼盒|礼盒|套盒|直播间|抽奖|宠粉|田栩宁|李佳琦|天猫双|惊喜盒子|倒计时|免单|送正装|福利/;
-const RE_VIDEO_ONLY_FORMAT = /\basmr\b|开箱视频|沉浸式声音|助眠声|bgm|转场/i;
-const RE_GENERIC_SINGLE_ROOT = /^(护肤|精华|面霜|洁面|洗面奶|卸妆|防晒|面膜|眼霜|水乳|乳液|干皮|油皮|敏肌|敏感|痘痘|肌肤|养肤|修护|美白|抗老|保湿|补水|去黄|暗沉|紧致|粗糙|闭口|黑头|毛孔|唇膏|嘴唇|手部|护手|护手霜|身体乳|国货|平价护肤|贵妇|熟龄|熟龄肌|初老|b5|胜肽|胶原|燕窝酸|油敷)$/i;
+const _HOTWORD_DICT = loadHotwordRulesDict();
+
+const TRUNCATION_REPAIR_MAP = (_HOTWORD_DICT?.truncation_repair_map || []).map((r) => ({
+  match: new RegExp(r.pattern, r.flags || ''),
+  canonical: r.canonical,
+  note: r.note || '截断词修复',
+}));
+
+const _escapeRe = (s) => String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const RE_FRAGMENT_OR_NOISE = _HOTWORD_DICT?.fragment_noise_terms?.length
+  ? new RegExp(`^(${_HOTWORD_DICT.fragment_noise_terms.map(_escapeRe).join('|')})$`, 'i')
+  : /^(双11|双十一|双12|618)$/i;
+
+const RE_PROMO_OR_SPOKESPERSON = new RegExp(_HOTWORD_DICT?.promo_spokesperson_pattern || '代言人|礼盒|套盒|直播间|抽奖|宠粉|免单');
+const RE_VIDEO_ONLY_FORMAT = new RegExp(_HOTWORD_DICT?.video_only_pattern || '\\basmr\\b|开箱视频|助眠声|bgm|转场', 'i');
+const RE_GENERIC_SINGLE_ROOT = new RegExp(_HOTWORD_DICT?.generic_single_root_pattern || '^(护肤|精华|面霜)$', 'i');
 
 // Ordered concept cluster rules (specific before general)
 const CLUSTER_RULES = [
@@ -520,6 +536,12 @@ export function buildHotwordClusters(hotwords = [], { minSkincareShare = 25, max
 
   clusters.sort((a, b) => b.cluster_score - a.cluster_score || b.max_heat - a.max_heat);
 
+  // Track short unmapped/unclustered non-rule hotwords for periodic dictionary review
+  const unmappedFragments = normalizedHotwords
+    .filter((h) => h.cluster_id && String(h.cluster_id).startsWith('hc_dyn_') && String(h.repaired_keyword || '').length <= 6 && !h.repair_note)
+    .map((h) => ({ raw_keyword: h.raw_keyword, heat_value: h.heat_value, heat_delta_pct: h.heat_delta_pct, ev_id: h.ev_id }))
+    .slice(0, 30);
+
   return {
     totalRaw: (hotwords || []).length,
     totalKeptNormalized: normalizedHotwords.length,
@@ -527,6 +549,7 @@ export function buildHotwordClusters(hotwords = [], { minSkincareShare = 25, max
     clusters: clusters.slice(0, maxClusters),
     allClustersCount: clusters.length,
     droppedNoise,
+    unmappedFragments,
     normalizedHotwords,
   };
 }

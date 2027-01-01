@@ -33,6 +33,8 @@ import {
   CATALOG_PATHS,
 } from '../src/catalog/catalog-store.mjs';
 import { projectEligibleTopicPool } from '../src/catalog/lifecycle-engine.mjs';
+import { loadAngleBank } from '../src/catalog/angle-bank.mjs';
+import { loadExternalSignals } from '../src/engine/topic-signal-hub.mjs';
 import { runCatalogRepair, runScoutLoop, runUrgentEnrich } from '../src/catalog/scout-daemon.mjs';
 import { formatShanghaiDate } from '../src/harvester/huitun-api-client.mjs';
 import { writeCsv } from '../src/lib/csv.mjs';
@@ -178,6 +180,8 @@ async function main() {
       const conceptCooldown = flags['no-t1-cooldown']
         ? null
         : loadConceptCooldown({ fuxiRoot: FUXI_ROOT, date, windowDays: 3, queryAliases: VERTICAL_CONFIG.queryAliases });
+      const allowSkip = Boolean(flags['allow-skip']);
+      const minQualityScore = flags['min-quality-score'] !== undefined ? Number(flags['min-quality-score']) : 60;
       const oppPack = buildOpportunityPack({
         cleanedSignals,
         bloggerMemories,
@@ -192,6 +196,8 @@ async function main() {
         conceptCooldown,
         fuxiRoot: FUXI_ROOT,
         topicDecisions,
+        allowSkip,
+        minQualityScore,
       });
       writeJson(path.join(runsDir, 'opportunity-pack.json'), oppPack);
       if (oppPack.dynamicKeywordPlan) {
@@ -206,16 +212,20 @@ async function main() {
       if (oppPack.signalHub) {
         writeJson(path.join(runsDir, 'topic-signals.json'), oppPack.signalHub);
       }
+      if (oppPack.dryGoodsGaps) {
+        writeJson(path.join(runsDir, 'dry-goods-gaps.json'), oppPack.dryGoodsGaps);
+      }
       if (oppPack.selectionTrace) {
         writeJson(path.join(runsDir, 'selection-trace.json'), oppPack.selectionTrace);
       }
 
-      console.log('=== PLAN POOL & v4.5 TRAFFIC-MOMENTUM + VBS v3.0 VALIDATION COMPLETE ===');
+      console.log('=== PLAN POOL & v5.0 DRY-GOODS + TRAFFIC-MOMENTUM + VBS v3.0 COMPLETE ===');
       console.log('Seeds:', oppPack.totalSeedsGenerated, JSON.stringify(oppPack.seedsByKind));
       console.log('Buckets:', JSON.stringify(oppPack.bucketStats));
       console.log('Ad/Fraud stats:', JSON.stringify(oppPack.adRiskStats));
+      console.log(`v5.0 Assets: angleBank=${oppPack.angleBankLoadedCount}, inciIndex=${oppPack.inciIndexLoaded}, gaps=${oppPack.dryGoodsGaps?.gaps?.length || 0}, allowSkip=${allowSkip}, minScore=${minQualityScore}`);
       if (oppPack.selectionTrace?.summary) {
-        console.log('v4.5 Trace Summary:', JSON.stringify(oppPack.selectionTrace.summary));
+        console.log('v5.0 Trace Summary:', JSON.stringify(oppPack.selectionTrace.summary));
       }
       console.log('Sponsor radar brands:', (oppPack.sponsorBudgetRadar || []).length);
       console.log('Track pools:', Object.keys(oppPack.perTrackPool || {}).join(', '));
@@ -322,14 +332,22 @@ async function main() {
       if (Object.keys(fallbackApiConfig).length) fallbackApiConfigs.push(fallbackApiConfig);
       if (Object.keys(fallback2ApiConfig).length) fallbackApiConfigs.push(fallback2ApiConfig);
 
+      const allowSkipSynth = Boolean(flags['allow-skip']);
+      const extLoadedSynth = loadExternalSignals({ fuxiRoot: FUXI_ROOT, date });
+      const angleBankSynth = loadAngleBank(FUXI_ROOT, { onlyVerified: true });
+      const enrichedSignalsSynth = {
+        ...cleanedSignals,
+        externalSignals: extLoadedSynth.signals || [],
+        angleRecords: angleBankSynth.records || [],
+      };
       const synthRes = await synthesizeWithLlm({
         opportunityPack,
         bloggerMemories,
-        cleanedSignals,
+        cleanedSignals: enrichedSignalsSynth,
         verticalConfig: VERTICAL_CONFIG,
         date,
         mode: flags.mode ? String(flags.mode) : 'auto',
-        minPerBlogger: flags.perBlogger ? Number(flags.perBlogger) : 3,
+        minPerBlogger: allowSkipSynth ? 0 : (flags.perBlogger ? Number(flags.perBlogger) : 3),
         requireStage0Fields: true,
         apiConfig,
         fallbackApiConfigs: fallbackApiConfigs.length ? fallbackApiConfigs : null,
@@ -348,12 +366,15 @@ async function main() {
         : path.join(runsDir, 'topics-briefs.json');
       writeJson(outBriefsPath, {
         schema_version: '3.0',
+        engine_version: 'fuxi-v5.0',
         generatedAt: new Date().toISOString(),
         date,
         mode: synthRes.mode,
         attempts: synthRes.attempts,
         autoRepaired: synthRes.autoRepaired,
         qaPassed: synthRes.report.allPassed,
+        allowSkip: allowSkipSynth,
+        allSkipped: Boolean(allowSkipSynth && synthRes.report.allPassed && synthRes.briefs.length === 0),
         llmMeta: synthRes.llmMeta || null,
         briefs: synthRes.briefs,
       });
@@ -422,12 +443,20 @@ async function main() {
             date,
             decisionsPath: flags.decisions ? String(flags.decisions) : null,
           });
+      const allowSkipVal = Boolean(flags['allow-skip'] || raw.allowSkip);
+      const extLoadedVal = loadExternalSignals({ fuxiRoot: FUXI_ROOT, date });
+      const angleBankVal = loadAngleBank(FUXI_ROOT, { onlyVerified: true });
       const qaReport = validateBriefs({
         briefs,
         bloggerMemories,
-        cleanedSignals,
+        cleanedSignals: {
+          ...cleanedSignals,
+          externalSignals: extLoadedVal.signals || [],
+          angleRecords: angleBankVal.records || [],
+        },
         verticalConfig: VERTICAL_CONFIG,
         date,
+        allowSkip: allowSkipVal,
         requireStage0Fields: Boolean(flags.stage0),
         allowLegacyV2: Boolean(flags['allow-legacy-v2']),
         topicDecisions,

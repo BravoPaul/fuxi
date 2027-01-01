@@ -8,81 +8,35 @@
  *   - Canonicalizes brand aliases (e.g., `L'OREAL欧莱雅` + `欧莱雅中国` -> `欧莱雅`).
  */
 
-import { round } from '../lib/stats.mjs';
+import fs from 'node:fs';
+import path from 'node:path';
+import { median, round } from '../lib/stats.mjs';
 import { normalizeZhText } from '../lib/text-similarity.mjs';
 import { canonicalizeBrand, findBrandFloor, inferCategoryFromText } from '../catalog/skincare-taxonomy.mjs';
 
-const BRAND_ALIAS_RULES = [
-  [/l'?oreal|欧莱雅中国|欧莱雅/i, '欧莱雅'],
-  [/estee\s*lauder|雅诗兰黛/i, '雅诗兰黛'],
-  [/lancome|兰蔻/i, '兰蔻'],
-  [/helena|\bhr\b|赫莲娜/i, 'HR赫莲娜'],
-  [/la\s*mer|海蓝之谜/i, '海蓝之谜'],
-  [/sk-?ii|sk2/i, 'SK-II'],
-  [/cpb|肌肤之钥/i, 'CPB'],
-  [/clarins|娇韵诗/i, '娇韵诗'],
-  [/guerlain|娇兰/i, '娇兰'],
-  [/sisley|希思黎/i, '希思黎'],
-  [/skinceuticals|修丽可/i, '修丽可'],
-  [/shiseido|资生堂/i, '资生堂'],
-  [/kiehl|科颜氏/i, '科颜氏'],
-  [/la\s*roche|lrp|理肤泉/i, '理肤泉'],
-  [/cerave|适乐肤/i, '适乐肤'],
-  [/cetaphil|丝塔芙/i, '丝塔芙'],
-  [/olay|玉兰油/i, 'OLAY'],
-  [/proya|珀莱雅/i, '珀莱雅'],
-  [/winona|薇诺娜/i, '薇诺娜'],
-  [/curel|珂润/i, '珂润'],
-  [/comfy|可复美/i, '可复美'],
-  [/fuerjia|敷尔佳/i, '敷尔佳'],
-  [/dr\.?\s*yu|玉泽/i, '玉泽'],
-  [/freeplus|芙丽芳丝/i, '芙丽芳丝'],
-  [/zhuben|逐本/i, '逐本'],
-  [/zhiben|至本/i, '至本'],
-  [/dr\.?\s*wu|达尔肤/i, 'DR.WU达尔肤'],
-  [/the\s*ordinary|\bto(?=\s*(?:护肤|精华|烟酰胺|甘醇酸|水杨酸|壬二酸|熊果苷|血面膜|b5|咖啡因))/i, 'The Ordinary'],
-  [/john\s*jeff/i, 'John Jeff'],
-  [/elizabeth\s*arden|雅顿/i, '伊丽莎白雅顿'],
-  [/fresh|馥蕾诗/i, 'fresh'],
-  [/farmacy|法沫溪/i, 'Farmacy'],
-  [/ysl|圣罗兰/i, 'YSL'],
-  [/linqingxuan|林清轩/i, '林清轩'],
-  [/osm|欧诗漫/i, '欧诗漫'],
-  [/uniskin|优时颜/i, '优时颜'],
-  [/anessa|安热沙/i, '安热沙'],
-  [/mistine|蜜丝婷/i, 'Mistine'],
-  [/neutrogena|露得清/i, '露得清'],
-  [/hbn/i, 'HBN'],
-  [/anua/i, 'ANUA'],
-  [/decorte|黛珂/i, '黛珂'],
-  [/pechoin|百雀羚/i, '百雀羚'],
-  [/kans|韩束/i, '韩束'],
-  [/上海贝峰/, '上海贝峰'],
-  [/dermafix/i, 'DERMAFIX'],
-  [/pharmology|法茉岚/i, 'PHARMOLOGY法茉岚'],
-  [/hfp|homefacialpro/i, 'HFP'],
-  [/paula|宝拉珍选/i, '宝拉珍选'],
-  [/broda|博乐达/i, '博乐达'],
-  [/origins|悦木之源/i, '悦木之源'],
-  [/bioderma|贝德玛/i, '贝德玛'],
-  [/vaseline|凡士林/i, '凡士林'],
-  [/uface|优斐斯/i, '优斐斯'],
-];
+const BRAND_DICT_PATH = path.resolve(
+  path.dirname(new URL(import.meta.url).pathname),
+  '../../verticals/skincare-image-text/dictionaries/brand-aliases.json'
+);
 
-const BIG_EVERGREEN_BRANDS = new Set([
-  '雅诗兰黛', '兰蔻', 'HR赫莲娜', '海蓝之谜', 'SK-II', 'CPB', '娇韵诗', '娇兰', '希思黎',
-  '修丽可', '资生堂', '科颜氏', '欧莱雅', 'OLAY', '适乐肤', '理肤泉', '珀莱雅',
-  '伊丽莎白雅顿', 'YSL', 'fresh', '黛珂', '薇诺娜', '可复美', '安热沙',
-]);
+function loadBrandAliasesDict() {
+  try {
+    if (fs.existsSync(BRAND_DICT_PATH)) {
+      return JSON.parse(fs.readFileSync(BRAND_DICT_PATH, 'utf8'));
+    }
+  } catch {
+    // fallback defaults below
+  }
+  return null;
+}
 
-const MID_MAINSTREAM_BRANDS = new Set([
-  '丝塔芙', '珂润', '敷尔佳', 'DR.WU达尔肤', 'The Ordinary', 'John Jeff', '林清轩',
-  '欧诗漫', '优时颜', '露得清', 'HBN', 'ANUA', '百雀羚', '韩束', 'HFP', '宝拉珍选',
-  '博乐达', '悦木之源', '贝德玛', '凡士林', '优斐斯', '至本', 'Farmacy', 'Mistine',
-]);
+const _BRAND_DICT = loadBrandAliasesDict();
 
+const BRAND_ALIAS_RULES = (_BRAND_DICT?.alias_rules || []).map((r) => [new RegExp(r.pattern, r.flags || ''), r.canonical]);
+const BIG_EVERGREEN_BRANDS = new Set(_BRAND_DICT?.big_evergreen_brands || []);
+const MID_MAINSTREAM_BRANDS = new Set(_BRAND_DICT?.mid_mainstream_brands || []);
 // Soft non-blocking commercial caution ONLY (operator sees warning tag; NEVER blocks a surging brand!)
-const DEFAULT_SOFT_AD_CAUTION_BRANDS = new Set(['芙丽芳丝', '玉泽', '逐本']);
+const DEFAULT_SOFT_AD_CAUTION_BRANDS = new Set(_BRAND_DICT?.soft_ad_caution_brands || ['芙丽芳丝', '玉泽', '逐本']);
 
 export function normalizeBrandAlias(raw = '') {
   const s = String(raw || '').trim();
@@ -261,37 +215,55 @@ export function buildBrandPulse({
   const brands = [];
   const categoryAgg = new Map();
 
+  // Compute batch-level commercial paid_rate baseline to prevent false boost_window alerts on chronically-paid categories
+  const batchPaidSamples = [...brandMap.values()]
+    .map((r) => (r.paid_rates.length ? r.paid_rates.reduce((a, b) => a + b, 0) / r.paid_rates.length : null))
+    .filter((v) => v !== null && Number.isFinite(v));
+  const paidRateBaseline = batchPaidSamples.length >= 3 ? round(median(batchPaidSamples), 3) : 0.55;
+
   for (const r of brandMap.values()) {
     const avgNoteCount = r.note_counts.length ? round(r.note_counts.reduce((a, b) => a + b, 0) / r.note_counts.length, 1) : 0;
     const avgPaidRate = r.paid_rates.length ? round(r.paid_rates.reduce((a, b) => a + b, 0) / r.paid_rates.length, 3) : null;
     const maxTrend = r.trends.length ? Math.max(...r.trends) : null;
     const avgViralLikes = r.viral_hits_7d ? Math.round(r.viral_likes_sum / r.viral_hits_7d) : 0;
+    // B6: Brand must be verified in catalog or search/note-count probes to earn boost-window & extra brand-heat lift
+    const catalogOrProbeVerified = r.sku_count_in_catalog > 0 || r.note_counts.length > 0;
 
-    // Detect Boost Window (proxy for brand self-boost / category wave — e.g. "推流窗口")
+    // Detect Boost Window (v5.0 B3: relative divergence vs batch paid_rate baseline + multi-signal resonance)
     const boostReasons = [];
     let boostScore = 0;
-    if (r.viral_hits_7d >= 2 || r.boost_authors.size >= 2 || r.sponsor_radar_count >= 2) {
-      boostReasons.push(`7d_multi_breakout(hits=${r.viral_hits_7d},authors=${r.boost_authors.size},radar=${r.sponsor_radar_count})`);
-      boostScore += 35;
-    }
-    if ((avgPaidRate !== null && avgPaidRate >= 0.45 && r.organic_lowfan_hits >= 1) || (r.paid_viral_hits >= 1 && r.organic_lowfan_hits >= 1)) {
-      boostReasons.push(`paid_organic_divergence(paid=${avgPaidRate ?? r.paid_viral_hits},organic=${r.organic_lowfan_hits})`);
-      boostScore += 28;
-    }
-    if (r.hotword_delta_pct >= 50 && r.hotword_heat >= 8000) {
-      boostReasons.push(`hotword_surge(heat=${r.hotword_heat},delta=${r.hotword_delta_pct}%)`);
-      boostScore += 30;
-    }
-    if (maxTrend !== null && maxTrend >= 1.5) {
-      boostReasons.push(`trend_accel(${maxTrend}x)`);
-      boostScore += 20;
+    if (catalogOrProbeVerified) {
+      if (r.viral_hits_7d >= 2 || r.boost_authors.size >= 2 || r.sponsor_radar_count >= 2) {
+        boostReasons.push(`7d_multi_breakout(hits=${r.viral_hits_7d},authors=${r.boost_authors.size},radar=${r.sponsor_radar_count})`);
+        boostScore += 35;
+      }
+      const relativePaidHigh = avgPaidRate !== null && avgPaidRate >= Math.max(0.55, paidRateBaseline + 0.12);
+      const hasSurgeMomentum = r.hotword_delta_pct >= 30 || (maxTrend !== null && maxTrend >= 1.3);
+      if (
+        (relativePaidHigh && r.organic_lowfan_hits >= 2) ||
+        (r.paid_viral_hits >= 1 && r.organic_lowfan_hits >= 2) ||
+        (avgPaidRate !== null && avgPaidRate >= 0.45 && r.organic_lowfan_hits >= 1 && hasSurgeMomentum)
+      ) {
+        boostReasons.push(`paid_organic_divergence(paid=${avgPaidRate ?? r.paid_viral_hits},base=${paidRateBaseline},organic=${r.organic_lowfan_hits})`);
+        boostScore += 28;
+      }
+      if (r.hotword_delta_pct >= 50 && r.hotword_heat >= 8000) {
+        boostReasons.push(`hotword_surge(heat=${r.hotword_heat},delta=${r.hotword_delta_pct}%)`);
+        boostScore += 30;
+      }
+      if (maxTrend !== null && maxTrend >= 1.5) {
+        boostReasons.push(`trend_accel(${maxTrend}x)`);
+        boostScore += 20;
+      }
     }
     boostScore = Math.min(100, boostScore);
-    const boostWindow = boostScore >= 30;
+    const boostWindow = catalogOrProbeVerified && boostScore >= 30;
 
     // Unified brand_heat_score (0..100) — NO hard ban for soft_ad_caution!
     const tierBase = r.tier_label === 'big_evergreen' ? 42 : r.tier_label === 'mid_mainstream' ? 24 : 10;
-    const hwPts = r.hotword_heat >= 30000 ? 28 : r.hotword_heat >= 10000 ? 20 : r.hotword_heat >= 5000 ? 12 : 0;
+    const hwPts = catalogOrProbeVerified
+      ? (r.hotword_heat >= 30000 ? 28 : r.hotword_heat >= 10000 ? 20 : r.hotword_heat >= 5000 ? 12 : 0)
+      : 0;
     const rankPts = r.best_hot1000_rank !== null
       ? (r.best_hot1000_rank <= 50 ? 18 : r.best_hot1000_rank <= 200 ? 12 : 7)
       : 0;
@@ -331,6 +303,8 @@ export function buildBrandPulse({
       hotword_heat: r.hotword_heat,
       hotword_delta_pct: r.hotword_delta_pct,
       hotword_member_count: r.hotword_member_count,
+      hotword_ad_wave: Boolean(r.hotword_ad_wave),
+      catalog_or_probe_verified: Boolean(catalogOrProbeVerified),
       sku_count_in_catalog: r.sku_count_in_catalog,
       verified_sku_count: r.verified_sku_count,
       best_hot1000_rank: r.best_hot1000_rank,

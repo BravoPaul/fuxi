@@ -620,6 +620,11 @@ export function buildCompactLlmContext({
       history_winning_patterns: pp.history_dna?.winning_patterns || [],
       top_history_breakouts: (pp.history_dna?.top_breakout_titles || []).slice(0, 3).map((h) => `${clampChars(h.title, 18)}(赞${h.likes}${h.slr != null ? '/SLR' + h.slr : ''})`),
       real_experience_memories: (pp.real_experience_notes || []).slice(0, 3).map((x) => clampChars(x, 45)),
+      benchmark_accounts: (mem.benchmark_accounts || []).slice(0, 3).map((b) => (
+        typeof b === 'string'
+          ? { nickname: b, weight: 1, style_note: '' }
+          : { nickname: b.nickname || b.handle || '', weight: b.weight ?? 1, style_note: clampChars(b.style_note || b.note || '', 40) }
+      )).filter((b) => b.nickname),
       blocked_skus_today: blockedSkusToday,
       price_tier_focus: priceTierFocus,
       max_price_tier: mem.positioning_capsule?.max_price_tier || '贵妇>400',
@@ -934,7 +939,7 @@ export function buildFlagshipSystemPrompt({ minPerBlogger = 3, date } = {}) {
     `1. 每位博主恰好 ${minPerBlogger} 条，topic_id 严格用 suggested_topic_id_prefix + "-01"/"-02"/"-03"，严禁重号。`,
     `2. 7:3 槽位：每人 ${targetAnchor} 条 positioning_anchor + ${targetBreakout} 条 wild_viral_breakout/commercial_shell_borrow（只有原信号标 commercial_shell_borrow 才能用该标签）。`,
     '3. 全局零撞车：primary_sku.sku_id、归一化 search_core_query、title_directions、core_angle 在全批内唯一，避开 recent_history_titles、blocked_skus_today（昨日T-1及ShowMe已采纳/否决冷却）与 reserved_from_prior_batches。',
-    '4. 三维内容多样性与6维人设贴合：每人 3 条必须覆盖 >=2 种 content_archetype、>=2 种 interaction_goal、>=2 种 mix_bucket；标题与形态须贴合该博主 account_stage（冷启动重强反差/高评论破冰，高藏老号重清单/教程/搜索）、narrative_style、history_winning_patterns、top_history_breakouts（借鉴句式但绝不抄旧题）和 real_experience_memories（真用过可自然呼应，绝不编造未记录的经历）。',
+    '4. 三维内容多样性与6维人设贴合：每人 3 条必须覆盖 >=2 种 content_archetype、>=2 种 interaction_goal、>=2 种 mix_bucket（allowSkip 且仅产出 0~1 条时自适应免强凑）；标题语感、切口句式、信息密度优先对齐该博主 benchmark_accounts（对标账号风格），并结合 account_stage、narrative_style、history_winning_patterns、top_history_breakouts（借鉴句式但绝不抄旧题）和 real_experience_memories（真用过可自然呼应，绝不编造未记录的经历）。',
     '5. 爆点母核×载体机理严禁错配：benchmarks_02/competitors_03 中 L1_UNIVERSAL_FRAME 可跨品类嫁接；L2_MECHANISM_BOUND 必须与 primary_sku 的 mechanism_domains 至少重合 1 项（例如氧化降解/放一年致癌严禁嫁接洁面，黑头刷酸严禁嫁接避酸博主）！',
     '5. 商业嫁接与价格带：借跨品类爆文只借句式并嫁接到博主垂类单品；mid_high 禁平价铁盒/护手霜；affordable_mid（如脂皮陆恒、油痘梨）严禁选贵妇>400单品当主SKU，专注平价(<150)/中端(150-400)药妆修护与控油洁面刷酸单品；avoid_acid 脂皮博主专注脂皮/退红/屏障/洁面。',
     '6. 并发专属配额与L2核弹原子绑定：有 exclusive_primary_lane 时 primary_sku.sku_id 必选 allowed_primary_sku_ids（禁 general_skincare），EV-02/03 必选 allowed_breakout_ev_ids；若 exclusive_primary_lane.atomic_l2_pairs 非空，必须优先把该原子组合（breakout_ev_id + sku_id）落成该博主的 wild_viral_breakout 槽位，禁止拆分或遗漏全场高爆核弹！',
@@ -2285,7 +2290,10 @@ export function synthesizeDeterministicBriefs({
   verticalConfig,
   date,
   minPerBlogger = 3,
+  allowSkip = false,
+  targetPerBlogger = 3,
 }) {
+  const effectiveQuota = allowSkip ? Math.max(0, targetPerBlogger) : minPerBlogger;
   const usedSkusGlobal = new Set();
   const usedQueryKeysGlobal = new Set();
   const usedSeedIdsGlobal = new Set();
@@ -2311,13 +2319,13 @@ export function synthesizeDeterministicBriefs({
     };
     const isFreshQuery = (opp) => !(opp.query_key && usedQueryKeysGlobal.has(opp.query_key));
 
-    // Pass 1: 7:3 mix (aim for 2 positioning_anchor + 1 wild_viral_breakout / commercial_shell_borrow for minPerBlogger=3)
-    const targetBreakout = Math.max(1, Math.floor(minPerBlogger / 3));
-    const targetAnchor = Math.max(1, minPerBlogger - targetBreakout);
+    // Pass 1: 7:3 mix (aim for 2 positioning_anchor + 1 wild_viral_breakout / commercial_shell_borrow for quota=3)
+    const targetBreakout = Math.max(1, Math.floor(effectiveQuota / 3));
+    const targetAnchor = Math.max(1, effectiveQuota - targetBreakout);
     let anchorPicked = 0;
     let breakoutPicked = 0;
     for (const opp of pool) {
-      if (pickedOpps.length >= minPerBlogger) break;
+      if (pickedOpps.length >= effectiveQuota) break;
       if (!isFreshSeed(opp)) continue;
       const role = opp.topic_slot_role || 'positioning_anchor';
       const isBreakout = role === 'wild_viral_breakout' || role === 'commercial_shell_borrow';
@@ -2339,7 +2347,7 @@ export function synthesizeDeterministicBriefs({
     }
     // Pass 2: fill remaining slots preferring 3D diversity (mix_bucket + content_archetype + interaction_goal)
     for (const opp of pool) {
-      if (pickedOpps.length >= minPerBlogger) break;
+      if (pickedOpps.length >= effectiveQuota) break;
       if (!pickedOpps.includes(opp) && isFreshSeed(opp)) {
         const arch = opp.content_archetype || 'single_sku_deep_review';
         const goal = opp.interaction_goal || 'save_utility';
@@ -2355,27 +2363,27 @@ export function synthesizeDeterministicBriefs({
       }
     }
     for (const opp of pool) {
-      if (pickedOpps.length >= minPerBlogger) break;
+      if (pickedOpps.length >= effectiveQuota) break;
       if (!pickedOpps.includes(opp) && isFreshSeed(opp)) {
         pickedOpps.push(opp);
         if (opp.seed_id) usedSeedIdsGlobal.add(opp.seed_id);
       }
     }
     for (const opp of pool) {
-      if (pickedOpps.length >= minPerBlogger) break;
+      if (pickedOpps.length >= effectiveQuota) break;
       if (!pickedOpps.includes(opp) && isFreshQuery(opp)) {
         pickedOpps.push(opp);
         if (opp.seed_id) usedSeedIdsGlobal.add(opp.seed_id);
       }
     }
     for (const opp of pool) {
-      if (pickedOpps.length >= minPerBlogger) break;
+      if (pickedOpps.length >= effectiveQuota) break;
       if (!pickedOpps.includes(opp)) {
         pickedOpps.push(opp);
         if (opp.seed_id) usedSeedIdsGlobal.add(opp.seed_id);
       }
     }
-    while (pickedOpps.length < minPerBlogger) {
+    while (!allowSkip && pickedOpps.length < effectiveQuota) {
       pickedOpps.push(buildSynthesizedFallbackOpp(mem, pickedOpps.length, cleanedSignals));
     }
 
@@ -2450,7 +2458,7 @@ export function repairBriefsWithQaReport({
   for (let bIdx = 0; bIdx < bloggerMemories.length; bIdx++) {
     const mem = bloggerMemories[bIdx];
     const current = working.filter((b) => readBrief(b).blogger_id === mem.blogger_id);
-    if (current.length < minPerBlogger) {
+    if (current.length < minPerBlogger && minPerBlogger > 0) {
       const pool = (opportunityPack?.perBlogger?.[mem.blogger_id]?.top_opportunities || [])
         .filter((o) => o.ad_risk_level !== 'hard_ad_rejected');
       const usedSkus = new Set(working.map((w) => readBrief(w).primary_sku_id).filter((id) => id && id !== 'general_skincare'));
@@ -2954,6 +2962,7 @@ async function runSingleLlmBatch({
         verticalConfig,
         date,
         minPerBlogger,
+        allowSkip: minPerBlogger === 0,
         requireStage0Fields,
         topicDecisions,
       });
@@ -3110,6 +3119,8 @@ export async function synthesizeWithLlm({
       verticalConfig,
       date,
       minPerBlogger,
+      allowSkip: minPerBlogger === 0,
+      targetPerBlogger: minPerBlogger === 0 ? 3 : minPerBlogger,
     });
     let report = validateBriefs({
       briefs,
@@ -3118,6 +3129,7 @@ export async function synthesizeWithLlm({
       verticalConfig,
       date,
       minPerBlogger,
+      allowSkip: minPerBlogger === 0,
       requireStage0Fields,
     });
     let attempts = 1;
@@ -3139,6 +3151,7 @@ export async function synthesizeWithLlm({
         verticalConfig,
         date,
         minPerBlogger,
+        allowSkip: minPerBlogger === 0,
         requireStage0Fields,
       });
     }
@@ -3444,6 +3457,7 @@ export async function synthesizeWithLlm({
     verticalConfig,
     date,
     minPerBlogger,
+    allowSkip: minPerBlogger === 0,
     requireStage0Fields,
     topicDecisions,
   });
@@ -3502,6 +3516,7 @@ export async function synthesizeWithLlm({
       verticalConfig,
       date,
       minPerBlogger,
+      allowSkip: minPerBlogger === 0,
       requireStage0Fields,
     });
     if (repairedReport.allPassed) {

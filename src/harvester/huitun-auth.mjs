@@ -10,6 +10,11 @@ import {
   withHarvesterLock,
   writeHarvesterJson,
 } from './runtime.mjs';
+import {
+  createHuitunApiClient,
+  HuitunAuthError,
+  writeAuthAlert,
+} from './huitun-api-client.mjs';
 
 const HUITUN_HOME_URL = 'https://xhs.huitun.com/';
 const SAFE_HOST_RE = /^[a-zA-Z0-9._@-]+$/;
@@ -97,7 +102,7 @@ export function pushHuitunAuth({
   return { ok: remoteHealthExit === 0, remoteHost, remoteAuth, remoteHealthExit };
 }
 
-export async function checkHuitunHealthUnlocked({ fuxiRoot, smokeNoAuth = false }) {
+export async function checkHuitunHealthUnlocked({ fuxiRoot, smokeNoAuth = false, apiClientFactory = createHuitunApiClient }) {
   const checkedAt = new Date().toISOString();
   const authPath = getAuthStatePath(fuxiRoot);
   const authFileExists = fs.existsSync(authPath);
@@ -113,7 +118,84 @@ export async function checkHuitunHealthUnlocked({ fuxiRoot, smokeNoAuth = false 
       message: '缺少灰豚登录态文件。请在本机执行 `npm run huitun:auth-export && npm run huitun:auth-push` 上传。',
     };
     writeHarvesterJson(fuxiRoot, 'health.json', res);
+    writeAuthAlert(fuxiRoot, { shift: 'health', message: res.message });
     return res;
+  }
+
+  // v5.0 B10: Fast, real business API probe (status===0) instead of Chromium #/home HTTP 200 false green!
+  if (!smokeNoAuth) {
+    try {
+      const client = apiClientFactory({ fuxiRoot, minDelayMs: 0, maxDelayMs: 0, dailyCap: 100 });
+      const probe = await client.getHotwords({ page: 1, pageSize: 5 });
+      if (!probe || probe.ok !== true || probe.status !== 0) {
+        const isAuth = probe?.status === 1001 || probe?.status === 401 || probe?.status === 403 || /未登|失效|过期/.test(String(probe?.message || ''));
+        const res = {
+          ok: false,
+          status: isAuth ? 'AUTH_EXPIRED' : 'API_ERROR',
+          exitCode: isAuth ? 2 : 4,
+          checkedAt,
+          smokeNoAuth: false,
+          authFileExists,
+          mode: 'api_business_probe',
+          apiStatus: probe?.status ?? null,
+          message: isAuth
+            ? `灰豚业务探针鉴权失效 (status=${probe?.status}, msg=${probe?.message || ''})。请执行 npm run huitun:auth-export && npm run huitun:auth-push`
+            : `灰豚业务探针异常 (status=${probe?.status}, msg=${probe?.message || ''})`,
+        };
+        writeHarvesterJson(fuxiRoot, 'health.json', res);
+        if (isAuth) writeAuthAlert(fuxiRoot, { shift: 'health', message: res.message });
+        return res;
+      }
+      const alertPath = path.join(fuxiRoot, 'data/harvester/auth-alert.json');
+      if (fs.existsSync(alertPath)) {
+        try { fs.unlinkSync(alertPath); } catch { /* ignore */ }
+      }
+      const itemCount = Array.isArray(probe.data?.list) ? probe.data.list.length : (Array.isArray(probe.data) ? probe.data.length : 0);
+      const res = {
+        ok: true,
+        status: 'OK',
+        exitCode: 0,
+        checkedAt,
+        smokeNoAuth: false,
+        authFileExists,
+        mode: 'api_business_probe',
+        apiStatus: 0,
+        probeItems: itemCount,
+        message: `灰豚业务接口探针正常 (status=0, items=${itemCount})`,
+      };
+      writeHarvesterJson(fuxiRoot, 'health.json', res);
+      return res;
+    } catch (err) {
+      if (err instanceof HuitunAuthError || err?.name === 'HuitunAuthError') {
+        const res = {
+          ok: false,
+          status: 'AUTH_EXPIRED',
+          exitCode: 2,
+          checkedAt,
+          smokeNoAuth: false,
+          authFileExists,
+          mode: 'api_business_probe',
+          error: err.message,
+          message: `灰豚业务探针拦截登录失效：${err.message}`,
+        };
+        writeHarvesterJson(fuxiRoot, 'health.json', res);
+        writeAuthAlert(fuxiRoot, { shift: 'health', message: res.message });
+        return res;
+      }
+      const res = {
+        ok: false,
+        status: 'NETWORK_ERROR',
+        exitCode: 4,
+        checkedAt,
+        smokeNoAuth: false,
+        authFileExists,
+        mode: 'api_business_probe',
+        error: err.message,
+        message: `灰豚健康检查失败：${err.message}`,
+      };
+      writeHarvesterJson(fuxiRoot, 'health.json', res);
+      return res;
+    }
   }
 
   const executablePath = resolveChromiumExecutable({ chromium });

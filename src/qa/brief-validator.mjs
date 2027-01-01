@@ -17,6 +17,16 @@ function buildEvidenceIndex(cleanedSignals) {
   for (const b of cleanedSignals.benchmarks || []) index.set(b.ev_id, { kind: 'benchmark', row: b });
   for (const m of cleanedSignals.competitors || []) index.set(m.ev_id, { kind: 'competitor', row: m });
   for (const s of cleanedSignals.skus || []) index.set(s.ev_id, { kind: 'sku', row: s });
+  // v5.0 F08: Index verified eligible actions, loaded external signals, and evergreen angle-bank bricks
+  for (const a of cleanedSignals.eligibleActions || []) {
+    if (a?.action_id) index.set(`EV-ACT-${a.action_id}`, { kind: 'action', row: a });
+  }
+  for (const ext of cleanedSignals.externalSignals || []) {
+    if (ext?.signal_id) index.set(ext.signal_id, { kind: 'external_signal', row: ext });
+  }
+  for (const ang of cleanedSignals.angleRecords || []) {
+    if (ang?.angle_id) index.set(ang.angle_id, { kind: 'angle_brick', row: ang });
+  }
   return index;
 }
 
@@ -150,10 +160,12 @@ export function validateBriefs({
   verticalConfig,
   date,
   minPerBlogger = 3,
+  allowSkip = false,
   requireStage0Fields = false,
   allowLegacyV2 = false,
   topicDecisions = null,
 }) {
+  const effectiveMinPerBlogger = allowSkip ? 0 : minPerBlogger;
   const gates = [];
   const addGate = (id, name, pass, detail) => gates.push({ id, name, pass: Boolean(pass), detail });
   const evIndex = buildEvidenceIndex(cleanedSignals);
@@ -163,18 +175,18 @@ export function validateBriefs({
   const views = rawList.map((raw) => ({ raw, b: readBrief(raw) })).filter((x) => x.b);
   const enforceV3 = !allowLegacyV2 || views.every((x) => x.b.isV3);
 
-  // F01: >= minPerBlogger topics per active blogger
+  // F01: >= effectiveMinPerBlogger topics per active blogger (allowSkip permits 0..3)
   const countByBlogger = {};
   for (const m of bloggerMemories) countByBlogger[m.blogger_id] = 0;
   for (const { b } of views) {
     if (countByBlogger[b.blogger_id] !== undefined) countByBlogger[b.blogger_id]++;
   }
-  const underfilled = Object.entries(countByBlogger).filter(([, c]) => c < minPerBlogger);
+  const underfilled = Object.entries(countByBlogger).filter(([, c]) => c < effectiveMinPerBlogger);
   addGate(
     'F01',
-    `Every active blogger has >= ${minPerBlogger} topic briefs`,
-    underfilled.length === 0 && rawList.length >= bloggerMemories.length * minPerBlogger,
-    { totalBriefs: rawList.length, countByBlogger, underfilled }
+    allowSkip ? 'Per-blogger topic count valid (allowSkip mode: 0..3)' : `Every active blogger has >= ${effectiveMinPerBlogger} topic briefs`,
+    underfilled.length === 0 && rawList.length >= bloggerMemories.length * effectiveMinPerBlogger,
+    { totalBriefs: rawList.length, allowSkip, allSkipped: allowSkip && rawList.length === 0, countByBlogger, underfilled }
   );
 
   // F02: Zero duplicate topic_id, title_directions, or core_angle
@@ -491,10 +503,13 @@ export function validateBriefs({
     { schemaErrors, hasNaN }
   );
 
-  // F12: Per-blogger 3D content diversity (>=2 mix_bucket, >=2 content_archetype, >=2 interaction_goal on v3)
+  // F12: Per-blogger 3D content diversity (>=2 mix_bucket, >=2 content_archetype, >=2 interaction_goal on v3; adaptive when <=1 brief in allowSkip)
   const lowDiversity = [];
   for (const m of bloggerMemories) {
     const list = views.filter(({ b }) => b.blogger_id === m.blogger_id).map(({ b }) => b);
+    if (list.length <= 1 && (allowSkip || effectiveMinPerBlogger <= 1)) {
+      continue;
+    }
     const buckets = new Set(list.map((x) => x.mix_bucket).filter(Boolean));
     if (enforceV3) {
       const archs = new Set(list.map((x) => x.content_archetype).filter(Boolean));

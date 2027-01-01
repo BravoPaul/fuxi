@@ -9,7 +9,7 @@
 
 export function buildSelectionTracePayload({
   date = '',
-  engineVersion = 'fuxi-v4.5',
+  engineVersion = 'fuxi-v5.0',
   hotwordReport = null,
   brandPulse = null,
   signalHub = null,
@@ -19,14 +19,18 @@ export function buildSelectionTracePayload({
   perBloggerDecisions = {},
   seedLedger = [],
   rollingBenchMeta = null,
+  dryGoodsGaps = null,
 } = {}) {
   const allPicked = Object.values(perBloggerDecisions).flatMap((b) => b.selected_top3 || []);
   const multiSkuCount = allPicked.filter((x) => (x.sku_count || 0) >= 2).length;
-  const hotwordOrTrendCount = allPicked.filter((x) => ['hotword_trend_cluster', 'brand_boost_window', 'category_roundup', 'brand_full_line', 'action_method', 'external_signal'].includes(x.source_kind)).length;
+  const hotwordOrTrendCount = allPicked.filter((x) => ['hotword_trend_cluster', 'brand_boost_window', 'category_roundup', 'brand_full_line', 'action_method', 'external_signal', 'angle_evergreen_blue_ocean'].includes(x.source_kind)).length;
   const softCautionCount = allPicked.filter((x) => (x.soft_warnings || []).some((w) => w.includes('SOFT_AD_CAUTION'))).length;
+  const angleHitCount = allPicked.filter((x) => (x.angle_ids_used || []).length > 0).length;
+  const lightBridgeCount = allPicked.filter((x) => x.dry_goods_tier === 'light_bridge').length;
+  const totalSlotsSkipped = Object.values(perBloggerDecisions).reduce((acc, b) => acc + Math.max(0, 3 - (b.selected_top3 || []).length), 0);
 
   return {
-    schema_version: '1.0',
+    schema_version: '1.1',
     engine_version: engineVersion,
     date,
     generatedAt: new Date().toISOString(),
@@ -36,13 +40,19 @@ export function buildSelectionTracePayload({
       rejected_hard_ad_or_l0: rejectedSeeds.length,
       gray_zone_blocked_from_top_slots: grayZoneQueue.length,
       total_top3_selected: allPicked.length,
+      total_slots_skipped: totalSlotsSkipped,
       multi_sku_selected_count: multiSkuCount,
       multi_sku_share_pct: allPicked.length ? Math.round((multiSkuCount / allPicked.length) * 1000) / 10 : 0,
       trend_or_roundup_selected_count: hotwordOrTrendCount,
       trend_or_roundup_share_pct: allPicked.length ? Math.round((hotwordOrTrendCount / allPicked.length) * 1000) / 10 : 0,
+      angle_hit_count: angleHitCount,
+      angle_hit_share_pct: allPicked.length ? Math.round((angleHitCount / allPicked.length) * 1000) / 10 : 0,
+      light_bridge_selected_count: lightBridgeCount,
+      dry_goods_gaps_count: dryGoodsGaps?.gaps?.length || 0,
       soft_ad_caution_surfaced_count: softCautionCount,
       hotword_clusters_kept: hotwordReport?.clusters?.length || 0,
       hotword_raw_dropped_noise: hotwordReport?.totalDropped || 0,
+      unmapped_hotword_fragments_count: hotwordReport?.unmappedFragments?.length || 0,
       boost_window_brands: brandPulse?.summary?.boostWindowBrands || [],
       active_category_resonances: brandPulse?.summary?.activeCategoryResonances || [],
       external_sources_loaded: (signalHub?.loadedExternalSources || []).map((s) => `${s.source_layer}(${s.count})`),
@@ -65,6 +75,11 @@ export function buildSelectionTracePayload({
         members: (c.members || []).map((m) => m.raw_keyword),
       })),
       dropped_samples: (hotwordReport.droppedNoise || []).slice(0, 40),
+      unmapped_fragments: (hotwordReport.unmappedFragments || []).slice(0, 30),
+    } : null,
+    dry_goods_gaps_summary: dryGoodsGaps ? {
+      total_detected: dryGoodsGaps.total_detected,
+      gaps: dryGoodsGaps.gaps,
     } : null,
     brand_pulse_summary: brandPulse?.summary || null,
     signal_hub_summary: signalHub ? {
