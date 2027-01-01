@@ -126,7 +126,9 @@ for (const gap of gaps) {
     report.mcpErrors.push({ query, reason: res.reason });
     continue;
   }
-  // Strict proven evergreen filter: likes >= 1000
+  // Strict proven evergreen filter: likes >= 1000 AND title must carry skincare/decision relevance (avoid motivational diaries matching hashtags)
+  const RE_SKINCARE_DECISION = /护肤|面霜|精华|洁面|洗面奶|卸妆|防晒|面膜|眼霜|水乳|乳液|爽肤水|化妆水|油敷|以油养肤|成分|配方|早C晚A|A醇|视黄醇|烟酰胺|玻色因|壬二酸|水杨酸|果酸|神经酰胺|发光水|色修|绷带|特护霜|小棕瓶|小黑瓶|小白瓶|安白瓶|闭口|黑头|痘印|祛痘|敏肌|脂皮|油皮|干皮|屏障|抗老|美白|淡斑|提亮|保湿|修护|避雷|踩雷|测评|实测|对比|横评|清单|攻略|功课|怎么选|值不值|好物|盘点|教程|误区|olive|skincare|serum|cream/i;
+  const queryNorm = query.toLowerCase();
   const proven = res.items
     .map((f) => ({
       title: String(f?.noteCard?.displayTitle || f?.title || '').trim(),
@@ -135,7 +137,13 @@ for (const gap of gaps) {
       xsecToken: String(f?.xsecToken || ''),
       author: String(f?.noteCard?.user?.nickname || ''),
     }))
-    .filter((x) => x.title && x.likes >= 1000)
+    .filter((x) => {
+      if (!x.title || x.likes < 1000) return false;
+      const lower = x.title.toLowerCase();
+      if (!RE_SKINCARE_DECISION.test(x.title)) return false;
+      if (queryNorm.length <= 8 && !lower.includes(queryNorm)) return false;
+      return true;
+    })
     .sort((a, b) => b.likes - a.likes);
 
   if (proven.length === 0) {
